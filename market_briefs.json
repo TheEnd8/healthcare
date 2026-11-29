@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-11-29_PM",
+    "date": "2026-11-29",
+    "period": "晚報",
+    "title": "【Info Hub】2026/11/29 晚報",
+    "updatedAt": "2026-11-29 16:24",
+    "sections": [
+      {
+        "category": "總體經濟與美台股",
+        "items": [
+          {
+            "title": "AI資料中心電力解決方案供應商FPS財報分析與股價波動",
+            "importance": 4,
+            "country": "US",
+            "domain": "科技硬體與總經",
+            "summary": "Forgent Power Solutions (FPS) 公布FY2027 Q1財報，營收年增69%，Backlog完整覆蓋全年指引，顯示AI資料中心對電力基礎設施需求強勁。然而，股價自6月高點$66跌至$19，甚至低於IPO價$27，市場對其高成長能否持續存在疑慮。",
+            "trend": "AI資料中心基礎設施需求持續增長，但市場對供應商的估值與成長持續性持謹慎態度。FPS的股價表現反映了投資者在高速成長產業中對風險與回報的重新評估，未來需關注其訂單轉化率與獲利能力。",
+            "tickers": "FPS",
+            "links": [
+              {
+                "label": "大叔美股筆記",
+                "url": "https://unclestocknotes.substack.com/p/forgent-power-solutions-inc-fps-fy2027"
+              }
+            ]
+          },
+          {
+            "title": "CrowdStrike以439億美元收購Zscaler，網路安全產業版圖重塑",
+            "importance": 5,
+            "country": "US",
+            "domain": "科技與併購",
+            "summary": "網路安全巨頭CrowdStrike (CRWD) 宣布以439億美元收購Zscaler (ZS)，此舉旨在整合網路安全拼圖，擴大客戶基礎。儘管CRWD本業成長快速，ZS成長率較慢，合併後整體營收成長率預計將有所放緩。",
+            "trend": "此併購案顯示網路安全產業整合趨勢，企業尋求提供更全面、一站式的安全解決方案。短期內，市場將關注CRWD能否有效整合ZS的技術與客戶，並實現預期的綜效，以維持其高估值。長期而言，此舉有望強化其在雲端安全領域的領導地位。",
+            "tickers": "CRWD, ZS",
+            "links": [
+              {
+                "label": "大叔美股筆記",
+                "url": "https://unclestocknotes.substack.com/p/crowdstrike-439-zscaler-30"
+              }
+            ]
+          },
+          {
+            "title": "台灣2026九合一選舉後醫療產業湧現四大商機",
+            "importance": 4,
+            "country": "TW",
+            "domain": "總經與政策",
+            "summary": "台灣2026九合一選舉後，中央與地方政府將攜手推動醫療建設、高齡照護及長照政策。法人指出，未來四年醫療建設及設備、AI智慧醫療、高齡科技及在宅醫療將是主要商機。",
+            "trend": "政策支持將為台灣醫療產業帶來顯著成長動能，特別是醫療設備採購、AI智慧醫療解決方案導入以及高齡化社會衍生的照護需求。相關醫療設備、AI醫療服務供應商可望受惠，產業前景樂觀。",
+            "tickers": "6847.TW (承業醫), 4107.TW (杏昌), 4164.TW (承業醫)",
+            "links": [
+              {
+                "label": "工商時報",
+                "url": "https://www.ctee.com.tw/news/20261129700055-439901"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "科技硬體、AI 與衛星",
+        "items": [
+          {
+            "title": "AI資料中心電力解決方案供應商FPS財報分析與股價波動",
+            "importance": 4,
+            "country": "US",
+            "domain": "AI基礎設施",
+            "summary": "Forgent Power Solutions (FPS) 專注於AI資料中心的變壓器、中低壓開關設備、配電盤及PDU等Powertrain Solutions。Q1財報顯示營收年增69%，Backlog強勁，但股價卻大幅下跌，反映市場對其未來成長持續性的擔憂。",
+            "trend": "隨著AI算力需求爆發，資料中心電力基礎設施成為關鍵瓶頸。FPS作為此領域的關鍵供應商，其技術與產品需求明確。然而，市場對其高成長能否轉化為穩定獲利，以及競爭格局的變化，將是影響其長期表現的關鍵因素。",
+            "tickers": "FPS",
+            "links": [
+              {
+                "label": "大叔美股筆記",
+                "url": "https://unclestocknotes.substack.com/p/forgent-power-solutions-inc-fps-fy2027"
+              }
+            ]
+          },
+          {
+            "title": "CrowdStrike以439億美元收購Zscaler，網路安全產業版圖重塑",
+            "importance": 5,
+            "country": "US",
+            "domain": "網路安全",
+            "summary": "CrowdStrike (CRWD) 宣布收購Zscaler (ZS)，旨在強化其在網路安全領域的產品組合，特別是雲端安全與零信任架構。此併購案將使CRWD能夠提供更全面的端點到網路的安全解決方案。",
+            "trend": "網路安全市場正朝向整合化、平台化發展，企業傾向於選擇能提供廣泛保護的供應商。CRWD與ZS的結合有望創造更強大的競爭力，但整合過程中的技術協同與客戶保留將是挑戰。此趨勢將促使其他安全廠商加速併購或策略合作。",
+            "tickers": "CRWD, ZS",
+            "links": [
+              {
+                "label": "大叔美股筆記",
+                "url": "https://unclestocknotes.substack.com/p/crowdstrike-439-zscaler-30"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "消費、零售與傳產",
+        "items": []
+      }
+    ]
+  },
+  {
     "id": "2026-11-29_AM",
     "date": "2026-11-29",
     "period": "早報",
