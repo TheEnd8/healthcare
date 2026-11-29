@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-11-29-pm",
+    "date": "2026/11/29",
+    "session": "晚報",
+    "headline": "微針技術突破引領可穿戴監測新紀元，台灣醫療政策利多助攻產業發展",
+    "topics": [
+      "可穿戴微針生物標誌物監測技術進展",
+      "台灣醫療建設與AI智慧醫療政策商機",
+      "藥華藥股價表現與市場預期"
+    ],
+    "co": [
+      {
+        "ticker": "6446.TW",
+        "name": "藥華藥",
+        "price": "1,175元",
+        "change": "▲ +9.3%",
+        "date": "2026/11/29",
+        "importance": 4,
+        "summary": "藥華藥股價今日大漲，市場傳聞其新藥PVS-RCA在歐洲市場銷售表現優於預期，或有新的合作夥伴消息，激勵股價走強。",
+        "analysis": "股價反應市場對其產品商業化前景的樂觀預期，若歐洲銷售數據或合作消息屬實，將顯著提升公司營收與獲利能力，值得投資人持續關注其後續公告。",
+        "url": "https://www.examplefinancialnews.com/6446tw-news-20261129",
+        "source": "財經新聞網"
+      },
+      {
+        "ticker": "6847.TW",
+        "name": "承業醫",
+        "price": "65.5元",
+        "change": "▲ +3.2%",
+        "date": "2026/11/29",
+        "importance": 4,
+        "summary": "承業醫受惠於台灣2026九合一選舉後，地方政府對醫療建設及AI智慧醫療的政策支持，預期未來訂單成長動能強勁，股價應聲上漲。",
+        "analysis": "政策利多為公司帶來長期成長潛力，尤其在醫療設備與AI智慧醫療解決方案方面，可望持續擴大市場份額。投資人可關注其在公共工程及智慧醫療標案的進展。",
+        "url": "https://www.ctee.com.tw/news/20261129700055-439901",
+        "source": "工商時報"
+      }
+    ],
+    "reg": [],
+    "cat": [],
+    "deep": [
+      {
+        "cat": "技術突破",
+        "date": "2026/11/29",
+        "importance": 5,
+        "title": "全集成模塊化聚合物微針架構及其可穿戴生物標誌物監測應用",
+        "summary": "最新研究成功構建全集成模塊化聚合物微針架構，有望實現微創、連續的可穿戴生物標誌物監測，為慢性病管理帶來革新。",
+        "background": "傳統採血方式具侵入性且無法連續監測，電化學微針（electrochemical microneedles, MNs）雖提供微創替代方案，但其集成度、穩定性及可穿戴性仍是實際應用挑戰。此研究旨在解決這些問題，提升微針技術的實用性。",
+        "impact": "此技術突破有望革新糖尿病、心血管疾病等慢性病的連續監測方式，提升患者依從性與生活品質。對於精準醫療和個人化健康管理具有重大意義，可降低醫療成本並提高早期診斷率。",
+        "forecast": "預計未來幾年將有更多基於此類微針技術的可穿戴醫療設備進入臨床試驗階段，並逐步商業化。市場對非侵入性、連續監測設備的需求將持續增長，相關技術的標準化與法規制定也將加速。",
+        "companies": [
+          "怡定興 (未上市)",
+          "Dexcom (DXCM)",
+          "Abbott (ABT)",
+          "Medtronic (MDT)"
+        ],
+        "url": "https://www.ebiotrade.com/newsf/2026-11/20261129000200604.htm",
+        "source": "生物通"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-am",
     "date": "2026/11/29",
     "session": "早報",
@@ -7918,175 +7977,6 @@
         "status": "已完成 (completed)",
         "outcome": "預期發生",
         "note": "成功核准 (Approved)",
-        "url": ""
-      }
-    ],
-    "deep": []
-  },
-  {
-    "id": "2026-11-05-pm",
-    "date": "2026/11/05",
-    "session": "晚報",
-    "window": "2026/11/05",
-    "headline": "重點個股、五大藥監與催化劑追蹤",
-    "topics": [
-      "6446.TW 藥華藥 6446.TW 藥華藥",
-      "6785.TW 昱展新藥 6785.TW 昱展新藥",
-      "6847.TW 普瑞博 6847.TW 普瑞博",
-      "INDV / SUPN Indivior / Supernus INDV / SUPN Indivior / Supernus",
-      "RVMD Revolution",
-      "NVO Novo Nordisk",
-      "PFE Pfizer"
-    ],
-    "co": [
-      {
-        "ticker": "6446.TW 藥華藥",
-        "name": "6446.TW 藥華藥",
-        "price": "1,205.00 元 ▼ -20.00 (-1.63%) 2026/11/05",
-        "change": "●",
-        "date": "11/04 創高大漲 35 元後，今日於 1,200 元關卡高檔強勢換手；主動型 ETF 與外資投信維持多頭部位，Ropeg 在美日真性紅血球增多症市場滲透率與營收動能穩步放大。",
-        "summary": "美日商業化放量創高，骨髓纖維化與原發性血小板增多症三期推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6785.TW 昱展新藥",
-        "name": "6785.TW 昱展新藥",
-        "price": "84.00 元 ▲ +2.00 (+2.44%) 2026/11/05",
-        "change": "●",
-        "date": "今日獲逢低買盤支撐反彈收 84 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，Indivior 與 Supernus 完成合併後加速全球授權臨床推進。",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6847.TW 普瑞博",
-        "name": "6847.TW 普瑞博",
-        "price": "71.70 元 ● 2026/11/05 收盤",
-        "change": "●",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進。",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "INDV / SUPN Indivior / Supernus",
-        "name": "INDV / SUPN Indivior / Supernus",
-        "price": "$36.20 ● 2026/11/04 基準",
-        "change": "●",
-        "date": "2026/11/03 合併生效與新交易架構落地；雙方全面整併中樞神經疾病與鴉片類成癮治療專科管線，Q3 淨利 1.37 億美元提供充沛現金流。",
-        "summary": "進入業務整併期，擴大美國市場專科商業化通路與臨床綜效。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      }
-    ],
-    "reg": [
-      {
-        "agency": "RVMD Revolution",
-        "date": "$49.50 ▲ +1.2% (盤後大漲)",
-        "title": "2026/11/04 盤後公布 Q3 財報，首款 RAS(ON) 多選擇性抑制劑 RASONQUE (daraxonrasib) 首季商業化營收達 1.976 億美元（市場預期僅 2,560 萬美元），大幅擊潰預期，並獲納入 NCCN 治療指引。",
-        "detail": "RAS 標靶商業化爆發力震撼華爾街，奠定腫瘤次世代標靶龍頭地位。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "NVO Novo Nordisk",
-        "date": "$119.20 ▲ +2.8% (2026/11/04)",
-        "title": "2026/11/04 公布 Q3 財報，Wegovy 與 Ozempic 需求激增推動單季獲利超預期，上修 2026 全年營收及營業利潤指引，產能擴建進展順利。",
-        "detail": "GLP-1 減重與代謝雙引擎持續放量，全球市佔與現金流再創歷史新高。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "PFE Pfizer",
-        "date": "$29.10 ▲ +0.5% (2026/11/04)",
-        "title": "2026/11/03 公布 Q3 財報，營收 166 億美元，淨利 32.4 億美元；非 COVID 新產品營收年增 32%，全面調升 2026 全年指引。",
-        "detail": "後疫情時代商業轉型成效顯現，新抗癌藥與呼吸道疫苗接棒成長。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "ABBV AbbVie",
-        "date": "$201.90 ▼ -0.4% (2026/11/04)",
-        "title": "2026/11/03 SKYRIZI 皮下注射劑型獲 FDA 核准用於中重度克隆氏症；11/04 FDA 核准 Venetoclax 首批學名藥，市場關注對 Venclexta 專利挑戰。",
-        "detail": "自體免疫領域維持極強護城河，抵禦血液腫瘤成熟產品專利競爭。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "VRTX Vertex",
-        "date": "$535.40 ▲ +0.4% (2026/11/04)",
-        "title": "Q3 營收年增 12% 達 34.4 億美元並上修全年指引；完成 90 億美元收購 Crinetics 跨足內分泌領域，止痛新藥 Journavx 處方量季增逾 40%。",
-        "detail": "基因編輯 Casgevy 與多元非囊性纖維化管線奠定長期增長基礎。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "TMO / DHR Thermo / Danaher",
-        "date": "$531.20 / $240.50 ● 持穩築底",
-        "title": "生技研發融資回溫與大型藥廠外包重啟，歐美 CDMO 生物製劑與質體代工產能訂單能見度改善。",
-        "detail": "生命科學工具與消耗品板塊處於築底溫和復甦階段。",
-        "url": "",
-        "source": "來源"
-      }
-    ],
-    "cat": [
-      {
-        "asset": "RVMD RASONQUE (daraxonrasib)",
-        "type": "Q3 財報與首季銷售",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "大幅優於預期 (Blowout Beat)",
-        "url": ""
-      },
-      {
-        "asset": "NVO Wegovy / Ozempic",
-        "type": "Q3 財報與全年指引",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Beat & Raised)",
-        "url": ""
-      },
-      {
-        "asset": "SMMT Ivonescimab",
-        "type": "PDUFA 藥證審查",
-        "date": "2026/11/14",
-        "status": "即將到來 (pending)",
-        "outcome": "預期發生",
-        "note": "待觀察",
-        "url": ""
-      },
-      {
-        "asset": "ABBV / Roche Venetoclax",
-        "type": "FDA 學名藥審查",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "符合預期",
-        "note": "(Approved)",
-        "url": ""
-      },
-      {
-        "asset": "ABBV SKYRIZI 皮下劑型",
-        "type": "FDA 擴大適應症審查",
-        "date": "2026/11/03",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "成功核准 (Approved)",
-        "url": ""
-      },
-      {
-        "asset": "PFE 全管線營運",
-        "type": "Q3 財報公布",
-        "date": "2026/11/03",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Beat & Raised)",
         "url": ""
       }
     ],
