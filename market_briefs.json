@@ -1,5 +1,135 @@
 [
   {
+    "id": "2026-11-29_AM",
+    "date": "2026-11-29",
+    "period": "早報",
+    "title": "【Info Hub】2026/11/29 早報",
+    "updatedAt": "2026-11-29 09:33",
+    "sections": [
+      {
+        "category": "總體經濟與美台股",
+        "items": [
+          {
+            "title": "台灣九合一選舉結果：藍綠版圖變化",
+            "importance": 5,
+            "country": "TW",
+            "domain": "政治與總經",
+            "summary": "台灣九合一選舉結果出爐，國民黨(藍營)成功守住北北桃地區，而民進黨(綠營)則在台中市實現翻轉，執政黨地方版圖有所擴大。部分地區如雲林和花蓮則傳出需要驗票。",
+            "trend": "選舉結果顯示台灣地方政治版圖的動態變化，執政黨在地方層面收復部分失地，藍綠陣營勢均力敵。這可能影響未來中央政府的施政方向和政策推動，對台灣整體經濟發展和股市情緒產生間接影響。",
+            "tickers": "無直接相關個股，但可能影響整體台股市場情緒",
+            "links": [
+              {
+                "label": "經濟日報",
+                "url": "https://money.udn.com/money/story/7307/9908413"
+              },
+              {
+                "label": "聯合電子報",
+                "url": "https://udn.com/news/story/124652/9908515"
+              },
+              {
+                "label": "工商時報",
+                "url": "https://service.ctee.com.tw/w/ctee2/20261129/index.html"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "科技硬體、AI 與衛星",
+        "items": [
+          {
+            "title": "資料中心電力需求激增，推動分散式發電與相關產業發展",
+            "importance": 5,
+            "country": "Global",
+            "domain": "科技硬體與能源",
+            "summary": "彭博新能源財經預估，到2035年全球資料中心用電量將翻近四倍，達到2,354 TWh，佔全球約7%的電力。由於電網基礎設施難以跟上，資料中心開發商轉向廠內自建發電設施，帶動天然氣和分散式發電解決方案的需求。",
+            "trend": "資料中心對電力的巨大需求將重塑電力供應鏈，推動分散式發電、燃氣渦輪、燃料電池及大型備援發電設備的市場增長。相關設備供應商將直接受益，同時也可能加速能源轉型和新型儲能技術的發展。",
+            "tickers": "GEV (GE Vernova), BE (Bloom Energy), CAT (Caterpillar), CMI (Cummins), PWR (Quanta Services)",
+            "links": [
+              {
+                "label": "美股老司機",
+                "url": "https://skilleddriver.substack.com/p/a4d"
+              }
+            ]
+          },
+          {
+            "title": "ChatGPT手機控制洩漏風險",
+            "importance": 3,
+            "country": "Global",
+            "domain": "AI與資安",
+            "summary": "有報導指出ChatGPT的手機控制功能存在洩漏風險，引發對AI應用安全性的關注。",
+            "trend": "隨著AI技術與行動裝置的深度整合，數據安全和隱私保護將成為AI發展的關鍵挑戰。相關企業需加強安全措施，以應對潛在的駭客攻擊和數據洩漏風險。",
+            "tickers": "無直接相關個股，但影響AI軟體與資安產業",
+            "links": [
+              {
+                "label": "TAAFT - There's An AI For That",
+                "url": "https://mail.theresanaiforthat.com/p/chatgpt-phone-control-leaks"
+              }
+            ]
+          },
+          {
+            "title": "三福化半導體化學品發力，越南/南科齊擴產",
+            "importance": 4,
+            "country": "TW, VN",
+            "domain": "科技硬體與材料",
+            "summary": "三福化學(三福)在半導體化學品領域發力，同時在越南和台灣南科擴大產能。 [cite: 12 in previous search]",
+            "trend": "在全球半導體產業鏈重組和供應鏈多元化的趨勢下，三福化學的擴產有助於滿足不斷增長的半導體材料需求，提升其在關鍵化學品市場的競爭力。這也反映了台灣半導體產業向外擴張和在地深耕的策略。",
+            "tickers": "三福化 (1721.TW)",
+            "links": [
+              {
+                "label": "LINE TODAY",
+                "url": "https://today.line.me/tw/v3/posts/list/article/8nLP9GM"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "消費、零售與傳產",
+        "items": [
+          {
+            "title": "日本人口結構變化：過半人口年齡超過50歲",
+            "importance": 4,
+            "country": "JP",
+            "domain": "社會與人口結構",
+            "summary": "日本經濟新聞報導指出，日本超過一半的人口年齡已超過50歲，顯示日本社會高齡化趨勢日益嚴峻。 [cite: 6 in previous search]",
+            "trend": "高齡化社會將對日本的勞動力市場、社會福利、醫療保健和消費模式產生深遠影響。這將推動銀髮經濟的發展，包括醫療照護、健康食品、休閒娛樂等相關產業的增長，同時也對政府的財政和社會保障體系構成挑戰。",
+            "tickers": "無直接相關個股，但影響日本消費與服務業",
+            "links": [
+              {
+                "label": "日經中文網",
+                "url": "https://zh.cn.nikkei.com/p"
+              }
+            ]
+          },
+          {
+            "title": "台灣TFDA邊境查驗頻繁，多項印尼進口食品遭退運銷毀",
+            "importance": 3,
+            "country": "TW, ID",
+            "domain": "食品安全與貿易",
+            "summary": "台灣食品藥物管理署(TFDA)近期在邊境查驗中，多次發現印尼進口食品不符規定。除了20噸羅布斯塔咖啡豆因農藥殘留超標被扣留外，印尼品牌Ladaku的胡椒粉也因農藥殘留過量被拒絕入境，另有大蒜味薯片和蝦味木薯片因人工甜味劑超標而遭退運銷毀。",
+            "trend": "TFDA對進口食品的嚴格把關，反映了台灣消費者對食品安全的高度重視。這將促使印尼等出口國加強食品生產和加工過程中的品質控制，以符合台灣的法規標準，否則可能影響其產品在台灣市場的銷售。",
+            "tickers": "無直接相關個股，但影響食品進出口貿易",
+            "links": [
+              {
+                "label": "ANTARA News",
+                "url": "https://en.antaranews.com/news/303429/when-the-name-java-is-held-at-taiwans-border"
+              },
+              {
+                "label": "CNN Indonesia",
+                "url": "https://www.cnnindonesia.com/internasional/20261118150000-113-2000000/selain-ladaku-taiwan-tarik-sejumlah-produk-asal-ri"
+              },
+              {
+                "label": "Asia & Pacific",
+                "url": "https://www.thejakartapost.com/asia/2026/11/27/bpom-assures-ladaku-pepper-safe-for-consumption-after-taiwan-rejection.html"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-27_AM",
     "date": "2026-11-27",
     "period": "早報",
