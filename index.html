@@ -47,7 +47,7 @@
           <i data-lucide="globe" class="w-5 h-5 text-sky-300"></i>
         </div>
         <div class="min-w-0">
-          <div class="flex items-center gap-2"><h1 class="text-base sm:text-lg font-extrabold tracking-tight truncate">Global &amp; Healthcare Info Hub</h1><span class="px-1.5 py-0.5 rounded bg-sky-500/30 border border-sky-400/40 text-[10px] font-bold text-sky-200 shrink-0">v5.5</span></div>
+          <div class="flex items-center gap-2"><h1 class="text-base sm:text-lg font-extrabold tracking-tight truncate">Global &amp; Healthcare Info Hub</h1><span class="px-1.5 py-0.5 rounded bg-sky-500/30 border border-sky-400/40 text-[10px] font-bold text-sky-200 shrink-0">v5.6</span></div>
           <p class="text-xs text-slate-300 truncate">全產業研報 × 全球生醫情報｜每日 07:30・16:30 同步</p>
         </div>
       </div>
@@ -375,7 +375,15 @@
   <script>
     const STORAGE_KEY = 'unified_info_hub_v6';
     const GH_TOKEN_KEY = 'unified_info_hub_gh_token';
-    const TODAY_STR = '2026-11-27';
+    function getTodayTaipeiStr() {
+      try {
+        return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+      } catch (_) {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+    }
+    let TODAY_STR = getTodayTaipeiStr();
 
     const COUNTRY_META = [
       { id: 'all', label: '全部國家', flag: '🌐', order: 0 },
@@ -762,6 +770,10 @@
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         const saved = raw ? Object.assign(defaults, JSON.parse(raw)) : defaults;
+        if (saved.periodDays && Number(saved.periodDays) > 0) {
+          saved.endDate = TODAY_STR;
+          saved.startDate = calcStartDate(TODAY_STR, Number(saved.periodDays));
+        }
         const params = new URLSearchParams(window.location.search);
         if (params.has('wl')) {
           const wlParam = params.get('wl').trim();
@@ -1939,6 +1951,18 @@
           }
         }
       } catch (_) {}
+
+      // 若遠端 JSON 有比目前 endDate 更新的日期，且處於滾動天數模式，自動推進截止日
+      const allRemoteDates = [
+        ...state.marketBriefs.map(b => normDate(b.date)),
+        ...state.biotechReports.map(r => normDate(r.date))
+      ].filter(Boolean).sort();
+      const latestRemote = allRemoteDates.length ? allRemoteDates[allRemoteDates.length - 1] : TODAY_STR;
+      if (latestRemote > TODAY_STR) TODAY_STR = latestRemote;
+      if (state.periodDays && Number(state.periodDays) > 0 && state.endDate < TODAY_STR) {
+        state.endDate = TODAY_STR;
+        state.startDate = calcStartDate(TODAY_STR, Number(state.periodDays));
+      }
 
       const params = new URLSearchParams(window.location.search);
       if (!params.has('wl') && state.watchlist.length === 0) {
