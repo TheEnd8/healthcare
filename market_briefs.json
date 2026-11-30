@@ -1,5 +1,139 @@
 [
   {
+    "id": "2026-11-30_AM",
+    "date": "2026-11-30",
+    "period": "早報",
+    "title": "【Info Hub】2026/11/30 早報",
+    "updatedAt": "2026-11-30 09:45",
+    "sections": [
+      {
+        "category": "總體經濟與美台股",
+        "items": [
+          {
+            "title": "台股年終行情可期，短線挑戰「黃仁勳辭職壓力區」43,500點",
+            "importance": 5,
+            "country": "TW",
+            "domain": "股市",
+            "summary": "上週五（27日）美股大漲，加上台股在選後逐步回歸基本面，引爆市場對年終行情的高度預期。四大投顧機構預估，多頭在集團與法人年底作帳帶動下，可望先挑戰「黃仁勳辭職壓力區」43,500點，全年封關更有機會上看44,000至46,000點。",
+            "trend": "12月上旬大盤將回歸基本面檢視，有望率先收復月線40,861點反壓，並力拚11月16日的43,500點長黑K棒高點的關卡。進入中下旬，外資操作進入年底長假模式，盤面主導權將交棒給內資，波段跌深集團股與投信法人作帳行情將成推升大盤主力。然而，市場仍須緊盯12月上旬登場的「黃仁勳周」及聯準會FOMC利率決策等新變數。",
+            "tickers": "台積電 (2330.TW), 鴻海 (2317.TW)",
+            "links": [
+              {
+                "label": "經濟日報",
+                "url": "https://money.udn.com/money/story/5607/9909660"
+              },
+              {
+                "label": "富聯網",
+                "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b9735d4b-741a-4720-8027-3121542f211c"
+              }
+            ]
+          },
+          {
+            "title": "西班牙保守黨贏得大選，極右派有望重返中央政府",
+            "importance": 4,
+            "country": "ES",
+            "domain": "政治",
+            "summary": "西班牙29日舉行國會大選，保守派人民黨贏得最多席次，社會勞工黨籍總理桑傑士承認敗選。開票接近完成時，人民黨與極右派聲音黨合計獲得49%選票，預計拿下187席，超過國會過半所需的176席。人民黨領袖費伊霍可望出任下任總理。",
+            "trend": "西班牙政權輪替將使歐洲主要經濟體的政治版圖進一步右移，極右派也將有機會直接參與中央政府決策。這也反映了歐洲在樓價、生活成本、移民問題等議題上的民意轉向。",
+            "tickers": "",
+            "links": [
+              {
+                "label": "經濟日報",
+                "url": "https://money.udn.com/money/story/5599/9909661"
+              },
+              {
+                "label": "中央社",
+                "url": "https://www.cna.com.tw/news/aopl/202611300003.aspx"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "科技硬體、AI 與衛星",
+        "items": [
+          {
+            "title": "華盛頓對AI產業的寬鬆時代或宣告落幕",
+            "importance": 5,
+            "country": "US",
+            "domain": "AI監管",
+            "summary": "《華爾街日報》報導指出，華盛頓對AI產業的寬鬆時代本週或宣告落幕。輝達執行長黃仁勳將於12月1日出席眾議院的閉門問詢，並於12月3日與商務部長盧特尼克一同出席參議院的公開聽證會，針對輝達AI晶片輸陸進行說明。",
+            "trend": "黃仁勳復職後首度面對國會公開質詢，不僅攸關輝達經營與投資人信心，也可能影響美國對中國的先進晶片出口政策。這預示著美國政府對AI產業的監管將趨於嚴格，可能對AI晶片出口、技術合作等方面產生深遠影響。",
+            "tickers": "輝達 (NVDA)",
+            "links": [
+              {
+                "label": "華爾街日報中文版",
+                "url": "https://china.cmail19.com/t/j-e-yhjhittt-jhirdhhjhi-p/"
+              },
+              {
+                "label": "經濟日報",
+                "url": "https://money.udn.com/money/story/5599/9909661"
+              }
+            ]
+          },
+          {
+            "title": "SpaceX與特斯拉接近達成合併協議，有望創史上最大企業併購紀錄",
+            "importance": 5,
+            "country": "US",
+            "domain": "企業併購",
+            "summary": "馬斯克領導的SpaceX與特斯拉正就全股票合併案進行磋商，最快可能在今年底前達成協議，也可能延至明年初。若交易完成，合併後企業估值將達3.4兆美元，有機會刷新全球史上最大企業併購紀錄。",
+            "trend": "此次合併有望進一步整合馬斯克的商業帝國，並在人工智能模型、晶片設計、數據中心及AI消費產品等領域產生深度協同效應。然而，合併方案須獲得超過半數特斯拉股份贊成，且需通過全球各地監管機構的批准，仍存在不確定性。",
+            "tickers": "特斯拉 (TSLA), SpaceX (SPCX)",
+            "links": [
+              {
+                "label": "富聯網",
+                "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b9735d4b-741a-4720-8027-3121542f211c"
+              },
+              {
+                "label": "華爾街日報",
+                "url": "https://www.wsj.com/articles/spacex-and-tesla-near-merger-deal-sources-say-11670000000"
+              }
+            ]
+          },
+          {
+            "title": "意法半導體STM32 Summit On Tour 2026台北場活動",
+            "importance": 3,
+            "country": "TW",
+            "domain": "半導體",
+            "summary": "意法半導體將於2026年12月15日在台北舉辦STM32 Summit On Tour 2026台北場活動，聚焦Physical AI、車用電子、數位電源、馬達控制與智慧控制等技術，並展示最新的STM32統一MCU平台及相關產品。",
+            "trend": "此次活動將探討AI、感測、即時控制、電源與安全在嵌入式設計中的新變化，顯示MCU在Physical AI與邊緣AI市場的重要性日益提升。意法半導體目標在2028年前將STM32營收較2025年翻倍，並爭取25%至30%市場份額。",
+            "tickers": "意法半導體 (STM)",
+            "links": [
+              {
+                "label": "STMicroelectronics",
+                "url": "https://go.st.com/v/ODU2LVBWUC03MTUAAAGlyPF3d03GYrOiR3uOwXPydPnU2f6ikY0qw_LkUYPq7Jqoi3LdFLLOztAdIDidfaIOW-HIaHI="
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "消費、零售與傳產",
+        "items": [
+          {
+            "title": "台灣銘板受邀參加法人說明會，轉型Web3金融科技",
+            "importance": 3,
+            "country": "TW",
+            "domain": "金融科技",
+            "summary": "台灣銘板（6593）受邀參加群益證券舉辦的法人說明會，說明公司營運狀況及未來展望。公司已正式從傳統製造業轉型為以區塊鏈技術為核心的數位金融科技服務公司。",
+            "trend": "台灣銘板的轉型策略包括冷錢包卡量產、國際交易所合作落地、CaaS（Card as a Service）跨境金融平台、跨境金融U卡服務與以太坊驗證節點等新事業。雖然短期內因新業務布局導致營收下滑與虧損，但長期來看，Web3轉型有望帶來中長期成長機會。",
+            "tickers": "台灣銘板 (6593.TW)",
+            "links": [
+              {
+                "label": "IR Trust Service",
+                "url": "https://forms.gle/udgHRUgRsY998rNJ7"
+              },
+              {
+                "label": "自立晚報",
+                "url": "https://www.idn.com.tw/news/news_content.php?catid=4&artid=20251120100"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-29_PM",
     "date": "2026-11-29",
     "period": "晚報",
