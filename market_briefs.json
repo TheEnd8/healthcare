@@ -4,23 +4,61 @@
     "date": "2026-11-30",
     "period": "晚報",
     "title": "【Info Hub】2026/11/30 晚報",
-    "updatedAt": "2026-11-30 14:20",
+    "updatedAt": "2026-11-30 16:36",
     "sections": [
       {
         "category": "總體經濟與美台股",
         "items": [
           {
-            "title": "迎接聖誕老人行情與美股支付巨頭投資展望",
-            "importance": 5,
-            "country": "US",
-            "domain": "總經與美股",
-            "summary": "1.隨著年底購物季到來，消費支付需求攀升， Visa 與 Mastercard 迎來年底送禮與節慶商機，法人看好聖誕老人行情表現。 2.同時市場聚焦 AI 基礎建設、資料中心資本支出及半導體產業鏈最新動態。",
-            "trend": "2.年底消費動能強勁可望支撐美股零售與支付類股表現，科技股則在伺服器與網通需求帶動下維持結構性成長。",
-            "tickers": "V, MA, TSMC, 2345.TW",
+            "title": "中國救市政策提振股市，但內需復甦仍脆弱",
+            "importance": 4,
+            "country": "CN",
+            "domain": "總經與政策",
+            "summary": "中國國務院於11月27日召開常務會議，要求加力發揮「國家隊」穩市作用，優化中央匯金公司的類「平準基金」功能，並為市場提供充足流動性保障。同時，滬、深、北交易所自11月30日起，將融資保證金比例下限由100%降至80%。這些政策訊號帶動A股與港股大反彈，上證指數上漲3.73%，科創50指數更飆升15.07%。然而，中國10月社會消費品零售總額年增僅0.4%，青年就業仍有壓力，顯示內需復甦不均。",
+            "trend": "摩根大通預計2027年滬深300指數上看4,800點，高盛與摩根士丹利則分別看向4,500點及4,550點。然而，政策支撐能否轉化為長期多頭，仍須看中國消費、就業、房市和企業獲利能否接棒。短期內，中國經濟呈現「區域性穩定、但整體復甦脆弱」的特徵，製造與服務業仍在收縮，復甦仍需政策配合與內需回暖支援。",
+            "tickers": "滬深300指數、科創50指數、恒生指數、恒生科技指數",
             "links": [
               {
-                "label": "美股投資週報",
-                "url": "https://drive.google.com/file/d/1Q735U8_vXeT-Su9SAIMUS1QZ8WEtHqbl/view?usp=drivesdk"
+                "label": "新浪財經",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERdVBxTPq6BHyxN1xNiq2PP1TB005vaHPG1Ne_MzBhzNlm21ZwF3AbmKCStjVMZr22RDCFUBUKZc6IaRfucAPfJsJIHFSF7tFx9upJSqkceKciZE4JzDAmAjysjUBFxWW_zC5MbkQ95qLhKKme88JqbiQuCl2B5YUS"
+              },
+              {
+                "label": "鉅亨網",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv3eq2EGtluBP65VoaT-gPd4nnKom-4yrPnoc9mFaueiEce1tFu6utEDXZvIUMV_pDe5VqYPFc1N6fiQUHlO8OFdKy5l0o4w1HLTTfBcOs8960QkAZ3ouMhQ8blro8xbhHqhvBPQYXvySsrunb--G4GUijzoNMq4St"
+              }
+            ]
+          },
+          {
+            "title": "日本10月零售銷售強勁，工業產出下滑，央行維持漸進升息路線",
+            "importance": 3,
+            "country": "JP",
+            "domain": "總經與央行政策",
+            "summary": "日本10月零售銷售年增3.6%，超出市場預期，為連續第八個月年增，並創下5月以來最大擴張。然而，工業生產月減1.6%，遠低於市場預估，顯示製造業動能不穩。日本央行行長上田和夫重申將採取「漸進式」加息路線，並指出核心物價指標的底層通膨大致接近2%目標。",
+            "trend": "短期內日本經濟呈現「消費強、製造弱」的雙軌走勢。未來數月應重點關注工業產出與出口資料能否回穩、核心與底層通膨是否持續維持在2%左右，以及央行在12月會議的措辭與利率路徑指引。投資人應密切追蹤消費者支出趨勢與製造業訂單變化，並準備因應利率逐步上升下的資金成本與匯率風險。",
+            "tickers": "日經225指數、日圓",
+            "links": [
+              {
+                "label": "美股放大鏡",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAxGn4ynZXbwMWgW5mwgFnOKvybh_NDP3ZLEEIikOFcMbPpg2aMK4GcBTnXk-Sl4icmZMRqjOmwRTp0QKGkDX-QtdpnJ44N7xE_TCMp4Ea1G8k-ppR7021zMa0pqqdGXJ3K5gVfTlAmN4K5UF13vDcE6ifqceLPHb-7287KvBxkNom7hVsNXrmJoEnADvUY5i7SDj6Vg=="
+              },
+              {
+                "label": "新浪財經",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERdVBxTPq6BHyxN1xNiq2PP1TB005vaHPG1Ne_MzBhzNlm21ZwF3AbmKCStjVMZr22RDCFUBUKZc6IaRfucAPfJsJIHFSF7tFx9upJSqkceKciZE4JzDAmAjysjUBFxWW_zC5MbkQ95qLhKKme88JqbiQuCl2B5YUS"
+              }
+            ]
+          },
+          {
+            "title": "台灣2026年經濟成長率上修至13.28%，創近48年新高，AI需求為主要動能",
+            "importance": 5,
+            "country": "TW",
+            "domain": "總經與產業",
+            "summary": "行政院主計總處最新預測，2026年台灣經濟成長率將達13.28%，高於8月預估的11.05%，有望創下1978年以來、近48年的最高成長紀錄。AI需求持續強勁，帶動台灣半導體及科技產品出口成長，是推升經濟成長的重要動能。其中，台積電受惠於先進製程及AI晶片需求增加，成為支撐台灣科技產業出口的重要企業。",
+            "trend": "展望2027年，主計總處將經濟成長率預測上修至6.51%。然而，美國AI監管政策、晶片出口管制及關稅變化，仍是影響後續經濟表現的重要變數。隨著AI基礎設施投資規模持續擴大，市場也開始關注美國客戶後續採購動能是否出現變化。",
+            "tickers": "台積電 (2330.TW)、輝達 (NVDA)、蘋果 (AAPL)",
+            "links": [
+              {
+                "label": "科技島",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtJOE52PpRP5vX57UjHd9wDuaWb3o-RD0nEbfL56e6NZU_A1FKZ-5nQdrwUcDccL2wwR9YksIBa3weBmYrAfetX7rvsPySVOXwoA7oGETN-ZbBbdu1vN6_1dp-HorrTaP_cMIMJ67EdHsYwLzQ"
               }
             ]
           }
@@ -30,21 +68,40 @@
         "category": "科技硬體、AI 與衛星",
         "items": [
           {
-            "title": "AI 時代資安防護升級與網通供應鏈動態",
+            "title": "SpaceX獲准發射百萬顆衛星打造軌道AI資料中心，低軌衛星概念股受惠",
             "importance": 5,
-            "country": "TW",
-            "domain": "科技硬體與資安",
-            "summary": "1.凱基美股ETF週報指出，AI 時代攻防升級，資安產業（HACK、BUG）迎來結構性成長。 2.同步觀察 JPM 與各大外資針對台積電、智邦等 AI 資料中心與網通指標廠的最新研究報告，AI 基礎設施需求依然強韌。",
-            "trend": "2.邊緣 AI 帶動架構轉型，嵌入式虛擬化與高速網通交換器（如 800G 升級）將成為 2027 年成長主旋律。",
-            "tickers": "2345.TW, TSMC, HACK",
+            "country": "US",
+            "domain": "太空科技與AI",
+            "summary": "美國聯邦通訊委員會（FCC）於11月25日正式發出有條件許可，核准SpaceX部署多達100萬顆衛星，用於名為「StarMind」的太空軌道人工智慧（AI）資料中心計畫。這是美國史上首次核發太空資料中心衛星星座許可，代表全球算力競賽正式從地面電網延伸至近地軌道。SpaceX計畫使用輝達（Nvidia）Vera Rubin處理器在太空中直接處理AI工作負載。",
+            "trend": "此授權案為期至2040年，SpaceX必須在2033年11月25日前讓第一座軌道站進入服役狀態，並分階段完成衛星部署。預計StarMind將於2027年第三季開始發射。此計畫將推升衛星PCB、高頻材料、射頻元件及光通訊需求，相關台廠供應鏈如華通（2313）、昇達科（3491）、兆赫（2485）等可望受惠。",
+            "tickers": "華通 (2313.TW)、昇達科 (3491.TW)、兆赫 (2485.TW)、燿華 (2367.TW)、敬鵬 (2355.TW)、鴻海 (2317.TW)、廣達 (2382.TW)、中美晶 (5483.TW)、盟立 (2464.TW)、元晶 (6443.TW)、聯合再生 (3576.TW)",
             "links": [
               {
-                "label": "凱基美股ETF週報",
-                "url": "https://drive.google.com/file/d/1m9DySUH-PRgbmERSUKoVyDVBDtwI0_uL/view?usp=drivesdk"
+                "label": "PCHOME NEWS",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSE2G2EFrH98xRYdBVH63hTJfrC7oyoToy9h1dcukYC44-jNxGQmhywzpLFBJ7b_QykaRQZ59gzffPj70WSNrlgALigI6qthB_MYJkf-QQKyAhgO3iyK5IeK4JvoXim0ofRseBuPgdLCMU-NW79zObXazm0VRQ53yfrmI9wFUZ3rqcqkccZLnA-yh3ckXhGw=="
               },
               {
-                "label": "智邦研究報告",
-                "url": "https://drive.google.com/file/d/1oxMKci3LsRqFkVL6Sol-OfPkGiL7_wDt/view?usp=drivesdk"
+                "label": "鉅亨網",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOMlsKhnRrzodXfDvfEdmuYe4_hOUi8t640VAk-ZfmHdq3gbrll4NJTPa_hvKQKBMqa_yv5WJLtvQCZLfEIZz7zos23vpxb3o-mknRjRrDVDBZgkjox_sKMi019J2ZdZ8i"
+              },
+              {
+                "label": "商傳媒",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTSon_0dHlQaZ13eDf3PDzLrl8tyexMuFxiufb3cwUnbA2K0N_dCNxERDACFh0P_6EQ16MJ_TZuWG1sWJiZQMxFuWa8VUK-e0OyPUim9lWuOF4S2hEq3kugjjh34cyyETbUC10R82Ut9KDc53keSzOj9HlGu5VfBBR-KTdwa3qJJFSKPlTkDjdcak9zVsCf68325jk055G-EwoV5eAaBi411yoPtUGamRKKqCORVousFkLNcbzKrFsbGpqS93af7fWYrs0uQbrxkPVSpHwQDgvGF6Upr4WriWOtiqEa45R7uUXwzFLHrH0AJDDDgRrphT3Jwz1jwTOMOVDkJRglj_r3IbqC4n5ovi2ShI7NMKr"
+              }
+            ]
+          },
+          {
+            "title": "MLCC市場「AI強、消費弱」分化持續擴大，合約價漲勢延續",
+            "importance": 4,
+            "country": "Global",
+            "domain": "電子零組件",
+            "summary": "根據TrendForce最新MLCC產業研究，美國通膨黏性推升利率，加上AI應用占據關鍵零組件產能、推高終端售價，壓抑消費性電子在年底旺季的買氣，導致MLCC需求呈現「AI強、消費弱」的分化。2026年第四季ODM對日韓廠的消費性電子MLCC訂單量季減20-25%，而AI伺服器市場訂單則維持穩健，預估2027年第一季仍將季增約5%。",
+            "trend": "AI用MLCC缺口持續擴大，短缺範圍由GPU主板的高容一般品，延伸至CPU周邊電源線路，以及交換器、加速卡與光通訊模組所需的通訊用特規品，預估缺口將延續至2027年上半年。日、韓大廠2027年幾乎沒有新增產能，將產能集中於AI規格，導致消費規產品供給減少。預計2027年第一季MLCC合約價將延續漲勢，日、韓廠以控量與分品項調漲為主，台、陸系廠則承接外溢訂單。",
+            "tickers": "無特定個股，關注MLCC供應商",
+            "links": [
+              {
+                "label": "經濟日報",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtWrEiJ5CeOJEtppY4_O36NqgsJ2E1PNn9T_oxIF7U1sXGxGTEFVmnxzQmGBOZHOUW_lZYYPqgpDmtVR__BdF9WzV0NXDecXn6DKZ_k_wFP_x3oel1FH4c-Gi5qKFLH3OTGb7h5B2TSdGZlbN5qZS16XjDRK4rNZ1179ZFtkw_VtMp"
               }
             ]
           }
@@ -54,21 +111,17 @@
         "category": "消費、零售與傳產",
         "items": [
           {
-            "title": "AI for Pets 創新徵件與航空旅遊產業展望",
-            "importance": 4,
-            "country": "TW",
-            "domain": "消費與傳產",
-            "summary": "1.法國皇家寵物食品祭出百萬總獎金舉辦 AI for Pets 創新徵件計畫，聚焦毛孩優質生活提案。 2.長榮航等傳產航空指標受惠客運與解封後供應鏈復甦，法人持續追蹤運價與載客率表現。",
-            "trend": "2.跨領域 AI 應用逐步滲透至寵物經濟與日常消費零售，傳統產業則透過數位轉型與節慶商機穩健獲利。",
-            "tickers": "2618.TW",
+            "title": "黑色星期五購物節提前開跑，AI比價成日常，消費者囤積日用品",
+            "importance": 3,
+            "country": "US",
+            "domain": "消費與零售",
+            "summary": "美國零售業年度購物節慶黑色星期五提前開跑，品牌與零售商早在整個月前就推出大幅折扣。消費者開始利用折扣補貨日常生活必需品，同時完成耶誕採購清單。人工智慧工具與成本意識正影響消費者何時、何地、如何以及購買什麼商品。",
+            "trend": "實體店在耶誕購物季仍拿下多數消費支出，但電子商務占比逐年攀升。Adobe預期黑色星期五當天電視平均折扣達23%，Salesforce則指出服裝、家居用品與健康美容商品折扣最深，其中健康美容產品平均折扣預估達33%。分析師與經濟學家將密切關注感恩節到「網路星期一」這5天的零售數據，以判斷消費者財務韌性及新年後的商業展望。",
+            "tickers": "無特定個股，關注零售業相關企業",
             "links": [
               {
-                "label": "數位時代",
-                "url": "https://edm.bnext.com.tw/2026_royalcanin/EDM01/images/hero.png"
-              },
-              {
-                "label": "長榮航研究報告",
-                "url": "https://drive.google.com/file/d/1tvBB0hgE7_eBSaZRFeWiwrdXCTzJcHhF/view?usp=drivesdk"
+                "label": "風傳媒",
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7KfNA0ryA7QE9KTVTdhbHk-X1wJEi35Fr_3evp2NpTHFobsE78cjjc5RdwGSUVrTqx4KrfUgetgHsvdE3PAGOiguxNONGeJlIyvJd5jCeTC4XNwQmpCzXVk_bj7XMAvI="
               }
             ]
           }
