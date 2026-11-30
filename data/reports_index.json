@@ -3,37 +3,73 @@
     "id": "2026-11-30-pm",
     "date": "2026/11/30",
     "session": "晚報",
-    "headline": "臺灣生醫產業受惠四大利多營運起飛，諾貝爾獎得主坂口志文訪台深化台日生醫合作",
+    "headline": "浩鼎、鼎晉生技因重大消息暫停交易，藥華藥口服GLP-1學名藥獲美韓授權，外泌體純化技術有新進展。",
     "topics": [
-      "生技業四利多營運起飛",
-      "諾貝爾生醫獎得主坂口志文訪台",
-      "臺灣醫療科技展規模空前",
-      "Lotus Pharmaceutical口服GLP-1學名藥授權"
+      "浩鼎、鼎晉生技暫停交易待公布重大消息",
+      "藥華藥取得口服Semaglutide學名藥美韓獨家商業化權利",
+      "明基透析與陞醫生技合作提升外泌體純化技術",
+      "FDA查廠準備與應對策略"
     ],
     "co": [
       {
         "ticker": "6446.TW",
         "name": "藥華藥",
-        "price": "1,175元",
-        "change": "▲ +9.3%",
+        "price": "1,220元",
+        "change": "▲ +5.17%",
         "date": "2026/11/30",
         "importance": 5,
-        "summary": "受惠臺灣生技業四大利多政策與市場共振，營運表現強勁並備受創新板報告肯定。",
-        "analysis": "新藥實質銷售成長帶動基本面，搭配政策利多與國際展會曝光，吸引資金持續駐足。",
-        "url": "https://www.ctee.com.tw/news/20261130700226-430201",
-        "source": "工商時報"
+        "summary": "藥華藥與西班牙Galenicum Health簽署獨家授權與供應協議，取得口服Semaglutide學名藥在美國、韓國的獨家商業化權利，並獲得台灣、香港、泰國、越南、菲律賓、馬來西亞、印尼和新加坡等八個亞洲市場的商業化授權。此舉將其GLP-1產品線從注射劑擴展至口服劑型，並首次將美國市場納入授權範圍。",
+        "analysis": "此協議有助於藥華藥擴大其在GLP-1藥物市場的佈局，特別是進入潛力龐大的口服Semaglutide市場。雖然美國市場的實際上市仍需視專利和法規審查進度，但亞洲市場的商業化權利將提供穩定的成長動能。此舉有望提升公司長期營收與獲利能力。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENqy6q1Zg7i3I87Ltr1_9cquS_iM8XvzPTlO6VxbCUBR62uVgyElSZ-bp7a-EAW5DoAeGYW2Z7G0x9GkENUUtesGzhLu9XVhKXHGXXGts2muNNMyfjLBmz-RApUuDb8QEtXTrx5hhEtNnD3TA948g=",
+        "source": "Lotus Pharmaceutical"
       },
       {
-        "ticker": "1795.TW",
-        "name": "美時",
-        "price": "285元",
-        "change": "▲ +1.5%",
-        "date": "2026/11/27",
-        "importance": 4,
-        "summary": "宣布簽署美國與南韓口服GLP-1學名藥授權及供應協議。",
-        "analysis": "搶進全球龐大的減肥與糖尿病口服胜肽學名藥市場，為未來中長期營運添重大動能。",
-        "url": "https://drive.google.com/file/d/1QV3lvmOt8YrCLKMfKdzc5f2nlxeokY5_/view?usp=drivesdk",
-        "source": "Taiwan BIO Weekly"
+        "ticker": "BLSM",
+        "name": "BlossomHill Therapeutics",
+        "price": "14.59美元",
+        "change": "●",
+        "date": "2026/11/30",
+        "importance": 3,
+        "summary": "BlossomHill Therapeutics (BLSM) 最新股價為14.59美元，近期無重大新聞事件。",
+        "analysis": "目前無重大消息，投資人應持續關注公司公告及市場動態。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcMNzYX8TPVxWEnoGHoCDEFyoUvN-x9wjqsumhXa6wV74LD5j_miaMaU3FZ4FHFDzghUxByPPZ8hyb2U7-YcW0oBDhk_FZBkrxSOt0K2MGgrsxvevvV_t1IVuvy7PsTBspE3Q-aJDYd0HROItJ4nKaabo0dN0=",
+        "source": "Investing.com"
+      },
+      {
+        "ticker": "INDV",
+        "name": "Indivior Pharmaceuticals Inc",
+        "price": "36.28美元",
+        "change": "●",
+        "date": "2026/11/30",
+        "importance": 3,
+        "summary": "Indivior Pharmaceuticals Inc (INDV) 最新股價為36.28美元，近期無重大新聞事件。",
+        "analysis": "目前無重大消息，投資人應持續關注公司公告及市場動態。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaHhHOAiJ-0Ra7MIS1QAl6WlyFfgLsxmHgqHWVzi6VUl11ds_jKh0NDB0tOK_b9I8LElJ1Y654vjfpxRk8cG8qdd213LmFWcd6Sbjo0kVodTDvXuPCsonfNbEsMnO3jGZF",
+        "source": "財報狗"
+      },
+      {
+        "ticker": "6785.TW",
+        "name": "鼎晉生技",
+        "price": "暫停交易",
+        "change": "●",
+        "date": "2026/11/30",
+        "importance": 5,
+        "summary": "鼎晉生技（7876）因有重大事項待公布，自2026年11月30日起暫停交易，預計於下午4時召開重大訊息說明記者會，公布新型肉毒桿菌素OBI-858第三期臨床試驗相關數據。",
+        "analysis": "肉毒桿菌素OBI-858的解盲結果將對鼎晉生技的未來發展產生重大影響。若數據符合預期，將有助於公司申請藥證並推動產品上市，進而提升公司價值。投資人應密切關注記者會結果。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETCJL1hcDIqBoLtZCiUN6FdAidOWNSjjlehgO5Ykg4IHwPwValgB1MkQAycJR-pq9AJLadTom-d-E47nbNKcO-nsWvJ89XQ9iHdmtCSpk-3bB7MDp__ntWXv0izary6fs=",
+        "source": "風傳媒"
+      },
+      {
+        "ticker": "6847.TW",
+        "name": "浩鼎",
+        "price": "暫停交易",
+        "change": "●",
+        "date": "2026/11/30",
+        "importance": 5,
+        "summary": "浩鼎（4174）因有重大事項待公布，自2026年11月30日起暫停交易，預計於下午4時召開重大訊息說明記者會，公布旗下子公司鼎晉生技新型肉毒桿菌素OBI-858第三期臨床試驗相關數據。",
+        "analysis": "浩鼎作為鼎晉生技的母公司，其股價表現將受鼎晉生技肉毒桿菌素解盲結果的影響。若解盲成功，將對浩鼎的股價產生正面催化作用。此外，浩鼎日前與諾華簽署ADC平台技術合作暨授權協議，取得3,000萬美元簽約金，也為公司帶來利多。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETCJL1hcDIqBoLtZCiUN6FdAidOWNSjjlehgO5Ykg4IHwPwValgB1MkQAycJR-pq9AJLadTom-d-E47nbNKcO-nsWvJ89XQ9iHdmtCSpk-3bB7MDp__ntWXv0izary6fs=",
+        "source": "風傳媒"
       }
     ],
     "reg": [
@@ -41,42 +77,52 @@
         "agency": "TFDA",
         "date": "2026/11/30",
         "importance": 4,
-        "title": "臺灣醫療科技展與創新板生醫政策發布",
-        "detail": "證交所攜手國家級智庫發布創新板產業洞察，並舉辦規模空前的醫療科技展，吸引27國代表團。",
-        "analysis": "顯示臺灣正加速推動生醫資本市場與國際技術對接，提升前瞻生醫產業能見度。",
-        "url": "https://www.ctee.com.tw/news/20261130700226-430201",
-        "source": "工商時報"
+        "title": "鼎晉生技新型肉毒桿菌素OBI-858第三期臨床試驗解盲結果",
+        "detail": "鼎晉生技研發的肉毒桿菌素OBI-858，原訂於2026年11月公布解盲結果，若臨床試驗數據符合預期，將規劃於2027年第1季向衛福部食品藥物管理署（TFDA）申請藥證。",
+        "analysis": "此解盲結果將直接影響OBI-858能否順利申請藥證並上市，對鼎晉生技及母公司浩鼎的未來營運至關重要。若成功，將為台灣生技產業在醫美領域增添新動能。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETCJL1hcDIqBoLtZCiUN6FdAidOWNSjjlehgO5Ykg4IHwPwValgB1MkQAycJR-pq9AJLadTom-d-E47nbNKcO-nsWvJ89XQ9iHdmtCSpk-3bB7MDp__ntWXv0izary6fs=",
+        "source": "風傳媒"
+      },
+      {
+        "agency": "FDA",
+        "date": "2026/11/30",
+        "importance": 3,
+        "title": "FDA查廠準備與應對指南",
+        "detail": "生技產業深耕學院發布FDA查廠的準備、應對及後續回覆指南，強調查廠通知後的四階段流程、工廠簡介簡報、FSMA預防性控制與PCQI、483缺失回覆、Import Alert扣留與除名等實務操作。",
+        "analysis": "對於有意進入美國市場的生技公司而言，了解並妥善準備FDA查廠至關重要。這份指南提供了實用的建議，有助於企業降低查廠風險，確保產品順利輸美。特別是對於新興生技公司，應提早規劃並建立完善的品質管理系統。",
+        "url": "https://h.itpison.com/hl/5b256022/5811ccb6/d67e0d4/6721e32.8e44868/907b9ad/82af447/f1d/1311/800.htm",
+        "source": "生技產業深耕學院"
       }
     ],
     "cat": [
       {
-        "asset": "美時 (1795.TW)",
-        "type": "授權與供應協議",
-        "date": "2026/11/27",
+        "asset": "口服Semaglutide學名藥 (藥華藥)",
+        "type": "授權協議",
+        "date": "2026/11/26",
         "importance": 5,
         "outcome": "優於預期",
-        "note": "成功簽署美國與南韓口服GLP-1學名藥授權及供應合約",
-        "analysis": "凸顯其高技術門檻複雜學名藥的國際市場競爭力，開拓成長新曲線。",
-        "url": "https://drive.google.com/file/d/1QV3lvmOt8YrCLKMfKdzc5f2nlxeokY5_/view?usp=drivesdk",
-        "source": "Taiwan BIO Weekly"
+        "note": "藥華藥取得西班牙Galenicum Health口服Semaglutide學名藥在美國、韓國的獨家商業化權利，以及八個亞洲市場的商業化授權。",
+        "analysis": "此協議使藥華藥在GLP-1藥物市場的佈局更加完整，涵蓋口服與注射劑型，並將市場擴展至美國，有望顯著提升公司未來的市場競爭力與營收潛力。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENqy6q1Zg7i3I87Ltr1_9cquS_iM8XvzPTlO6VxbCUBR62uVgyElSZ-bp7a-EAW5DoAeGYW2Z7G0x9GkENUUtesGzhLu9XVhKXHGXXGts2muNNMyfjLBmz-RApUuDb8QEtXTrx5hhEtNnD3TA948g=",
+        "source": "Lotus Pharmaceutical"
       }
     ],
     "deep": [
       {
         "cat": "技術突破",
         "date": "2026/11/30",
-        "importance": 5,
-        "title": "揭開免疫系統煞車機制：諾貝爾生醫獎得主坂口志文訪台促台日生醫深度合作",
-        "summary": "諾貝爾生醫獎得主坂口志文訪台，深入探討調節性T細胞與免疫煞車機制，並促進臺日生醫界研發合作。",
-        "background": "隨著癌症免疫療法與自體免疫疾病治療需求急劇上升，調節性T細胞（Treg）的調控成為全球生醫界兵家必爭之地。",
-        "impact": "有助於臺灣學研機構與日本頂尖生醫團隊對接，加速免疫調節新藥的臨床轉化效率。",
-        "forecast": "未來數年內，臺日雙方在癌症免疫與自體免疫領域的授權及共同開發案有望顯著增加。",
+        "importance": 4,
+        "title": "明基透析與陞醫生技合作提升外泌體純化技術",
+        "summary": "佳世達集團旗下明基透析與陞醫生技合作，整合切向流過濾（TFF）設備、中空纖維膜過濾器及外泌體純化技術，成功將外泌體純度提升至99.9%以上，並維持其脂質雙層囊泡結構完整及活性穩定。",
+        "background": "生技產業逐步朝向規模化發展，穩定的製程技術與設備供應成為重要環節。明基透析將原本應用於血液透析器製造的核心技術延伸至外泌體純化，結合集團研發資源，拓展生醫製程耗材與設備市場。陞醫生技則自主開發了Bio-Pulsed生化脈衝技術與超純化萃取技術。",
+        "impact": "此合作將強化台灣自主生醫製程供應鏈，提供更高效、高品質的外泌體純化解決方案，有助於加速外泌體在再生醫學、精準醫療等領域的應用與發展。高純度的外泌體對於臨床研究與治療具有關鍵意義。",
+        "forecast": "未來雙方將持續支援生技業者從研發、試量產到製程放大的需求，並將相關應用於2026台灣醫療科技展展出。預期此技術將在生醫製程領域產生更廣泛的影響，吸引更多合作夥伴。",
         "companies": [
-          "藥華藥 (6446.TW)",
-          "浩鼎 (4174.TW)"
+          "明基透析",
+          "陞醫生技"
         ],
-        "url": "https://www.ctee.com.tw/news/20261130700226-430201",
-        "source": "台灣生物產業發展協會"
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfWKdq-OmkXYXBDfLIm_4E5FNyDaD3dY893ubi2KcEmN8Hodzle8X8-IeV2G7LuGOEqmMCay0TCwVxFYSiJqx53FVBpKFfFwGunI8hm0rfTZN_msCm2K3x9ySD59sN",
+        "source": "樂聯網"
       }
     ]
   },
