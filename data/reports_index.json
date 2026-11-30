@@ -1,5 +1,86 @@
 [
   {
+    "id": "2026-11-30-pm",
+    "date": "2026/11/30",
+    "session": "晚報",
+    "headline": "臺灣生醫產業受惠四大利多營運起飛，諾貝爾獎得主坂口志文訪台深化台日生醫合作",
+    "topics": [
+      "生技業四利多營運起飛",
+      "諾貝爾生醫獎得主坂口志文訪台",
+      "臺灣醫療科技展規模空前",
+      "Lotus Pharmaceutical口服GLP-1學名藥授權"
+    ],
+    "co": [
+      {
+        "ticker": "6446.TW",
+        "name": "藥華藥",
+        "price": "1,175元",
+        "change": "▲ +9.3%",
+        "date": "2026/11/30",
+        "importance": 5,
+        "summary": "受惠臺灣生技業四大利多政策與市場共振，營運表現強勁並備受創新板報告肯定。",
+        "analysis": "新藥實質銷售成長帶動基本面，搭配政策利多與國際展會曝光，吸引資金持續駐足。",
+        "url": "https://www.ctee.com.tw/news/20261130700226-430201",
+        "source": "工商時報"
+      },
+      {
+        "ticker": "1795.TW",
+        "name": "美時",
+        "price": "285元",
+        "change": "▲ +1.5%",
+        "date": "2026/11/27",
+        "importance": 4,
+        "summary": "宣布簽署美國與南韓口服GLP-1學名藥授權及供應協議。",
+        "analysis": "搶進全球龐大的減肥與糖尿病口服胜肽學名藥市場，為未來中長期營運添重大動能。",
+        "url": "https://drive.google.com/file/d/1QV3lvmOt8YrCLKMfKdzc5f2nlxeokY5_/view?usp=drivesdk",
+        "source": "Taiwan BIO Weekly"
+      }
+    ],
+    "reg": [
+      {
+        "agency": "TFDA",
+        "date": "2026/11/30",
+        "importance": 4,
+        "title": "臺灣醫療科技展與創新板生醫政策發布",
+        "detail": "證交所攜手國家級智庫發布創新板產業洞察，並舉辦規模空前的醫療科技展，吸引27國代表團。",
+        "analysis": "顯示臺灣正加速推動生醫資本市場與國際技術對接，提升前瞻生醫產業能見度。",
+        "url": "https://www.ctee.com.tw/news/20261130700226-430201",
+        "source": "工商時報"
+      }
+    ],
+    "cat": [
+      {
+        "asset": "美時 (1795.TW)",
+        "type": "授權與供應協議",
+        "date": "2026/11/27",
+        "importance": 5,
+        "outcome": "優於預期",
+        "note": "成功簽署美國與南韓口服GLP-1學名藥授權及供應合約",
+        "analysis": "凸顯其高技術門檻複雜學名藥的國際市場競爭力，開拓成長新曲線。",
+        "url": "https://drive.google.com/file/d/1QV3lvmOt8YrCLKMfKdzc5f2nlxeokY5_/view?usp=drivesdk",
+        "source": "Taiwan BIO Weekly"
+      }
+    ],
+    "deep": [
+      {
+        "cat": "技術突破",
+        "date": "2026/11/30",
+        "importance": 5,
+        "title": "揭開免疫系統煞車機制：諾貝爾生醫獎得主坂口志文訪台促台日生醫深度合作",
+        "summary": "諾貝爾生醫獎得主坂口志文訪台，深入探討調節性T細胞與免疫煞車機制，並促進臺日生醫界研發合作。",
+        "background": "隨著癌症免疫療法與自體免疫疾病治療需求急劇上升，調節性T細胞（Treg）的調控成為全球生醫界兵家必爭之地。",
+        "impact": "有助於臺灣學研機構與日本頂尖生醫團隊對接，加速免疫調節新藥的臨床轉化效率。",
+        "forecast": "未來數年內，臺日雙方在癌症免疫與自體免疫領域的授權及共同開發案有望顯著增加。",
+        "companies": [
+          "藥華藥 (6446.TW)",
+          "浩鼎 (4174.TW)"
+        ],
+        "url": "https://www.ctee.com.tw/news/20261130700226-430201",
+        "source": "台灣生物產業發展協會"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-am",
     "date": "2026/11/30",
     "session": "早報",
@@ -7672,175 +7753,6 @@
         "status": "已完成 (completed)",
         "outcome": "預期發生",
         "note": "成功核准 (Accelerated Approval)",
-        "url": ""
-      },
-      {
-        "asset": "GILD IDEAL 臨床",
-        "type": "Phase 3 臨床試驗數據讀出",
-        "date": "2026/11/05",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Positive)",
-        "url": ""
-      },
-      {
-        "asset": "RVMD RASONQUE (daraxonrasib)",
-        "type": "Q3 財報與首季銷售",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "大幅優於預期 (Blowout Beat)",
-        "url": ""
-      },
-      {
-        "asset": "NVO Wegovy / Ozempic",
-        "type": "Q3 財報與全年指引",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Beat & Raised)",
-        "url": ""
-      },
-      {
-        "asset": "ABBV / Roche Venetoclax",
-        "type": "FDA 學名藥審查",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "符合預期",
-        "note": "(Approved)",
-        "url": ""
-      }
-    ],
-    "deep": []
-  },
-  {
-    "id": "2026-11-06-pm",
-    "date": "2026/11/06",
-    "session": "晚報",
-    "window": "2026/11/06",
-    "headline": "重點個股、五大藥監與催化劑追蹤",
-    "topics": [
-      "6446.TW 藥華藥 6446.TW 藥華藥",
-      "6785.TW 昱展新藥 6785.TW 昱展新藥",
-      "6847.TW 普瑞博 6847.TW 普瑞博",
-      "INDV / SUPN Indivior / Supernus INDV / SUPN Indivior / Supernus",
-      "JNJ Johnson & Johnson",
-      "RVMD Revolution",
-      "GILD Gilead"
-    ],
-    "co": [
-      {
-        "ticker": "6446.TW 藥華藥",
-        "name": "6446.TW 藥華藥",
-        "price": "1,245.00 元 ▲ +40.00 (+3.32%) 2026/11/06",
-        "change": "●",
-        "date": "10月營收年增翻倍報喜，今日買盤大舉湧入大漲 40 元收 1,245 元（盤中最高 1,255 元）；真性紅血球增多症 (PV) 美日處方續創高，原發性血小板增多症 (ET) 蓄水池效益蓄勢待發，引領生技千金股多頭氣勢。",
-        "summary": "美日商業化放量創高，骨髓纖維化與 ET 三期推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6785.TW 昱展新藥",
-        "name": "6785.TW 昱展新藥",
-        "price": "78.90 元 ▼ -5.10 (-6.07%) 2026/11/06",
-        "change": "●",
-        "date": "11/05 董事會通過 Q3 財務報告，今日股價隨中小型生技回檔整理收 78.90 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 合併落地後全球授權專案按計劃推進。",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6847.TW 普瑞博",
-        "name": "6847.TW 普瑞博",
-        "price": "67.60 元 ▼ -0.74 (-1.08%) 2026/11/06",
-        "change": "●",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "INDV / SUPN Indivior / Supernus",
-        "name": "INDV / SUPN Indivior / Supernus",
-        "price": "$36.20 ● 2026/11/05 基準",
-        "change": "●",
-        "date": "2026/11/03 合併生效與新交易架構落地；雙方全面整併中樞神經疾病與鴉片類成癮治療專科管線，Q3 淨利 1.37 億美元提供充沛現金流。",
-        "summary": "進入業務整併期，擴大美國市場專科商業化通路與臨床綜效。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      }
-    ],
-    "reg": [
-      {
-        "agency": "JNJ Johnson & Johnson",
-        "date": "$162.80 ▲ +1.4% (2026/11/05)",
-        "title": "2026/11/05 美國 FDA 正式授予 RYBREVANT FASPRO（amivantamab + hyaluronidase 皮下劑型）加速核准，成為首款且唯一針對晚期頭頸鱗狀細胞癌 (HNSCC) 之 EGFR/MET 雙特異性抗體皮下療法。",
-        "detail": "皮下雙抗突破實體瘤新適應症，給藥時間縮短至數分鐘，大幅強化腫瘤管線壁壘。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "RVMD Revolution",
-        "date": "$51.80 ▲ +4.6% (2026/11/05)",
-        "title": "2026/11/04 盤後公布 Q3 財報，首款 RAS(ON) 抑制劑 RASONQUE (daraxonrasib) 首季商業化營收達 1.976 億美元（市場預估僅 2,560 萬美元），爆發力震撼華爾街並迅速納入 NCCN 指引。",
-        "detail": "打破 RAS 不可成藥魔咒，商業放量超預期，帶動股價年內漲幅逾 134%。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "GILD Gilead",
-        "date": "$88.40 ▲ +1.8% (2026/11/05)",
-        "title": "2026/11/05 公布三期 IDEAL 試驗取得積極陽性結果；Q3 財報受惠 HIV 產品線營收激增全面超預期，進一步強化長期獲利韌性。",
-        "detail": "抗病毒基本盤極為穩固，腫瘤與長效 PrEP 管線進入收割期。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "SMMT Summit",
-        "date": "$16.50 ▲ +3.1% (2026/11/05)",
-        "title": "Ivonescimab 針對 EGFR-TKI 經治非小細胞肺癌二線治療之美國 FDA PDUFA 決策日（2026/11/14）進入倒數一週，市場押注雙抗超越 PD-(L)1 單抗之監管里程碑。",
-        "detail": "全球肺癌免疫治療標竿事件，審查結果將牽動全球腫瘤雙抗板塊估值體系。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "NVO Novo Nordisk",
-        "date": "$119.50 ▲ +0.3% (2026/11/05)",
-        "title": "2026/11/04 公布 Q3 財報獲利超預期並上調全年營收指引，Wegovy 與 Ozempic 減重代謝雙引擎持續放量，產能瓶頸有效改善。",
-        "detail": "與禮來在 GLP-1 市場雙寡頭優勢持續擴大，現金流極為充沛。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "TMO / DHR Thermo / Danaher",
-        "date": "$533.00 / $241.80 ● 持穩築底",
-        "title": "生技新藥融資回溫與大型藥廠研發外包需求重啟，歐美 CDMO 生物製劑與質體代工產能訂單能見度改善。",
-        "detail": "生命科學工具與消耗品板塊處於築底溫和復甦階段。",
-        "url": "",
-        "source": "來源"
-      }
-    ],
-    "cat": [
-      {
-        "asset": "JNJ RYBREVANT FASPRO",
-        "type": "FDA 加速核准決策",
-        "date": "2026/11/05",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "成功核准 (Accelerated Approval)",
-        "url": ""
-      },
-      {
-        "asset": "SMMT Ivonescimab",
-        "type": "PDUFA 藥證審查",
-        "date": "2026/11/14",
-        "status": "即將到來 (pending)",
-        "outcome": "預期發生",
-        "note": "待觀察",
         "url": ""
       },
       {
