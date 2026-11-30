@@ -1,5 +1,97 @@
 [
   {
+    "id": "2026-12-01-am",
+    "date": "2026/12/01",
+    "session": "早報",
+    "headline": "世界愛滋病日聚焦「普及近用」，FDA批准新型抗生素ZAYNICH治療複雜性泌尿道感染，AI模型開發商Anthropic為強化安全暫緩新模型發布。",
+    "topics": [
+      "世界愛滋病日：普及近用",
+      "FDA批准新型抗生素ZAYNICH",
+      "Anthropic暫緩AI模型發布",
+      "藥華藥股價動態"
+    ],
+    "co": [
+      {
+        "ticker": "6446.TW",
+        "name": "藥華藥",
+        "price": "1,160元",
+        "change": "▼ -15元 (-1.28%)",
+        "date": "2026/12/01",
+        "importance": 3,
+        "summary": "藥華藥今日股價收盤為1,160元，下跌15元，跌幅1.28%。",
+        "analysis": "藥華藥股價近期呈現震盪，投資人應持續關注公司基本面及市場消息。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiMjU_hPUPO7DWD2nZrk1FQf4yVBmlgeTKMEO6lzGreBkzkvML8AfN3s_DLOA_usjEELE3m9MiFa_W25QGaTX0CmTdh6xZ6xaDlZEhuOivxKbHnuFtY2KGJSQh-wFz2fe1cIhstw==",
+        "source": "BigGo 財經"
+      },
+      {
+        "ticker": "BLSM",
+        "name": "BlossomHill Therapeutics",
+        "price": "27.99美元",
+        "change": "● 持平",
+        "date": "2026/11/29",
+        "importance": 2,
+        "summary": "BlossomHill Therapeutics (BLSM) 股價在2026年9月20日達到歷史最高價27.99美元，其歷史最低價為11.02美元，於2026年11月4日達到。截至2026年11月29日，該公司擁有63名員工。",
+        "analysis": "BLSM股價波動度為13.56%，Beta係數為0.36。公司預計將於2027年3月3日發布下一期財報，投資人可關注其營收成長、營運擴展及自由現金流表現。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw7w7wmw0yBxqOb9h8QmsP9bMncoF1wLKi1n7P2O16Ts0rj6fw3TtTFdhmm0YShdprjCI4112aTh8LUjsEufxlzV61PhZugGTCwMov846_tyC3lebDshZ22qrH1YXgxRjgwBeB-5VPxmnd",
+        "source": "TradingView"
+      },
+      {
+        "ticker": "INDV",
+        "name": "Indivior Pharmaceuticals",
+        "price": "26.74美元",
+        "change": "● 持平",
+        "date": "2026/11/05",
+        "importance": 2,
+        "summary": "Indivior Pharmaceuticals (INDV) 最新收盤價為26.74美元，截至2026年11月5日。",
+        "analysis": "該公司第三季度的調整後每股收益和營收均超出市場普遍預期，並重申了其2026年營收指引。 投資人可關注其未來財報表現。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbAyb9usTVQjfyZIUtsNcehOdhnVlRzlqmVnRNnSDVZumNdwLVaoiTUw8_kVU8As2SEUiHhDjks1IGz4aozCGXDf-077P3Ru9htVFKNrF9K1fJjLmwqJmqoETg0hYto_WhqL9yJcSfQb_7jP05hIn9Waj-K_dHZ3mG11RQwKCaqlnxcxESwN_uSf1zQ_JGHBr3f6i6xZs=",
+        "source": "Macrotrends"
+      }
+    ],
+    "reg": [
+      {
+        "agency": "FDA",
+        "date": "2026/05/30",
+        "importance": 5,
+        "title": "ZAYNICH (cefepime and zidebactam) 獲批治療複雜性泌尿道感染",
+        "detail": "美國FDA於2026年5月30日批准ZAYNICH（cefepime和zidebactam）用於治療成人複雜性泌尿道感染（cUTI），包括腎盂腎炎，由大腸桿菌、肺炎克雷伯菌、奇異變形桿菌、陰溝腸桿菌複合體和銅綠假單胞菌等易感革蘭氏陰性病原體引起。 此批准基於ENHANCE-1三期臨床試驗結果，該試驗顯示cefepime和zidebactam在治療終點訪視時，複合臨床治癒和微生物學反應率優於美洛培南。",
+        "analysis": "ZAYNICH的批准為治療複雜性泌尿道感染提供了新的靜脈注射治療選擇，特別是針對多重耐藥革蘭氏陰性菌。 該藥物結合了第四代頭孢菌素cefepime和非β-內酰胺類β-內酰胺酶抑制劑zidebactam，透過多重青黴素結合蛋白（PBP）結合發揮協同作用。 儘管zidebactam不抑制金屬β-內酰胺酶，但兩者結合仍能有效對抗多種耐藥機制。 臨床醫師應注意患者腎功能並調整劑量，以降低神經毒性風險，並遵循抗生素管理原則。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsnZ6Hs9WzYmHEO2DDWJJv_cgiAgs1aSl2t_t_qylEs6hd4NTUKHv3y3-1iXiVOYcOiBGX2X_p8NTQ1bm5Vu5Gf8HVGAJ6xNQlda4-2CtTyro6ybFnjzgsleR82jOUrv-mfKWFkpgXoLaDSb0PQ7ImubEL3Opl1ggMfZMijtRG3eEZ1UJuZLPHg8c1CNYOu3WUZDzvWA==",
+        "source": "Urology Times"
+      }
+    ],
+    "cat": [
+      {
+        "asset": "HIV/AIDS",
+        "type": "全球倡議",
+        "date": "2026/12/01",
+        "importance": 5,
+        "outcome": "持續關注",
+        "note": "2026年世界愛滋病日主題為「普及近用」，強調公平取得HIV預防、檢測、治療和照護的重要性。",
+        "analysis": "儘管愛滋病防治已取得顯著進展，但資金中斷、持續不平等以及基本服務障礙仍威脅著既有成果。 聯合國愛滋病規劃署（UNAIDS）呼籲各國政府和合作夥伴確保HIV預防、檢測和治療服務的普及性，消除法律和政策障礙，並資助社區主導的服務。 此外，加速新HIV技術的公平普及，並確保價格可負擔，對於實現2030年終結愛滋病作為公共衛生威脅的目標至關重要。",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_aS4t8ylrqZDKb1w7ZYDfud9lzR13Fk4EvkR092pmgMl3oE0kSqtd9RbpQ_ipObdt_V6eP6pvuiZnB88t2VUPf6fqNPA_squ4XqdhYHEiP5oxeNXsWAWWKPVctNe4A776EVvxWph63J7Y6pg=",
+        "source": "WHO"
+      }
+    ],
+    "deep": [
+      {
+        "cat": "政策變化",
+        "date": "2026/11/30",
+        "importance": 5,
+        "title": "Anthropic暫緩新Claude模型發布，聚焦AI安全與監管",
+        "summary": "AI模型開發商Anthropic宣布暫緩新一代Claude模型的預訓練至少六週至2027年1月，並暫停新前沿模型的廣泛發布，以加強安全防護措施並改善模型行為的可靠性。",
+        "background": "Anthropic執行長Dario Amodei在一篇名為「我們必須放慢前沿步伐，第二部分」的文章中闡述了這些變革。 此舉並非因安全事故，而是預防性決策，旨在強化模型權重的安全性及對齊品質，並改善內部濫用分類器，使其符合更強大模型所需標準。 Amodei同時呼籲制定針對領先AI開發商的具約束力立法，包括強制性等待期以減緩自我改進AI的發展。",
+        "impact": "此延遲對Claude用戶而言，意味著下一代旗艦模型將晚於原定時間推出，新前沿模型的廣泛發布也將暫停。 對投資者而言，此公告發布於Anthropic股價在市場首次亮相後上漲17%之際，被視為對公司「安全至上」理念的考驗。 儘管延遲可能影響短期競爭力，但若能透過獨立測試證明其安全防護更強大，可能會吸引更重視安全性的企業客戶。",
+        "forecast": "Anthropic表示，若安全進展未達預期，延遲可能會延長。 公司將把100多名技術人員轉移到安全和保障工作，並持續進行較小的內部研究項目，以期彌補部分損失的時間。 未來AI產業可能面臨更嚴格的監管，特別是在模型評估、獨立測試和審計方面，這可能促使其他AI公司也將更多資源投入到安全研究中。",
+        "companies": [
+          "Anthropic"
+        ],
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfyrZ7B36TZrLKLQsDRosjcFlULwXHMi1HElg19wt1Ad6KJWGAL-Yc-fz9qq13sdgV2sHET1eNUXLUgn22PtkAOkph1OIEPZuubqA0o3BYtShoUEUBgvdXO6YBrtfpJC4VWSEGXByTaCKJotFT4zWkeUzD5FsqlHVATktdCrlb7JHZrF6mG__J4hVa1mhf5ZcPc4z7u7ZAb1wQ5Pybf5w=",
+        "source": "Around Prague"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-pm",
     "date": "2026/11/30",
     "session": "晚報",
@@ -7666,175 +7758,6 @@
         "status": "已完成 (completed)",
         "outcome": "優於預期",
         "note": "(Beat & Raised)",
-        "url": ""
-      }
-    ],
-    "deep": []
-  },
-  {
-    "id": "2026-11-07-am",
-    "date": "2026/11/07",
-    "session": "早報",
-    "window": "2026/11/07",
-    "headline": "重點個股、五大藥監與催化劑追蹤",
-    "topics": [
-      "6446.TW 藥華藥 6446.TW 藥華藥",
-      "6785.TW 昱展新藥 6785.TW 昱展新藥",
-      "6847.TW 普瑞博 6847.TW 普瑞博",
-      "INDV / SUPN Indivior / Supernus INDV / SUPN Indivior / Supernus",
-      "RVMD Revolution",
-      "SMMT Summit",
-      "JNJ Johnson & Johnson"
-    ],
-    "co": [
-      {
-        "ticker": "6446.TW 藥華藥",
-        "name": "6446.TW 藥華藥",
-        "price": "1,245.00 元 ▲ +40.00 (+3.32%) 2026/11/06",
-        "change": "●",
-        "date": "10 月營收翻倍強勢大漲 40 元收 1,245 元；真性紅血球增多症 (PV) 美日處方續創新高，原發性血小板增多症 (ET) 蓄水池效益蓄勢待發，引領生技千金股多頭氣勢。",
-        "summary": "美日商業化放量創高，骨髓纖維化與 ET 三期推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6785.TW 昱展新藥",
-        "name": "6785.TW 昱展新藥",
-        "price": "78.90 元 ▼ -5.10 (-6.07%) 2026/11/06",
-        "change": "●",
-        "date": "11/05 董事會通過 Q3 財務報告，週五隨中小型生技回檔整理收 78.90 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 合併落地後加速三期臨床推進。",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6847.TW 普瑞博",
-        "name": "6847.TW 普瑞博",
-        "price": "67.60 元 ▼ -0.74 (-1.08%) 2026/11/06",
-        "change": "●",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "INDV / SUPN Indivior / Supernus",
-        "name": "INDV / SUPN Indivior / Supernus",
-        "price": "$36.40 ▲ +0.5%",
-        "change": "2026/11/06",
-        "date": "2026/11/03 合併生效與新交易架構落地；雙方全面整併中樞神經疾病與鴉片類成癮治療專科管線，Q3 淨利 1.37 億美元提供充沛現金流。",
-        "summary": "進入業務整併期，擴大美國市場專科商業化通路與臨床綜效。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      }
-    ],
-    "reg": [
-      {
-        "agency": "RVMD Revolution",
-        "date": "$53.40 ▲ +3.1% (2026/11/06)",
-        "title": "首款 RAS(ON) 抑制劑 RASONQUE (daraxonrasib) 首季商業化營收狂飆至 1.976 億美元並迅速納入 NCCN 指引，華爾街投行大幅上調目標價至 $350，週五續創歷史新高。",
-        "detail": "徹底打破 RAS 不可成藥魔咒，商業放量超預期，帶動股價年內漲幅逾 138%。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "SMMT Summit",
-        "date": "$16.80 ▲ +1.8% (2026/11/06)",
-        "title": "Ivonescimab 針對 EGFR-TKI 經治非小細胞肺癌二線治療之美國 FDA PDUFA 決策日（2026/11/14）進入最後 7 天倒數，機構買盤提前卡位監管里程碑。",
-        "detail": "全球肺癌免疫治療標竿事件，審查結果將牽動全球腫瘤雙抗板塊估值體系。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "JNJ Johnson & Johnson",
-        "date": "$163.20 ▲ +0.2% (2026/11/06)",
-        "title": "2026/11/05 美國 FDA 正式授予 RYBREVANT FASPRO（皮下注射劑型）加速核准，成為首款針對晚期頭頸鱗狀細胞癌 (HNSCC) 之 EGFR/MET 雙抗皮下療法。",
-        "detail": "皮下雙抗突破實體瘤新適應症，給藥時間縮短至數分鐘，大幅強化腫瘤管線壁壘。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "GILD Gilead",
-        "date": "$88.90 ▲ +0.6% (2026/11/06)",
-        "title": "2026/11/05 公布三期 IDEAL 試驗取得積極陽性結果；Q3 財報受惠 HIV 產品線營收激增全面超預期，進一步強化長期獲利韌性。",
-        "detail": "抗病毒基本盤極為穩固，腫瘤與長效 PrEP 管線進入收割期。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "NVO Novo Nordisk",
-        "date": "$119.80 ▲ +0.3% (2026/11/06)",
-        "title": "2026/11/04 公布 Q3 財報獲利超預期並上調全年營收指引，Wegovy 與 Ozempic 減重代謝雙引擎持續放量，產能瓶頸有效改善。",
-        "detail": "與禮來在 GLP-1 市場雙寡頭優勢持續擴大，現金流極為充沛。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "TMO / DHR Thermo / Danaher",
-        "date": "$534.50 / $242.30 ● 持穩築底",
-        "title": "生技新藥融資回溫與大型藥廠研發外包需求重啟，歐美 CDMO 生物製劑與質體代工產能訂單能見度改善。",
-        "detail": "生命科學工具與消耗品板塊處於築底溫和復甦階段。",
-        "url": "",
-        "source": "來源"
-      }
-    ],
-    "cat": [
-      {
-        "asset": "SMMT Ivonescimab",
-        "type": "PDUFA 藥證審查",
-        "date": "2026/11/14",
-        "status": "即將到來 (pending)",
-        "outcome": "預期發生",
-        "note": "待觀察",
-        "url": ""
-      },
-      {
-        "asset": "JNJ RYBREVANT FASPRO",
-        "type": "FDA 加速核准決策",
-        "date": "2026/11/05",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "成功核准 (Accelerated Approval)",
-        "url": ""
-      },
-      {
-        "asset": "GILD IDEAL 臨床",
-        "type": "Phase 3 臨床試驗數據讀出",
-        "date": "2026/11/05",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Positive)",
-        "url": ""
-      },
-      {
-        "asset": "RVMD RASONQUE (daraxonrasib)",
-        "type": "Q3 財報與首季銷售",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "大幅優於預期 (Blowout Beat)",
-        "url": ""
-      },
-      {
-        "asset": "NVO Wegovy / Ozempic",
-        "type": "Q3 財報與全年指引",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Beat & Raised)",
-        "url": ""
-      },
-      {
-        "asset": "ABBV / Roche Venetoclax",
-        "type": "FDA 學名藥審查",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "符合預期",
-        "note": "(Approved)",
         "url": ""
       }
     ],
