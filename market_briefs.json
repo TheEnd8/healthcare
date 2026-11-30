@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-11-30_PM",
+    "date": "2026-11-30",
+    "period": "晚報",
+    "title": "【Info Hub】2026/11/30 晚報",
+    "updatedAt": "2026-11-30 14:20",
+    "sections": [
+      {
+        "category": "總體經濟與美台股",
+        "items": [
+          {
+            "title": "迎接聖誕老人行情與美股支付巨頭投資展望",
+            "importance": 5,
+            "country": "US",
+            "domain": "總經與美股",
+            "summary": "1.隨著年底購物季到來，消費支付需求攀升， Visa 與 Mastercard 迎來年底送禮與節慶商機，法人看好聖誕老人行情表現。 2.同時市場聚焦 AI 基礎建設、資料中心資本支出及半導體產業鏈最新動態。",
+            "trend": "2.年底消費動能強勁可望支撐美股零售與支付類股表現，科技股則在伺服器與網通需求帶動下維持結構性成長。",
+            "tickers": "V, MA, TSMC, 2345.TW",
+            "links": [
+              {
+                "label": "美股投資週報",
+                "url": "https://drive.google.com/file/d/1Q735U8_vXeT-Su9SAIMUS1QZ8WEtHqbl/view?usp=drivesdk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "科技硬體、AI 與衛星",
+        "items": [
+          {
+            "title": "AI 時代資安防護升級與網通供應鏈動態",
+            "importance": 5,
+            "country": "TW",
+            "domain": "科技硬體與資安",
+            "summary": "1.凱基美股ETF週報指出，AI 時代攻防升級，資安產業（HACK、BUG）迎來結構性成長。 2.同步觀察 JPM 與各大外資針對台積電、智邦等 AI 資料中心與網通指標廠的最新研究報告，AI 基礎設施需求依然強韌。",
+            "trend": "2.邊緣 AI 帶動架構轉型，嵌入式虛擬化與高速網通交換器（如 800G 升級）將成為 2027 年成長主旋律。",
+            "tickers": "2345.TW, TSMC, HACK",
+            "links": [
+              {
+                "label": "凱基美股ETF週報",
+                "url": "https://drive.google.com/file/d/1m9DySUH-PRgbmERSUKoVyDVBDtwI0_uL/view?usp=drivesdk"
+              },
+              {
+                "label": "智邦研究報告",
+                "url": "https://drive.google.com/file/d/1oxMKci3LsRqFkVL6Sol-OfPkGiL7_wDt/view?usp=drivesdk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "消費、零售與傳產",
+        "items": [
+          {
+            "title": "AI for Pets 創新徵件與航空旅遊產業展望",
+            "importance": 4,
+            "country": "TW",
+            "domain": "消費與傳產",
+            "summary": "1.法國皇家寵物食品祭出百萬總獎金舉辦 AI for Pets 創新徵件計畫，聚焦毛孩優質生活提案。 2.長榮航等傳產航空指標受惠客運與解封後供應鏈復甦，法人持續追蹤運價與載客率表現。",
+            "trend": "2.跨領域 AI 應用逐步滲透至寵物經濟與日常消費零售，傳統產業則透過數位轉型與節慶商機穩健獲利。",
+            "tickers": "2618.TW",
+            "links": [
+              {
+                "label": "數位時代",
+                "url": "https://edm.bnext.com.tw/2026_royalcanin/EDM01/images/hero.png"
+              },
+              {
+                "label": "長榮航研究報告",
+                "url": "https://drive.google.com/file/d/1tvBB0hgE7_eBSaZRFeWiwrdXCTzJcHhF/view?usp=drivesdk"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-30_AM",
     "date": "2026-11-30",
     "period": "早報",
