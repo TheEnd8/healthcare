@@ -47,7 +47,7 @@
           <i data-lucide="globe" class="w-5 h-5 text-sky-300"></i>
         </div>
         <div class="min-w-0">
-          <div class="flex items-center gap-2"><h1 class="text-base sm:text-lg font-extrabold tracking-tight truncate">Global &amp; Healthcare Info Hub</h1><span class="px-1.5 py-0.5 rounded bg-sky-500/30 border border-sky-400/40 text-[10px] font-bold text-sky-200 shrink-0">v5.6</span></div>
+          <div class="flex items-center gap-2"><h1 class="text-base sm:text-lg font-extrabold tracking-tight truncate">Global &amp; Healthcare Info Hub</h1><span class="px-1.5 py-0.5 rounded bg-sky-500/30 border border-sky-400/40 text-[10px] font-bold text-sky-200 shrink-0">v5.7</span></div>
           <p class="text-xs text-slate-300 truncate">全產業研報 × 全球生醫情報｜每日 07:30・16:30 同步</p>
         </div>
       </div>
@@ -858,6 +858,79 @@
       return { summary, background, impact, forecast, companies };
     }
 
+
+    /* ============================================================================
+     * 嚴格去重與多日同公司／同主題歸併引擎（v5.7）
+     * ============================================================================ */
+    function normKeyText(str) {
+      return String(str || '')
+        .toLowerCase()
+        .replace(/[\s\u3000\-—–_.,，。、：:；;（）()【】\[\]「」『』'"!?！？\/]+/g, '');
+    }
+
+    function textSimilarity(a, b) {
+      const sa = normKeyText(a);
+      const sb = normKeyText(b);
+      if (!sa || !sb) return 0;
+      if (sa === sb || sa.includes(sb) || sb.includes(sa)) return 1;
+      const grams = (s) => {
+        const set = new Set();
+        for (let i = 0; i < s.length - 1; i++) set.add(s.slice(i, i + 2));
+        return set;
+      };
+      const ga = grams(sa), gb = grams(sb);
+      if (!ga.size || !gb.size) return 0;
+      let inter = 0;
+      ga.forEach(g => { if (gb.has(g)) inter++; });
+      return inter / (ga.size + gb.size - inter);
+    }
+
+    function extractPrimaryTickerKey(text) {
+      const s = String(text || '');
+      // 優先抓台股／港股／陸股代碼（如 6446.TW, 2345 TT, 0981.HK, 2882）
+      const mTw = s.match(/\b(\d{4,6})(?:\.(?:TW|TWO|HK|SH|SZ)|\s*TT\b|\s*HK\b)?/i);
+      if (mTw) return 'NUM_' + mTw[1];
+      // 次抓美歐股代碼（括號內 2-5 碼大寫英文）
+      const mUs = s.match(/[\(（]([A-Z]{2,5}(?:\.[A-Z]{1,2})?)[\)）]/);
+      if (mUs && !/^(AI|US|EU|UK|TW|CN|JP|EPS|PE|PB|YOY|QOQ|FDA|EMA|CPO|NPO|OCS|PCB|CCL|BMC|GPU|TPU|IPO|ETF|GDP|CPI|FED|ECB|PBOC)$/i.test(mUs[1])) {
+        return 'SYM_' + mUs[1].toUpperCase();
+      }
+      return '';
+    }
+
+    function canonicalCoKey(ticker, name) {
+      const t = String(ticker || '').trim().toUpperCase();
+      const numMatch = t.match(/^(\d{4,6})/);
+      if (numMatch) return 'NUM_' + numMatch[1];
+      if (t && t !== '—' && t !== '-' && t !== 'N/A') {
+        return 'SYM_' + t.replace(/\.(TW|TWO|US|HK|JP|AX|ST)$/i, '').replace(/[^A-Z0-9]/g, '');
+      }
+      return 'NAME_' + normKeyText(name).slice(0, 12);
+    }
+
+    function mergeLinksUnique(linksA, linksB) {
+      const seen = new Set();
+      const out = [];
+      [...(linksA || []), ...(linksB || [])].forEach(l => {
+        if (!l || !l.url || seen.has(l.url)) return;
+        seen.add(l.url);
+        out.push(l);
+      });
+      return out;
+    }
+
+    function isDuplicateEntry(existingList, candidateText, candidateUrl) {
+      return existingList.some(ex => {
+        if (candidateUrl && ex.url && candidateUrl === ex.url) return true;
+        if (textSimilarity(ex.text, candidateText) >= 0.55) return true;
+        return false;
+      });
+    }
+
+    function formatShortDateTag(dateStr) {
+      return (normDate(dateStr) || String(dateStr || '')).replace(/^\d{4}-/, '').replace('-', '/');
+    }
+
     function escapeHtml(str) {
       return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
@@ -1172,33 +1245,67 @@
       $('mhCollapseIcon').setAttribute('data-lucide', state.collapseMarket ? 'chevron-down' : 'chevron-up');
       if (!state.showMarket) return;
 
-      const selectedBriefs = state.marketBriefs.filter(b => selectedKeys.has(getEditionKey(b.date, b.period)));
-      const rawItems = [];
-      const seenTitle = new Set();
+      const selectedBriefs = state.marketBriefs
+        .filter(b => selectedKeys.has(getEditionKey(b.date, b.period)))
+        .sort((a, b) => String(b.id).localeCompare(String(a.id)));
+
+      const consolidated = [];
       const catsSet = new Set();
 
       selectedBriefs.forEach(brief => {
-        const edLabel = `${brief.date.slice(5).replace('-', '/')} ${brief.period}`;
+        const dNorm = normDate(brief.date) || brief.date;
+        const edLabel = `${dNorm.slice(5).replace('-', '/')} ${brief.period}`;
         normalizeBriefToSections(brief).forEach(sec => {
           catsSet.add(sec.category);
           (sec.items || []).forEach(it => {
-            const dedupKey = `${sec.category}::${it.title}`.toLowerCase();
-            if (seenTitle.has(dedupKey)) return;
-            seenTitle.add(dedupKey);
             const textBlob = `${sec.category} ${it.title} ${it.summary} ${it.trend} ${it.tickers}`;
             const country = inferCountry(textBlob, it.country);
             const domain = inferDomain(textBlob, it.domain, sec.category);
-            rawItems.push(Object.assign({}, it, {
-              _cat: sec.category,
-              _date: normDate(brief.date) || brief.date,
-              _edLabel: edLabel,
-              _country: country,
-              _domain: domain,
-              _sortName: it.tickers || it.title,
-              _isWL: matchesUserWatchlist(`${it.title} ${it.tickers}`),
-              _changeNum: 0,
-              importance: it.importance || 4
-            }));
+            const entityKey = extractPrimaryTickerKey(`${it.title} ${it.tickers}`);
+            const itemUrls = (it.links || []).map(l => l.url).filter(Boolean);
+
+            // 尋找同公司或高相似度同主題之既有列進行合併（嚴格避免多日重複）
+            let target = consolidated.find(ex => {
+              const exUrls = (ex.links || []).map(l => l.url);
+              if (itemUrls.some(u => exUrls.includes(u))) return true;
+              if (textSimilarity(ex.title, it.title) >= 0.58) return true;
+              if (textSimilarity(ex.summary, it.summary) >= 0.55) return true;
+              if (entityKey && ex._entityKey && entityKey === ex._entityKey && ex._cat === sec.category) return true;
+              return false;
+            });
+
+            if (!target) {
+              consolidated.push(Object.assign({}, it, {
+                _cat: sec.category,
+                _date: dNorm,
+                _edLabel: edLabel,
+                _edLabels: [edLabel],
+                _entityKey: entityKey,
+                _country: country,
+                _domain: domain,
+                _sortName: it.tickers || it.title,
+                _isWL: matchesUserWatchlist(`${it.title} ${it.tickers}`),
+                _changeNum: 0,
+                importance: it.importance || 4,
+                links: mergeLinksUnique([], it.links),
+                _updates: [{ date: formatShortDateTag(dNorm), title: it.title, summary: it.summary, trend: it.trend, text: `${it.title} ${it.summary}`, url: itemUrls[0] || '' }]
+              }));
+            } else {
+              // 合併進同一資料列，若摘要高度重複則不重複附加文字，僅補充新連結
+              target.links = mergeLinksUnique(target.links, it.links);
+              if (!target._edLabels.includes(edLabel)) target._edLabels.push(edLabel);
+              if ((it.importance || 4) > target.importance) target.importance = it.importance || 4;
+              if (!isDuplicateEntry(target._updates, `${it.title} ${it.summary}`, itemUrls[0] || '')) {
+                target._updates.push({
+                  date: formatShortDateTag(dNorm),
+                  title: it.title,
+                  summary: it.summary,
+                  trend: it.trend,
+                  text: `${it.title} ${it.summary}`,
+                  url: itemUrls[0] || ''
+                });
+              }
+            }
           });
         });
       });
@@ -1210,14 +1317,29 @@
       ].join('');
 
       const q = state.searchQuery.trim().toLowerCase();
-      const filtered = sortItems(rawItems.filter(r => {
+      const filtered = sortItems(consolidated.filter(r => {
         if (state.activeMarketCat !== 'all' && r._cat !== state.activeMarketCat) return false;
         if (state.countryFilter !== 'all' && r._country !== state.countryFilter) return false;
         if (state.domainFilter !== 'all' && r._domain !== state.domainFilter) return false;
         if (state.watchlistOnly && !r._isWL) return false;
-        if (q && !`${r._cat} ${r._domain} ${COUNTRY_MAP[r._country].label} ${r.title} ${r.summary} ${r.trend} ${r.tickers}`.toLowerCase().includes(q)) return false;
+        const allText = `${r._cat} ${r._domain} ${COUNTRY_MAP[r._country].label} ${r.title} ${r.tickers} ${r._updates.map(u => u.title + ' ' + u.summary + ' ' + u.trend).join(' ')}`;
+        if (q && !allText.toLowerCase().includes(q)) return false;
         return true;
       }));
+
+      const renderMergedSummary = (r) => {
+        if (r._updates.length <= 1) return highlightText(r.summary, q);
+        return `<div class="space-y-1.5">${r._updates.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1 rounded bg-indigo-100 text-indigo-800 text-[10px] font-bold">${escapeHtml(u.date)}</span>${highlightText(u.summary, q)}</div>`).join('')}</div>`;
+      };
+      const renderMergedTrend = (r) => {
+        if (r._updates.length <= 1) return highlightText(r.trend, q);
+        const uniqTrends = [];
+        r._updates.forEach(u => {
+          if (u.trend && !uniqTrends.some(t => textSimilarity(t.trend, u.trend) >= 0.6)) uniqTrends.push(u);
+        });
+        if (uniqTrends.length <= 1) return highlightText(uniqTrends[0]?.trend || r.trend, q);
+        return `<div class="space-y-1.5">${uniqTrends.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1 rounded bg-slate-100 text-slate-700 text-[10px] font-bold">${escapeHtml(u.date)}</span>${highlightText(u.trend, q)}</div>`).join('')}</div>`;
+      };
 
       const groups = groupItemsByMode(filtered, it => it._cat);
       let out = '';
@@ -1225,7 +1347,6 @@
       groups.forEach(([groupTitle, items], sIdx) => {
         const st = SUBBLOCK_STYLES[sIdx % SUBBLOCK_STYLES.length];
         if (state.viewMode === 'table') {
-          // 彈性配置各欄寬度並全面自動換行，兼顧前欄辨識度與摘要 3-4 行閱讀體驗
           out += renderTableBlock(
             `${groupTitle}（${items.length}）`,
             st.dot,
@@ -1234,12 +1355,15 @@
             items.map((r, i) => `
             <tr class="${r._isWL ? 'bg-amber-50/50' : (i % 2 === 1 ? 'bg-slate-50/60' : 'bg-white')} hover:bg-slate-100/60">
               <td class="py-2.5 px-2.5 space-y-1">
-                <div class="text-[11px] font-medium text-slate-400">${escapeHtml(r._edLabel)}</div>
+                <div class="flex items-center gap-1 flex-wrap text-[11px] font-medium text-slate-400">
+                  <span>${escapeHtml(r._edLabel)}</span>
+                  ${r._updates.length > 1 ? `<span class="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-800 text-[10px] font-bold">整合 ${r._updates.length} 則</span>` : ''}
+                </div>
                 <div class="font-bold text-slate-900 leading-snug">${r._isWL ? '<span class="text-amber-500 mr-1">★</span>' : ''}${highlightText(r.title, q)}</div>
                 <div class="text-[11px] font-semibold text-sky-700 leading-snug">${highlightText(r.tickers, q)}</div>
               </td>
-              <td class="py-2.5 px-2.5 text-slate-700 leading-relaxed">${highlightText(r.summary, q)}</td>
-              <td class="py-2.5 px-2.5 text-slate-700 leading-relaxed">${highlightText(r.trend, q)}</td>
+              <td class="py-2.5 px-2.5 text-slate-700 leading-relaxed">${renderMergedSummary(r)}</td>
+              <td class="py-2.5 px-2.5 text-slate-700 leading-relaxed">${renderMergedTrend(r)}</td>
               <td class="py-2.5 px-2.5">${renderDeepLinks(r.links, st.btn)}</td>
             </tr>
           `).join(''),
@@ -1250,23 +1374,23 @@
             `s0-c-${sIdx}-${idx}`,
             `<div class="space-y-1.5">
               <div class="flex items-center justify-between gap-2 text-[11px]">
-                <span class="font-semibold text-indigo-600">${escapeHtml(r._edLabel)}</span>
+                <span class="font-semibold text-indigo-600">${escapeHtml(r._edLabel)}${r._updates.length > 1 ? ` · 整合 ${r._updates.length} 則` : ''}</span>
                 ${r._isWL ? '<span class="text-amber-500 font-bold">★ 關注股</span>' : ''}
               </div>
               <div class="font-bold text-slate-900 text-sm leading-snug">${highlightText(r.title, q)}</div>
               <div class="text-[11px] font-semibold text-sky-700">${highlightText(r.tickers, q)}</div>
               <div class="text-xs text-slate-600 line-clamp-2">${highlightText(r.summary, q)}</div>
             </div>`,
-            `<div><b>1. 內容摘要及前因後果：</b>${highlightText(r.summary, q)}</div>
-             <div><b>2. 未來趨勢或影響分析：</b>${highlightText(r.trend, q)}</div>
+            `<div><b>1. 內容摘要及前因後果：</b>${renderMergedSummary(r)}</div>
+             <div><b>2. 未來趨勢或影響分析：</b>${renderMergedTrend(r)}</div>
              <div class="pt-1">${renderDeepLinks(r.links, st.btn)}</div>`,
             `${r._isWL ? 'bg-amber-50/40' : 'bg-white'} ${st.cardTop}`
           )).join(''))}</div>`;
         }
       });
 
-      $('mhCountBadge').textContent = `已彙整 ${selectedBriefs.length} 期・共 ${filtered.length} 則`;
-      $('mhSummaryLine').textContent = `區間：${state.startDate} ～ ${state.endDate}｜同類已自動歸組`;
+      $('mhCountBadge').textContent = `已彙整 ${selectedBriefs.length} 期・去重後 ${filtered.length} 則`;
+      $('mhSummaryLine').textContent = `區間：${state.startDate} ～ ${state.endDate}｜多日同公司／主題已自動歸併去重`;
       $('secMarketContent').innerHTML = out || `<div class="bg-white rounded-xl border border-slate-200 p-6 text-center text-sm text-slate-500">目前篩選條件下無符合的全產業新聞或研究報告。</div>`;
     }
 
@@ -1317,60 +1441,115 @@
       $('bioCollapseIcon').setAttribute('data-lucide', state.collapseBiotech ? 'chevron-down' : 'chevron-up');
       if (!state.showBiotech) return;
 
-      const selectedReps = state.biotechReports.filter(r => selectedKeys.has(getEditionKey(r.date, r.session)));
-      const dedupPush = (arr, map, keyStr, obj) => {
-        const k = keyStr.toLowerCase();
-        if (!map.has(k)) { map.set(k, true); arr.push(obj); }
-      };
+      const selectedReps = state.biotechReports
+        .filter(r => selectedKeys.has(getEditionKey(r.date, r.session)))
+        .sort((a, b) => String(b.id).localeCompare(String(a.id)));
 
       const coAll = [], regAll = [], catAll = [], deepAll = [];
-      const mCo = new Map(), mReg = new Map(), mCat = new Map(), mDeep = new Map();
 
       selectedReps.forEach(r => {
         const edLabel = `${(normDate(r.date) || r.date).slice(5).replace('-', '/')} ${r.session}`;
+
+        // 1. 公司重大事件：同一家公司合併為單一資料列，同事件嚴格去重，多日新進展按時間歸併
         (r.co || []).forEach(i => {
           const blob = `${i.ticker} ${i.name} ${i.summary} ${i.analysis || ''}`;
-          dedupPush(coAll, mCo, `${i.ticker}-${i.summary.slice(0, 20)}`, Object.assign({}, i, {
-            _edLabel: edLabel, _date: normDate(i.date || r.date),
-            _country: inferCountry(blob, i.country),
-            _domain: inferDomain(blob, i.domain, '生醫個股'),
-            _sortName: `${i.name} ${i.ticker}`,
-            _isWL: matchesUserWatchlist(`${i.ticker} ${i.name}`),
-            _changeNum: parseChangeValue(i.change)
-          }));
+          const cKey = canonicalCoKey(i.ticker, i.name);
+          const itemDate = normDate(i.date || r.date) || r.date;
+          const shortD = formatShortDateTag(itemDate);
+
+          let target = coAll.find(ex => ex._coKey === cKey || (i.url && ex._updates.some(u => u.url === i.url)));
+          if (!target) {
+            coAll.push(Object.assign({}, i, {
+              _coKey: cKey,
+              _edLabel: edLabel,
+              _date: itemDate,
+              _country: inferCountry(blob, i.country),
+              _domain: inferDomain(blob, i.domain, '生醫個股'),
+              _sortName: `${i.name} ${i.ticker}`,
+              _isWL: matchesUserWatchlist(`${i.ticker} ${i.name}`),
+              _changeNum: parseChangeValue(i.change),
+              _updates: [{ date: shortD, summary: i.summary, analysis: i.analysis || '', url: i.url || '', source: i.source || '來源', text: i.summary }]
+            }));
+          } else {
+            if ((i.importance || 3) > (target.importance || 3)) target.importance = i.importance;
+            if ((!target.price || target.price === '—') && i.price && i.price !== '—') {
+              target.price = i.price;
+              target.change = i.change;
+              target._changeNum = parseChangeValue(i.change);
+            }
+            if (!isDuplicateEntry(target._updates, i.summary, i.url)) {
+              target._updates.push({ date: shortD, summary: i.summary, analysis: i.analysis || '', url: i.url || '', source: i.source || '來源', text: i.summary });
+            }
+          }
         });
+
+        // 2. 五大藥監：同藥監＋同案名或高相似度合併去重
         (r.reg || []).forEach(i => {
           const blob = `${i.agency} ${i.title} ${i.detail}`;
-          dedupPush(regAll, mReg, `${i.agency}-${i.title}`, Object.assign({}, i, {
-            _edLabel: edLabel, _date: normDate(i.date || r.date),
-            _country: inferCountry(blob, i.country, i.agency),
-            _domain: inferDomain(blob, i.domain, '藥監與政策'),
-            _sortName: `${i.agency} ${i.title}`,
-            _isWL: matchesUserWatchlist(`${i.title} ${i.detail}`),
-            _changeNum: 0
-          }));
+          const itemDate = normDate(i.date || r.date) || r.date;
+          const shortD = formatShortDateTag(itemDate);
+          let target = regAll.find(ex =>
+            (i.url && ex._updates.some(u => u.url === i.url)) ||
+            (ex.agency === i.agency && (textSimilarity(ex.title, i.title) >= 0.55 || textSimilarity(ex.detail, i.detail) >= 0.55))
+          );
+          if (!target) {
+            regAll.push(Object.assign({}, i, {
+              _edLabel: edLabel, _date: itemDate,
+              _country: inferCountry(blob, i.country, i.agency),
+              _domain: inferDomain(blob, i.domain, '藥監與政策'),
+              _sortName: `${i.agency} ${i.title}`,
+              _isWL: matchesUserWatchlist(`${i.title} ${i.detail}`),
+              _changeNum: 0,
+              _updates: [{ date: shortD, detail: i.detail, analysis: i.analysis || '', url: i.url || '', source: i.source || '來源', text: `${i.title} ${i.detail}` }]
+            }));
+          } else if (!isDuplicateEntry(target._updates, `${i.title} ${i.detail}`, i.url)) {
+            target._updates.push({ date: shortD, detail: i.detail, analysis: i.analysis || '', url: i.url || '', source: i.source || '來源', text: `${i.title} ${i.detail}` });
+          }
         });
+
+        // 3. 催化劑追蹤：同資產合併歸列並嚴格去重
         (r.cat || []).forEach(i => {
           const blob = `${i.asset} ${i.type} ${i.note}`;
-          dedupPush(catAll, mCat, `${i.asset}-${i.type}`, Object.assign({}, i, {
-            _edLabel: edLabel, _date: normDate(i.date || r.date),
-            _country: inferCountry(blob, i.country),
-            _domain: inferDomain(blob, i.domain, '生醫催化劑'),
-            _sortName: i.asset,
-            _isWL: matchesUserWatchlist(`${i.asset} ${i.note}`),
-            _changeNum: 0
-          }));
+          const itemDate = normDate(i.date || r.date) || r.date;
+          const shortD = formatShortDateTag(itemDate);
+          let target = catAll.find(ex =>
+            textSimilarity(ex.asset, i.asset) >= 0.65 ||
+            (i.url && ex._updates.some(u => u.url === i.url) && textSimilarity(ex.note, i.note) >= 0.55)
+          );
+          if (!target) {
+            catAll.push(Object.assign({}, i, {
+              _edLabel: edLabel, _date: itemDate,
+              _country: inferCountry(blob, i.country),
+              _domain: inferDomain(blob, i.domain, '生醫催化劑'),
+              _sortName: i.asset,
+              _isWL: matchesUserWatchlist(`${i.asset} ${i.note}`),
+              _changeNum: 0,
+              _updates: [{ date: shortD, note: i.note, analysis: i.analysis || '', url: i.url || '', source: i.source || '來源', text: i.note }]
+            }));
+          } else if (!isDuplicateEntry(target._updates, i.note, i.url)) {
+            target._updates.push({ date: shortD, note: i.note, analysis: i.analysis || '', url: i.url || '', source: i.source || '來源', text: i.note });
+          }
         });
+
+        // 4. 深度解析：同標題／同網址／高相似度主題嚴格去重（保留最新一筆完整五要素）
         (r.deep || []).forEach(i => {
-          const blob = `${i.cat} ${i.title} ${i.body}`;
-          dedupPush(deepAll, mDeep, i.title, Object.assign({}, i, {
-            _edLabel: edLabel, _date: normDate(i.date || r.date),
-            _country: inferCountry(blob, i.country),
-            _domain: inferDomain(blob, i.domain, i.cat),
-            _sortName: i.title,
-            _isWL: matchesUserWatchlist(`${i.title} ${i.body}`),
-            _changeNum: 0
-          }));
+          const blob = `${i.cat} ${i.title} ${i.summary || i.body || ''}`;
+          const itemDate = normDate(i.date || r.date) || r.date;
+          const dup = deepAll.find(ex =>
+            (i.url && ex.url && i.url === ex.url) ||
+            textSimilarity(ex.title, i.title) >= 0.55 ||
+            textSimilarity(ex.summary || ex.body || '', i.summary || i.body || '') >= 0.55
+          );
+          if (!dup) {
+            deepAll.push(Object.assign({}, i, {
+              _edLabel: edLabel, _date: itemDate,
+              _country: inferCountry(blob, i.country),
+              _domain: inferDomain(blob, i.domain, i.cat),
+              _sortName: i.title,
+              _isWL: matchesUserWatchlist(`${i.title} ${i.summary || i.body || ''} ${(i.companies || []).join(' ')}`),
+              _changeNum: 0
+            }));
+          }
         });
       });
 
@@ -1384,9 +1563,9 @@
         return true;
       }));
 
-      const co = applyCommonFilter(coAll, i => `${i.ticker} ${i.name} ${i.summary} ${i.analysis || ''} ${i.source}`);
-      const reg = applyCommonFilter(regAll, i => `${i.agency} ${i.title} ${i.detail} ${i.analysis || ''} ${i.source}`, true);
-      const cat = applyCommonFilter(catAll, i => `${i.asset} ${i.type} ${i.outcome} ${i.note} ${i.analysis || ''}`);
+      const co = applyCommonFilter(coAll, i => `${i.ticker} ${i.name} ${i._updates.map(u => u.summary + ' ' + u.analysis + ' ' + u.source).join(' ')}`);
+      const reg = applyCommonFilter(regAll, i => `${i.agency} ${i.title} ${i._updates.map(u => u.detail + ' ' + u.analysis + ' ' + u.source).join(' ')}`, true);
+      const cat = applyCommonFilter(catAll, i => `${i.asset} ${i.type} ${i.outcome} ${i._updates.map(u => u.note + ' ' + u.analysis).join(' ')}`);
       const deep = applyCommonFilter(deepAll, i => `${i.cat} ${i.title} ${i.summary || ''} ${i.body || ''} ${i.background || ''} ${i.impact || ''} ${i.forecast || ''} ${i.analysis || ''} ${(i.companies || []).join(' ')} ${i.source}`);
 
       const showCo = (state.activeBioModule === 'all' || state.activeBioModule === 'co') && co.length > 0;
@@ -1395,13 +1574,34 @@
       const showDeep = (state.activeBioModule === 'all' || state.activeBioModule === 'deep') && deep.length > 0;
 
       const totalItems = (showCo ? co.length : 0) + (showReg ? reg.length : 0) + (showCat ? cat.length : 0) + (showDeep ? deep.length : 0);
-      $('bioCountBadge').textContent = `已彙整 ${selectedReps.length} 期・共 ${totalItems} 則`;
-      $('bioSummaryLine').textContent = `公司重大事件（依國家歸組）・藥監（依機關歸組）・催化劑與深度解析（依主題歸組）`;
+      $('bioCountBadge').textContent = `已彙整 ${selectedReps.length} 期・去重歸併 ${totalItems} 則`;
+      $('bioSummaryLine').textContent = `多日同公司／同主題已自動歸併為單一資料列並嚴格去重`;
+
+      const renderUpdatesList = (updates, field, keyPrefix, colorCls, labelText) => {
+        const isOpen = Boolean(state.expandedIds[keyPrefix]);
+        const distinctAnalyses = [];
+        updates.forEach(u => {
+          if (hasDistinctAnalysis(u[field], u.analysis) && !distinctAnalyses.some(a => textSimilarity(a.analysis, u.analysis) >= 0.6)) {
+            distinctAnalyses.push(u);
+          }
+        });
+        const itemsHtml = updates.map(u => {
+          const dateTag = updates.length > 1 ? `<span class="inline-block px-1.5 py-0.5 mr-1 rounded bg-slate-100 text-slate-700 text-[10px] font-bold">${escapeHtml(u.date)}</span>` : '';
+          const linkHtml = u.url ? ` <a href="${escapeHtml(u.url)}" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs text-sky-600 font-semibold hover:underline">↗ ${escapeHtml(u.source || '來源')}</a>` : '';
+          return `<div>${dateTag}${highlightText(u[field], q)}${linkHtml}</div>`;
+        }).join('');
+        const toggleBtn = distinctAnalyses.length
+          ? `<button type="button" data-toggle="${keyPrefix}" class="expand-btn mt-1 text-xs font-semibold ${colorCls} hover:underline cursor-pointer">${isOpen ? '收合' + labelText : '展開' + labelText}</button>`
+          : '';
+        const analysisBox = (isOpen && distinctAnalyses.length)
+          ? `<div class="mt-2 p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-1">${distinctAnalyses.map(u => `<div><b>${updates.length > 1 ? '[' + escapeHtml(u.date) + '] ' : ''}${labelText}：</b>${highlightText(u.analysis, q)}</div>`).join('')}</div>`
+          : '';
+        return `<div class="space-y-1.5">${itemsHtml}</div>${toggleBtn}${analysisBox}`;
+      };
 
       let out = '';
       if (state.viewMode === 'table') {
         if (showCo) {
-          // 全面自動換行＋彈性欄寬配置（關注 5% / 國家領域 13% / 標的代號 16% / 股價漲跌 14% / 日期 9% / 摘要 43%），避免重疊並維持 3-4 行閱讀體驗
           const coGroups = groupBiotechList(co, 'country');
           let rowsHtml = '';
           coGroups.forEach(([gTitle, gList], gIdx) => {
@@ -1409,8 +1609,8 @@
               rowsHtml += `<tr class="bg-sky-50/75 border-y border-sky-200/80"><td colspan="6" class="py-1.5 px-3 text-xs font-extrabold text-sky-900">${escapeHtml(gTitle)}（${gList.length}）</td></tr>`;
             }
             rowsHtml += gList.map((item, idx) => {
-              const key = `bio-co-${gIdx}-${idx}`, isOpen = Boolean(state.expandedIds[key]);
-              const shortDate = (normDate(item.date) || item.date || '').replace(/^\d{4}-/, '').replace('-', '/');
+              const key = `bio-co-${gIdx}-${idx}`;
+              const shortDate = formatShortDateTag(item._date);
               const cMeta = COUNTRY_MAP[item._country] || COUNTRY_MAP.GL;
               return `<tr class="${item._isWL ? 'bg-amber-50/50' : 'bg-white'} hover:bg-slate-50/80">
                 <td class="py-2.5 px-1.5 text-center">
@@ -1421,7 +1621,7 @@
                   <div class="text-[11px] text-slate-500">${escapeHtml(item._domain)}</div>
                 </td>
                 <td class="py-2.5 px-2.5 leading-snug space-y-0.5">
-                  <div class="font-bold text-slate-900 text-xs sm:text-sm">${highlightText(item.name, q)}</div>
+                  <div class="font-bold text-slate-900 text-xs sm:text-sm">${highlightText(item.name, q)}${item._updates.length > 1 ? ` <span class="px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[10px] font-bold">${item._updates.length}則</span>` : ''}</div>
                   <div class="text-[11px] font-mono text-slate-500">${highlightText(item.ticker, q)}</div>
                 </td>
                 <td class="py-2.5 px-2.5 text-xs leading-snug space-y-0.5">
@@ -1430,8 +1630,7 @@
                 </td>
                 <td class="py-2.5 px-2 text-xs text-slate-500 leading-snug">${escapeHtml(shortDate)}</td>
                 <td class="py-2.5 px-3 text-slate-700 leading-relaxed">
-                  <div>${highlightText(item.summary, q)}${hasDistinctAnalysis(item.summary, item.analysis) ? ` <button type="button" data-toggle="${key}" class="expand-btn ml-1 text-xs font-semibold text-sky-600 hover:underline cursor-pointer">${isOpen ? '收合短評' : '展開短評'}</button>` : ''}${item.url ? ` <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs text-sky-600 font-semibold hover:underline">↗ ${escapeHtml(item.source || '來源')}</a>` : ''}</div>
-                  ${isOpen && hasDistinctAnalysis(item.summary, item.analysis) ? `<div class="mt-2 p-2.5 rounded-lg bg-sky-50/80 border border-sky-200 text-xs text-slate-700"><b>短評與意涵：</b>${highlightText(item.analysis, q)}</div>` : ''}
+                  ${renderUpdatesList(item._updates, 'summary', key, 'text-sky-600', '短評')}
                 </td>
               </tr>`;
             }).join('');
@@ -1447,7 +1646,6 @@
         }
 
         if (showReg) {
-          // 依藥監別歸組，壓縮前欄將空間保留給「決議、解讀與來源」
           const regGroups = groupBiotechList(reg, 'agency');
           let rowsHtml = '';
           regGroups.forEach(([gTitle, gList], gIdx) => {
@@ -1458,16 +1656,15 @@
               rowsHtml += `<tr class="bg-violet-50/70 border-y border-violet-200/80"><td colspan="2" class="py-1.5 px-3 text-xs text-violet-900">${badgeHtml}<span class="font-bold">（${gList.length}）</span></td></tr>`;
             }
             rowsHtml += gList.map((item, idx) => {
-              const key = `bio-reg-${gIdx}-${idx}`, isOpen = Boolean(state.expandedIds[key]);
-              const shortDate = (normDate(item.date) || item.date || '').replace(/^\d{4}-/, '').replace('-', '/');
+              const key = `bio-reg-${gIdx}-${idx}`;
+              const shortDate = formatShortDateTag(item._date);
               return `<tr class="hover:bg-slate-50/80">
                 <td class="py-2.5 px-3 align-top w-[24%]">
-                  <div class="text-[11px] text-slate-400 font-medium">${escapeHtml(shortDate)}</div>
+                  <div class="text-[11px] text-slate-400 font-medium">${escapeHtml(shortDate)}${item._updates.length > 1 ? ` · 整合 ${item._updates.length} 則` : ''}</div>
                   <div class="font-bold text-slate-900 leading-snug">${highlightText(item.title, q)}</div>
                 </td>
                 <td class="py-2.5 px-3 align-top text-slate-700 leading-relaxed">
-                  <div>${highlightText(item.detail, q)}${hasDistinctAnalysis(item.detail, item.analysis) ? ` <button type="button" data-toggle="${key}" class="expand-btn ml-1 text-xs font-semibold text-violet-700 hover:underline cursor-pointer">${isOpen ? '收合解讀' : '展開解讀'}</button>` : ''}${item.url ? ` <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs text-sky-600 font-semibold hover:underline">↗ ${escapeHtml(item.source || '來源')}</a>` : ''}</div>
-                  ${isOpen && hasDistinctAnalysis(item.detail, item.analysis) ? `<div class="mt-2 p-2.5 rounded-lg bg-violet-50/80 border border-violet-200 text-xs text-slate-700"><b>監管解讀：</b>${highlightText(item.analysis, q)}</div>` : ''}
+                  ${renderUpdatesList(item._updates, 'detail', key, 'text-violet-700', '解讀')}
                 </td>
               </tr>`;
             }).join('');
@@ -1476,7 +1673,6 @@
         }
 
         if (showCat) {
-          // 依主題領域歸組，壓縮前欄將空間保留給「說明、投資意涵與來源」
           const catGroups = groupBiotechList(cat, 'domain');
           let rowsHtml = '';
           catGroups.forEach(([gTitle, gList], gIdx) => {
@@ -1484,8 +1680,8 @@
               rowsHtml += `<tr class="bg-emerald-50/75 border-y border-emerald-200/80"><td colspan="2" class="py-1.5 px-3 text-xs font-extrabold text-emerald-900">${escapeHtml(gTitle)}（${gList.length}）</td></tr>`;
             }
             rowsHtml += gList.map((item, idx) => {
-              const key = `bio-cat-${gIdx}-${idx}`, isOpen = Boolean(state.expandedIds[key]);
-              const shortDate = (normDate(item.date) || item.date || '').replace(/^\d{4}-/, '').replace('-', '/');
+              const key = `bio-cat-${gIdx}-${idx}`;
+              const shortDate = formatShortDateTag(item._date);
               return `<tr class="hover:bg-slate-50/80">
                 <td class="py-2.5 px-3 align-top w-[24%] space-y-1">
                   <div class="font-bold text-slate-900 leading-snug">${highlightText(item.asset, q)}</div>
@@ -1496,8 +1692,7 @@
                   </div>
                 </td>
                 <td class="py-2.5 px-3 align-top text-slate-700 leading-relaxed">
-                  <div>${highlightText(item.note, q)}${hasDistinctAnalysis(item.note, item.analysis) ? ` <button type="button" data-toggle="${key}" class="expand-btn ml-1 text-xs font-semibold text-emerald-700 hover:underline cursor-pointer">${isOpen ? '收合短評' : '展開短評'}</button>` : ''}${item.url ? ` <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs text-sky-600 font-semibold hover:underline">↗ ${escapeHtml(item.source || '來源')}</a>` : ''}</div>
-                  ${isOpen && hasDistinctAnalysis(item.note, item.analysis) ? `<div class="mt-2 p-2.5 rounded-lg bg-emerald-50/80 border border-emerald-200 text-xs text-slate-700"><b>投資意涵：</b>${highlightText(item.analysis, q)}</div>` : ''}
+                  ${renderUpdatesList(item._updates, 'note', key, 'text-emerald-700', '短評')}
                 </td>
               </tr>`;
             }).join('');
@@ -1506,20 +1701,15 @@
         }
 
         if (showDeep) {
-          // 依主題類別（技術突破／政策變化／重大事件）歸組，完整呈現：簡要說明、來龍去脈、影響分析、未來預測、相關公司
           const deepGroups = groupBiotechList(deep, 'cat');
           let rowsHtml = '';
           deepGroups.forEach(([gTitle, gList], gIdx) => {
             if (state.groupBy !== 'flat') {
               rowsHtml += `<tr class="bg-amber-50/75 border-y border-amber-200/80"><td colspan="2" class="py-1.5 px-3 text-xs text-amber-950"><span class="px-2 py-0.5 rounded text-[11px] font-bold mr-1.5 ${deepCatClass(gTitle)}">${escapeHtml(gTitle)}</span><span class="font-bold">（${gList.length}）</span></td></tr>`;
             }
-            rowsHtml += gList.map((item, idx) => {
-              const shortDate = (normDate(item.date) || item.date || '').replace(/^\d{4}-/, '').replace('-', '/');
+            rowsHtml += gList.map((item) => {
+              const shortDate = formatShortDateTag(item._date);
               const dp = parseDeepFields(item);
-              const brief = dp.summary;
-              const bg = dp.background;
-              const imp = dp.impact;
-              const fc = dp.forecast;
               const comps = dp.companies;
               return `<tr class="hover:bg-slate-50/80">
                 <td class="py-2.5 px-3 space-y-1.5">
@@ -1529,10 +1719,10 @@
                   ${item.url ? `<div><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="text-xs text-sky-600 font-semibold hover:underline">↗ ${escapeHtml(item.source || '來源')}</a></div>` : ''}
                 </td>
                 <td class="py-2.5 px-3 text-slate-700 leading-relaxed space-y-1.5 text-xs sm:text-sm">
-                  ${brief ? `<div><span class="font-bold text-slate-900">簡要說明：</span>${highlightText(brief, q)}</div>` : ''}
-                  ${bg ? `<div><span class="font-bold text-slate-900">來龍去脈：</span>${highlightText(bg, q)}</div>` : ''}
-                  ${imp ? `<div><span class="font-bold text-amber-900">影響分析：</span>${highlightText(imp, q)}</div>` : ''}
-                  ${fc ? `<div class="p-2 rounded-lg bg-amber-50/80 border border-amber-200/90"><span class="font-bold text-amber-950">未來預測：</span>${highlightText(fc, q)}</div>` : ''}
+                  ${dp.summary ? `<div><span class="font-bold text-slate-900">簡要說明：</span>${highlightText(dp.summary, q)}</div>` : ''}
+                  ${dp.background ? `<div><span class="font-bold text-slate-900">來龍去脈：</span>${highlightText(dp.background, q)}</div>` : ''}
+                  ${dp.impact ? `<div><span class="font-bold text-amber-900">影響分析：</span>${highlightText(dp.impact, q)}</div>` : ''}
+                  ${dp.forecast ? `<div class="p-2 rounded-lg bg-amber-50/80 border border-amber-200/90"><span class="font-bold text-amber-950">未來預測：</span>${highlightText(dp.forecast, q)}</div>` : ''}
                 </td>
               </tr>`;
             }).join('');
@@ -1540,7 +1730,6 @@
           out += renderTableBlock(`深度解析：政策、重大事件與技術突破（${deep.length}）`, 'bg-amber-500', 'border-l-4 border-l-amber-500 bg-amber-50/85', ['日期／主題與相關公司', '簡要說明、來龍去脈、影響分析與未來預測'], rowsHtml, ['28%', '72%']);
         }
       } else {
-        // 卡片模式：同樣依類別歸組，不於每張卡片重複印國家／藥監／主題標籤
         if (showCo) {
           const coGroups = groupBiotechList(co, 'country');
           coGroups.forEach(([gTitle, gList], gIdx) => {
@@ -1549,15 +1738,13 @@
               `<div class="space-y-1">
                 <div class="flex items-center justify-between gap-2">
                   <span class="font-bold text-slate-900 text-sm truncate">${item._isWL ? '<span class="text-amber-500 mr-1">★</span>' : ''}${highlightText(item.name, q)} <span class="text-xs font-mono font-normal text-slate-500">${highlightText(item.ticker, q)}</span></span>
-                  <span class="text-xs text-slate-400 shrink-0">${escapeHtml(item.date)}</span>
+                  <span class="text-xs text-slate-400 shrink-0">${escapeHtml(formatShortDateTag(item._date))}${item._updates.length > 1 ? ` · ${item._updates.length}則` : ''}</span>
                 </div>
                 <div class="flex items-center gap-2 text-xs"><span class="font-semibold text-slate-800">${escapeHtml(item.price)}</span><span class="${changeColor(item.change)}">${escapeHtml(item.change)}</span></div>
                 <div class="text-xs text-slate-600 line-clamp-2">${highlightText(item.summary, q)}</div>
               </div>`,
-              `<p>${highlightText(item.summary, q)}</p>
-               ${hasDistinctAnalysis(item.summary, item.analysis) ? `<div class="p-2 rounded-lg bg-sky-50 border border-sky-200 text-xs"><b>短評：</b>${highlightText(item.analysis, q)}</div>` : ''}
-               <div class="flex items-center justify-between pt-1">
-                 <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-600 hover:underline">↗ 查看來源（${escapeHtml(item.source)}）</a>
+              `<div class="space-y-2">${item._updates.map(u => `<div>${item._updates.length > 1 ? `<span class="inline-block px-1.5 py-0.5 mr-1 rounded bg-sky-100 text-sky-800 text-[10px] font-bold">${escapeHtml(u.date)}</span>` : ''}${highlightText(u.summary, q)}${u.url ? ` <a href="${escapeHtml(u.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-600 hover:underline">↗ ${escapeHtml(u.source)}</a>` : ''}${hasDistinctAnalysis(u.summary, u.analysis) ? `<div class="mt-1 p-2 rounded-lg bg-sky-50 border border-sky-200 text-xs"><b>短評：</b>${highlightText(u.analysis, q)}</div>` : ''}</div>`).join('')}</div>
+               <div class="flex items-center justify-end pt-1">
                  <button type="button" data-wl-toggle="${escapeHtml(item.ticker || item.name)}" class="wl-star-btn text-xs font-semibold px-2 py-0.5 rounded border cursor-pointer ${item._isWL ? 'bg-amber-100 text-amber-800 border-amber-300' : 'bg-white text-slate-600 border-slate-200'}">${item._isWL ? '★ 已關注' : '☆ 加入關注'}</button>
                </div>`,
               `${item._isWL ? 'bg-amber-50/40' : 'bg-white'} border-t-4 border-t-sky-500`
@@ -1567,13 +1754,13 @@
         if (showReg) {
           const regGroups = groupBiotechList(reg, 'agency');
           regGroups.forEach(([gTitle, gList], gIdx) => {
-            out += `<div class="space-y-2"><h3 class="text-sm font-bold text-violet-900 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-violet-500"></span>藥監動態｜${escapeHtml(gTitle)}（${gList.length}）</h3>${renderCardGrid(gList.map((item, idx) => renderExpandableCard(`bio-c-reg-${gIdx}-${idx}`, `<div class="space-y-1"><div class="text-xs text-slate-400">${escapeHtml(item.date)}</div><div class="font-bold text-slate-900 text-sm line-clamp-2">${highlightText(item.title, q)}</div></div>`, `<p>${highlightText(item.detail, q)}</p>${hasDistinctAnalysis(item.detail, item.analysis) ? `<div class="p-2 rounded-lg bg-violet-50 border border-violet-200 text-xs"><b>監管解讀：</b>${highlightText(item.analysis, q)}</div>` : ''}<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-sky-600 hover:underline">↗ 查看來源（${escapeHtml(item.source)}）</a>`, 'bg-white border-t-4 border-t-violet-500')).join(''))}</div>`;
+            out += `<div class="space-y-2"><h3 class="text-sm font-bold text-violet-900 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-violet-500"></span>藥監動態｜${escapeHtml(gTitle)}（${gList.length}）</h3>${renderCardGrid(gList.map((item, idx) => renderExpandableCard(`bio-c-reg-${gIdx}-${idx}`, `<div class="space-y-1"><div class="text-xs text-slate-400">${escapeHtml(formatShortDateTag(item._date))}${item._updates.length > 1 ? ` · ${item._updates.length}則` : ''}</div><div class="font-bold text-slate-900 text-sm line-clamp-2">${highlightText(item.title, q)}</div></div>`, `<div class="space-y-2">${item._updates.map(u => `<div>${item._updates.length > 1 ? `<b>[${escapeHtml(u.date)}]</b> ` : ''}${highlightText(u.detail, q)}${u.url ? ` <a href="${escapeHtml(u.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-600 hover:underline">↗ ${escapeHtml(u.source)}</a>` : ''}${hasDistinctAnalysis(u.detail, u.analysis) ? `<div class="mt-1 p-2 rounded-lg bg-violet-50 border border-violet-200 text-xs"><b>監管解讀：</b>${highlightText(u.analysis, q)}</div>` : ''}</div>`).join('')}</div>`, 'bg-white border-t-4 border-t-violet-500')).join(''))}</div>`;
           });
         }
         if (showCat) {
           const catGroups = groupBiotechList(cat, 'domain');
           catGroups.forEach(([gTitle, gList], gIdx) => {
-            out += `<div class="space-y-2"><h3 class="text-sm font-bold text-emerald-900 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>催化劑追蹤｜${escapeHtml(gTitle)}（${gList.length}）</h3>${renderCardGrid(gList.map((item, idx) => renderExpandableCard(`bio-c-cat-${gIdx}-${idx}`, `<div class="space-y-1"><div class="flex items-center justify-between gap-2"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${outcomeBadge(item.outcome)}">${escapeHtml(item.outcome)}</span><span class="text-xs text-slate-400">${escapeHtml(item.date)}</span></div><div class="font-bold text-slate-900 text-sm">${highlightText(item.asset, q)}</div></div>`, `<p>${highlightText(item.note, q)}</p>${hasDistinctAnalysis(item.note, item.analysis) ? `<div class="p-2 rounded-lg bg-emerald-50 border border-emerald-200 text-xs"><b>投資意涵：</b>${highlightText(item.analysis, q)}</div>` : ''}<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-sky-600 hover:underline">↗ 查看來源（${escapeHtml(item.source)}）</a>`, 'bg-white border-t-4 border-t-emerald-500')).join(''))}</div>`;
+            out += `<div class="space-y-2"><h3 class="text-sm font-bold text-emerald-900 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>催化劑追蹤｜${escapeHtml(gTitle)}（${gList.length}）</h3>${renderCardGrid(gList.map((item, idx) => renderExpandableCard(`bio-c-cat-${gIdx}-${idx}`, `<div class="space-y-1"><div class="flex items-center justify-between gap-2"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${outcomeBadge(item.outcome)}">${escapeHtml(item.outcome)}</span><span class="text-xs text-slate-400">${escapeHtml(formatShortDateTag(item._date))}</span></div><div class="font-bold text-slate-900 text-sm">${highlightText(item.asset, q)}</div></div>`, `<div class="space-y-2">${item._updates.map(u => `<div>${item._updates.length > 1 ? `<b>[${escapeHtml(u.date)}]</b> ` : ''}${highlightText(u.note, q)}${u.url ? ` <a href="${escapeHtml(u.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-600 hover:underline">↗ ${escapeHtml(u.source)}</a>` : ''}${hasDistinctAnalysis(u.note, u.analysis) ? `<div class="mt-1 p-2 rounded-lg bg-emerald-50 border border-emerald-200 text-xs"><b>投資意涵：</b>${highlightText(u.analysis, q)}</div>` : ''}</div>`).join('')}</div>`, 'bg-white border-t-4 border-t-emerald-500')).join(''))}</div>`;
           });
         }
         if (showDeep) {
@@ -1581,18 +1768,14 @@
           deepGroups.forEach(([gTitle, gList], gIdx) => {
             out += `<div class="space-y-2"><h3 class="text-sm font-bold text-amber-900 flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>深度解析｜${escapeHtml(gTitle)}（${gList.length}）</h3>${renderCardGrid(gList.map((item, idx) => {
               const dp = parseDeepFields(item);
-              const brief = dp.summary;
-              const bg = dp.background;
-              const imp = dp.impact;
-              const fc = dp.forecast;
               const comps = dp.companies;
               return renderExpandableCard(
                 `bio-c-deep-${gIdx}-${idx}`,
-                `<div class="space-y-1.5"><div class="text-xs text-slate-400">${escapeHtml(item.date)}</div><div class="font-bold text-slate-900 text-sm line-clamp-2">${highlightText(item.title, q)}</div>${comps.length ? `<div class="flex flex-wrap gap-1">${comps.map(c => `<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-950 text-[10px] font-semibold">${highlightText(c, q)}</span>`).join('')}</div>` : ''}</div>`,
-                `${brief ? `<div><b>簡要說明：</b>${highlightText(brief, q)}</div>` : ''}
-                 ${bg ? `<div><b>來龍去脈：</b>${highlightText(bg, q)}</div>` : ''}
-                 ${imp ? `<div><b>影響分析：</b>${highlightText(imp, q)}</div>` : ''}
-                 ${fc ? `<div class="p-2 rounded-lg bg-amber-50 border border-amber-200 text-xs"><b>未來預測：</b>${highlightText(fc, q)}</div>` : ''}
+                `<div class="space-y-1.5"><div class="text-xs text-slate-400">${escapeHtml(formatShortDateTag(item._date))}</div><div class="font-bold text-slate-900 text-sm line-clamp-2">${highlightText(item.title, q)}</div>${comps.length ? `<div class="flex flex-wrap gap-1">${comps.map(c => `<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-950 text-[10px] font-semibold">${highlightText(c, q)}</span>`).join('')}</div>` : ''}</div>`,
+                `${dp.summary ? `<div><b>簡要說明：</b>${highlightText(dp.summary, q)}</div>` : ''}
+                 ${dp.background ? `<div><b>來龍去脈：</b>${highlightText(dp.background, q)}</div>` : ''}
+                 ${dp.impact ? `<div><b>影響分析：</b>${highlightText(dp.impact, q)}</div>` : ''}
+                 ${dp.forecast ? `<div class="p-2 rounded-lg bg-amber-50 border border-amber-200 text-xs"><b>未來預測：</b>${highlightText(dp.forecast, q)}</div>` : ''}
                  ${item.url ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-sky-600 hover:underline">↗ 查看來源（${escapeHtml(item.source || '來源')}）</a>` : ''}`,
                 'bg-white border-t-4 border-t-amber-500'
               );
