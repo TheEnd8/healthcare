@@ -24,7 +24,7 @@
         "source": "IR Trust Service"
       },
       {
-        "ticker": "7889.TW",
+        "ticker": "—",
         "name": "騰勢",
         "price": "47.19元",
         "change": "●",
@@ -81,7 +81,7 @@
         "source": "BigGo 財經"
       },
       {
-        "ticker": "BLSM",
+        "ticker": "—",
         "name": "BlossomHill Therapeutics",
         "price": "27.99美元",
         "change": "● 持平",
@@ -173,7 +173,7 @@
         "source": "Lotus Pharmaceutical"
       },
       {
-        "ticker": "BLSM",
+        "ticker": "—",
         "name": "BlossomHill Therapeutics",
         "price": "14.59美元",
         "change": "●",
@@ -197,7 +197,7 @@
         "source": "財報狗"
       },
       {
-        "ticker": "6785.TW",
+        "ticker": "7876.TW",
         "name": "鼎晉生技",
         "price": "暫停交易",
         "change": "●",
@@ -209,7 +209,7 @@
         "source": "風傳媒"
       },
       {
-        "ticker": "6847.TW",
+        "ticker": "4174.TW",
         "name": "浩鼎",
         "price": "暫停交易",
         "change": "●",
@@ -418,7 +418,7 @@
     ],
     "co": [
       {
-        "ticker": "BLSM",
+        "ticker": "—",
         "name": "BlossomHill Therapeutics",
         "price": "$15.72",
         "change": "▲ +7.82%",
@@ -454,7 +454,7 @@
         "source": "鉅亨網"
       },
       {
-        "ticker": "6847.TW",
+        "ticker": "6919.TW",
         "name": "康霈",
         "price": "60.5元",
         "change": "▲ +2.02%",
@@ -624,7 +624,7 @@
         "watchlist": false
       },
       {
-        "ticker": "AMGN",
+        "ticker": "4528.T / BMY / AMGN",
         "name": "小野藥品 / BMS / Amgen 4528.T / BMY /",
         "price": "BMY $61.56 ▼ -0.74% AMGN $469.24 ▼ -0.99% (11/25 美收盤)",
         "change": "▼",
@@ -635,7 +635,7 @@
         "watchlist": false
       },
       {
-        "ticker": "FARN",
+        "ticker": "FARN.L 或 FARON.HE",
         "name": "Faron Pharma",
         "price": "— (11/26 官方公告)",
         "change": "●",
@@ -646,7 +646,7 @@
         "watchlist": false
       },
       {
-        "ticker": "4105.TW",
+        "ticker": "6814.TWO / 7729.TWO / 4105.TW",
         "name": "路迦生醫 / 仲恩生醫 / 東洋 6814.TWO / 7729.TWO /",
         "price": "路迦 NT$26.50 ▲ +31.84% 仲恩 NT$231.00 ▲ +18.16% (11/26 臺股收盤)",
         "change": "▲",
@@ -758,7 +758,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6472.TW",
+        "ticker": "6782.TW / 6472.TW / —",
         "name": "視陽／保瑞／生醫族群 6782.TW /",
         "price": "視陽 ▲ +7%+ 保瑞 ▲ +3.5~4.7% (11/26 盤中/收盤族群)",
         "change": "▲",
@@ -769,7 +769,7 @@
         "watchlist": false
       },
       {
-        "ticker": "NVS",
+        "ticker": "6160.HK",
         "name": "百濟神州 / 諾華 ONC / 06160.HK /",
         "price": "ONC $414.79 ▼ -0.20% NVS $155.29 ▲ +0.58% (11/25 美收盤；11/26 港股 ▲+2%+)",
         "change": "▲",
@@ -905,7 +905,7 @@
         "watchlist": false
       },
       {
-        "ticker": "INSM",
+        "ticker": "SNY / INSM",
         "name": "Sanofi / Insmed SNY /",
         "price": "SNY $54.39 ▲ +4.80% INSM $170.31 ▲ +0.09% (11/25 美股收盤)",
         "change": "▲",
@@ -916,7 +916,7 @@
         "watchlist": false
       },
       {
-        "ticker": "3692.HK",
+        "ticker": "BAYRY / 3692.HK",
         "name": "Bayer / 翰森製藥 BAYRY /",
         "price": "BAYRY $14.08 ▼ -2.15% (11/25 美股 ADR 收盤)",
         "change": "▼",
@@ -949,7 +949,7 @@
         "watchlist": false
       },
       {
-        "ticker": "4502.T",
+        "ticker": "4502.T / TAK",
         "name": "武田藥品 Takeda TAK /",
         "price": "$23.01 ▲ +1.81% (11/25 美股 ADR 收盤)",
         "change": "▲",
@@ -960,7 +960,7 @@
         "watchlist": false
       },
       {
-        "ticker": "2026/11/25",
+        "ticker": "—",
         "name": "2026/11/25",
         "price": "美／歐",
         "change": "●",
@@ -1144,7 +1144,7 @@
         "watchlist": false
       },
       {
-        "ticker": "RMTX",
+        "ticker": "RMTX / PASG",
         "name": "Remix / Passage Bio",
         "price": "$1,417.85 / — (11/25 合併完成)",
         "change": "●",
@@ -1155,7 +1155,7 @@
         "watchlist": false
       },
       {
-        "ticker": "TMO",
+        "ticker": "VRTX / REGN / ALNY / TMO",
         "name": "核心追蹤標的行情 VRTX / REGN / ALNY /",
         "price": "VRTX $564.22 ▲ +4.77% REGN $990.00 ▲ +5.07% ALNY $164.61 ▲ +5.53% TMO $695.62 ▲ +1.05%",
         "change": "▲",
@@ -1289,7 +1289,7 @@
     ],
     "co": [
       {
-        "ticker": "INSM",
+        "ticker": "SNY / INSM",
         "name": "Sanofi (SNY) / Insmed",
         "price": "INSM 盤前暴漲逾 14.5% 近 $170.78",
         "change": "▲",
@@ -1344,7 +1344,7 @@
         "watchlist": false
       },
       {
-        "ticker": "AZN",
+        "ticker": "1167.HK / AZN",
         "name": "加科思 Jacobio (1167.HK) / AstraZeneca",
         "price": "—",
         "change": "●",
@@ -1743,7 +1743,7 @@
         "watchlist": false
       },
       {
-        "ticker": "DHR",
+        "ticker": "VRTX",
         "name": "Vertex (VRTX) / Danaher",
         "price": "VRTX 市值 $130.58B",
         "change": "●",
@@ -2662,7 +2662,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN",
+        "ticker": "INDV",
         "name": "Indivior",
         "price": "$34.88",
         "change": "●",
@@ -2673,7 +2673,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INSM",
+        "ticker": "SNY / INSM",
         "name": "Sanofi (SNY) / Insmed",
         "price": "INSM 暴漲約 20%",
         "change": "▲",
@@ -2750,7 +2750,7 @@
         "watchlist": false
       },
       {
-        "ticker": "PFE",
+        "ticker": "LLY",
         "name": "Eli Lilly (LLY) / Pfizer",
         "price": "LLY $1,273.46 (▼ -2.54%) PFE $30.03",
         "change": "▼ -1.28%",
@@ -2901,7 +2901,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN",
+        "ticker": "INDV",
         "name": "Indivior",
         "price": "$34.88",
         "change": "●",
@@ -3135,7 +3135,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN",
+        "ticker": "INDV",
         "name": "Indivior",
         "price": "$34.88",
         "change": "●",
@@ -3368,7 +3368,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN",
+        "ticker": "INDV",
         "name": "Indivior",
         "price": "$34.88",
         "change": "●",
@@ -3638,7 +3638,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN",
+        "ticker": "INDV",
         "name": "Indivior",
         "price": "$34.88",
         "change": "●",
@@ -3937,7 +3937,7 @@
         "watchlist": false
       },
       {
-        "ticker": "NVO",
+        "ticker": "LLY",
         "name": "Eli Lilly (LLY) / Novo Nordisk",
         "price": "—",
         "change": "●",
@@ -4172,7 +4172,7 @@
         "watchlist": false
       },
       {
-        "ticker": "RYTM",
+        "ticker": "LLY",
         "name": "Eli Lilly (LLY) / Rhythm",
         "price": "RYTM 受併購傳聞走揚",
         "change": "▲",
@@ -4407,7 +4407,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,270.00 元 ▼ -25.00 (-1.93%) 2026/11/17",
         "change": "●",
@@ -4418,7 +4418,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "67.40 元 ▼ -3.30%",
         "change": "2026/11/17",
@@ -4429,7 +4429,7 @@
         "watchlist": true
       },
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/16 基準",
         "change": "●",
@@ -4564,7 +4564,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,295.00 元 ▼ -85.00 (-6.16%) 2026/11/16",
         "change": "●",
@@ -4575,7 +4575,7 @@
         "watchlist": true
       },
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/16 基準",
         "change": "●",
@@ -4586,7 +4586,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ● 2026/11/16 基準",
         "change": "●",
@@ -4721,7 +4721,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,295.00 元 ▼ -85.00 (-6.16%) 2026/11/16",
         "change": "●",
@@ -4732,7 +4732,7 @@
         "watchlist": true
       },
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/13 收盤",
         "change": "●",
@@ -4743,7 +4743,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ● 2026/11/13 基準",
         "change": "●",
@@ -4878,7 +4878,7 @@
     ],
     "co": [
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/13 收盤",
         "change": "●",
@@ -4889,7 +4889,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,380.00 元 ▲ +15.00 (+1.10%) 2026/11/13",
         "change": "●",
@@ -4900,7 +4900,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ▲ +2.53%",
         "change": "2026/11/13",
@@ -5035,7 +5035,7 @@
     ],
     "co": [
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/13 收盤",
         "change": "●",
@@ -5046,7 +5046,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,380.00 元 ▲ +15.00 (+1.10%) 2026/11/13",
         "change": "●",
@@ -5057,7 +5057,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ▲ +2.53%",
         "change": "2026/11/13",
@@ -5192,7 +5192,7 @@
     ],
     "co": [
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/13 收盤",
         "change": "●",
@@ -5203,7 +5203,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,380.00 元 ▲ +15.00 (+1.10%) 2026/11/13",
         "change": "●",
@@ -5214,7 +5214,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ▲ +2.53%",
         "change": "2026/11/13",
@@ -5349,7 +5349,7 @@
     ],
     "co": [
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.02 ● 2026/11/13 收盤",
         "change": "●",
@@ -5360,7 +5360,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,380.00 元 ▲ +15.00 (+1.10%) 2026/11/13",
         "change": "●",
@@ -5371,7 +5371,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ▲ +2.53%",
         "change": "2026/11/13",
@@ -5506,7 +5506,7 @@
     ],
     "co": [
       {
-        "ticker": "BLSM BlossomHill",
+        "ticker": "BLSM",
         "name": "BLSM BlossomHill",
         "price": "$14.16 ● 2026/11/13 基準",
         "change": "●",
@@ -5517,7 +5517,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,380.00 元 ▲ +15.00 (+1.10%) 2026/11/13",
         "change": "●",
@@ -5528,7 +5528,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.00 元 ▲ +2.53%",
         "change": "2026/11/13",
@@ -5662,7 +5662,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,385.00 元 ▲ +20.00 (+1.47%) 2026/11/13",
         "change": "●",
@@ -5673,7 +5673,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.90 元 ● 近期基準",
         "change": "●",
@@ -5809,7 +5809,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,365.00 元 ▲ +65.00 (+5.00%) 2026/11/12",
         "change": "●",
@@ -5820,7 +5820,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "80.90 元 ▲ +4.40 (+5.75%) 2026/11/12",
         "change": "●",
@@ -5831,7 +5831,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.90 元 ● 2026/11/12 收盤",
         "change": "●",
@@ -5842,7 +5842,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/12 基準",
         "change": "●",
@@ -5978,7 +5978,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,365.00 元 ▲ +65.00 (+5.00%) 2026/11/12",
         "change": "●",
@@ -5989,7 +5989,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "80.90 元 ▲ +4.40 (+5.75%) 2026/11/12",
         "change": "●",
@@ -6000,7 +6000,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.90 元 ● 2026/11/12 收盤",
         "change": "●",
@@ -6011,7 +6011,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/11 基準",
         "change": "●",
@@ -6147,7 +6147,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,300.00 元 ▲ +20.00 (+1.56%) 2026/11/11",
         "change": "●",
@@ -6158,7 +6158,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.50 元 ● 2026/11/11 收盤",
         "change": "●",
@@ -6169,7 +6169,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "76.50 元 ▲ +2.70 (+3.66%) 2026/11/11",
         "change": "●",
@@ -6180,7 +6180,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/11 基準",
         "change": "●",
@@ -6316,7 +6316,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,300.00 元 ▲ +20.00 (+1.56%) 2026/11/11",
         "change": "●",
@@ -6327,7 +6327,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.50 元 ● 2026/11/11 收盤",
         "change": "●",
@@ -6338,7 +6338,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "76.50 元 ▲ +2.70 (+3.66%) 2026/11/11",
         "change": "●",
@@ -6349,7 +6349,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/10 基準",
         "change": "●",
@@ -6485,7 +6485,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,280.00 元 ▼ -80.00 (-5.88%) 2026/11/10",
         "change": "●",
@@ -6496,7 +6496,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "73.80 元 ▼ -5.10 (-6.46%) 2026/11/10",
         "change": "●",
@@ -6507,7 +6507,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.90 元 ● 2026/11/10 收盤",
         "change": "●",
@@ -6518,7 +6518,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/10 基準",
         "change": "●",
@@ -6654,7 +6654,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,280.00 元 ▼ -80.00 (-5.88%) 2026/11/10",
         "change": "●",
@@ -6665,7 +6665,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "73.80 元 ▼ -5.10 (-6.46%) 2026/11/10",
         "change": "●",
@@ -6676,7 +6676,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "70.90 元 ● 2026/11/10 收盤",
         "change": "●",
@@ -6687,7 +6687,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/09 基準",
         "change": "●",
@@ -6823,7 +6823,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,360.00 元 ▲ +115.00 (+9.24%) 2026/11/09",
         "change": "●",
@@ -6834,7 +6834,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "75.60 元 ▼ -3.30 (-4.18%) 2026/11/09",
         "change": "●",
@@ -6845,7 +6845,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "67.50 元 ● 2026/11/09 收盤",
         "change": "●",
@@ -6856,7 +6856,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ● 2026/11/09 基準",
         "change": "●",
@@ -6992,7 +6992,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,360.00 元 ▲ +115.00 (+9.24%) 2026/11/09",
         "change": "●",
@@ -7003,7 +7003,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "75.60 元 ▼ -3.30 (-4.18%) 2026/11/09",
         "change": "●",
@@ -7014,7 +7014,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "67.50 元 ● 2026/11/09 收盤",
         "change": "●",
@@ -7025,7 +7025,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ▲ +0.5%",
         "change": "2026/11/06",
@@ -7161,7 +7161,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,245.00 元 ▲ +40.00 (+3.32%) 2026/11/06",
         "change": "●",
@@ -7172,7 +7172,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "78.90 元 ▼ -5.10 (-6.07%) 2026/11/06",
         "change": "●",
@@ -7183,7 +7183,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "67.60 元 ▼ -0.74 (-1.08%) 2026/11/06",
         "change": "●",
@@ -7194,7 +7194,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ▲ +0.5%",
         "change": "2026/11/06",
@@ -7330,7 +7330,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,245.00 元 ▲ +40.00 (+3.32%) 2026/11/06",
         "change": "●",
@@ -7341,7 +7341,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "78.90 元 ▼ -5.10 (-6.07%) 2026/11/06",
         "change": "●",
@@ -7352,7 +7352,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "67.60 元 ▼ -0.74 (-1.08%) 2026/11/06",
         "change": "●",
@@ -7363,7 +7363,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ▲ +0.5%",
         "change": "2026/11/06",
@@ -7499,7 +7499,7 @@
     ],
     "co": [
       {
-        "ticker": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
         "name": "6446.TW 藥華藥",
         "price": "1,245.00 元 ▲ +40.00 (+3.32%) 2026/11/06",
         "change": "●",
@@ -7510,7 +7510,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
         "name": "6785.TW 昱展新藥",
         "price": "78.90 元 ▼ -5.10 (-6.07%) 2026/11/06",
         "change": "●",
@@ -7521,7 +7521,7 @@
         "watchlist": true
       },
       {
-        "ticker": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
         "name": "6847.TW 普瑞博",
         "price": "67.60 元 ▼ -0.74 (-1.08%) 2026/11/06",
         "change": "●",
@@ -7532,7 +7532,7 @@
         "watchlist": true
       },
       {
-        "ticker": "INDV / SUPN Indivior / Supernus",
+        "ticker": "INDV",
         "name": "INDV / SUPN Indivior / Supernus",
         "price": "$36.40 ▲ +0.5%",
         "change": "2026/11/06",
