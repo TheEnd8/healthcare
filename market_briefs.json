@@ -1,5 +1,179 @@
 [
   {
+    "id": "2026-12-01_PM",
+    "date": "2026-12-01",
+    "period": "晚報",
+    "title": "【Info Hub】2026/12/01 晚報",
+    "updatedAt": "2026-12-01 16:36",
+    "sections": [
+      {
+        "category": "總體經濟與美台股",
+        "items": [
+          {
+            "title": "台灣11月景氣動向調查：製造業降溫、服務業連四跌，營建業逆勢回升",
+            "importance": 4,
+            "country": "TW",
+            "domain": "總體經濟",
+            "summary": "台灣經濟研究院發布115年11月景氣動向調查月報，顯示製造業景氣降溫，服務業連續第四個月下跌，但營建業逆勢回升。儘管AI產業火力全開，企業信心卻出現踩煞車現象。",
+            "trend": "製造業和服務業的疲軟可能反映全球經濟放緩及內需動能不足的影響。營建業的回升可能受惠於政府公共工程推動或特定區域房市需求。未來需密切關注AI產業對整體經濟的帶動效應是否能抵銷其他產業的下行壓力，以及企業信心能否恢復。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "台經觀點",
+                "url": "https://vos.tier.org.tw/Situation02More.aspx?DGUID=3a1241a7-2964-4dd6-bc41-52a9ffaedd67&utm_source=zohonewsISC&utm_medium=mail&utm_campaign=202612-1monthly-trendforprosperityinNov"
+              }
+            ]
+          },
+          {
+            "title": "大叔美股筆記2026年12月個股快速掃描",
+            "importance": 3,
+            "country": "US",
+            "domain": "美股投資",
+            "summary": "「大叔美股筆記」發布2026年12月個股快速掃描，旨在協助會員掌握其個人布局及持續追蹤的股票。內容每月更新，並強調免責聲明，提醒投資人勿FOMO追高，並自行管理倉位配置及風險。",
+            "trend": "此類個人投資筆記提供市場參與者參考，但其影響力主要限於訂閱者。市場趨勢仍需綜合多方資訊判斷，但可作為觀察特定投資者偏好與策略的參考。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "大叔美股筆記",
+                "url": "https://unclestocknotes.substack.com/p/2026-12"
+              }
+            ]
+          },
+          {
+            "title": "麗豐(4137)受邀玉山證券舉辦法人說明會",
+            "importance": 3,
+            "country": "TW",
+            "domain": "台股",
+            "summary": "麗豐(4137)將於2026年12月15日受邀玉山證券舉辦法人說明會，公司團隊將分享最新營運成果。",
+            "trend": "法人說明會是公司與投資者溝通的重要平台，有助於提升公司透明度及市場關注度。若公司營運成果良好或釋出積極展望，可能對股價產生正面影響。",
+            "tickers": "4137.TW",
+            "links": [
+              {
+                "label": "IR Trust Service",
+                "url": "https://forms.gle/bAejwsmjz3oyKrKq8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "科技硬體、AI 與衛星",
+        "items": [
+          {
+            "title": "凱基證券發布2027年度軟體產業展望報告",
+            "importance": 4,
+            "country": "TW",
+            "domain": "軟體產業",
+            "summary": "凱基證券發布了關於2027年度軟體產業的展望報告，預期軟體產業將持續受惠於數位轉型和AI技術的發展。",
+            "trend": "AI技術的快速進步將持續推動軟體產業的創新與成長，特別是在企業級應用、雲端服務和數據分析等領域。軟體服務化（SaaS）模式將更加普及，並可能出現更多垂直領域的專業軟體解決方案。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "凱基證券",
+                "url": "https://drive.google.com/file/d/1XhEduY6nLwCIm3sSCwJQ8k_I3eCM9cS9/view?usp=drivesdk"
+              }
+            ]
+          },
+          {
+            "title": "美銀證券發布台灣科技產業報告",
+            "importance": 4,
+            "country": "TW",
+            "domain": "科技硬體",
+            "summary": "美銀證券發布了關於台灣科技產業的報告，分析了台灣科技公司在全球供應鏈中的地位及未來發展。",
+            "trend": "台灣科技產業在全球半導體、電子製造等領域扮演關鍵角色。報告可能指出，儘管面臨地緣政治風險和全球經濟波動，台灣科技業仍將憑藉其技術優勢和產業韌性，在AI、高效能運算等新興領域保持領先地位。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "美銀證券",
+                "url": "https://drive.google.com/file/d/1gxhTCv35NUeMsN00uGaBLrEif3RoPmZQ/view?usp=drivesdk"
+              }
+            ]
+          },
+          {
+            "title": "摩根士丹利發布AI資料中心報告",
+            "importance": 4,
+            "country": "US",
+            "domain": "AI與資料中心",
+            "summary": "摩根士丹利發布了關於AI資料中心的報告，探討了AI技術對資料中心基礎設施的需求與發展趨勢。",
+            "trend": "隨著AI應用日益普及，對高效能運算、儲存和網路的需求將持續增長，推動資料中心基礎設施的升級與擴建。液冷技術、節能解決方案和邊緣運算將成為未來資料中心發展的重要方向。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "摩根士丹利",
+                "url": "https://drive.google.com/file/d/1DTwv59sUJ57hUtR3N-UHqEbMhLf4XP85/view?usp=drivesdk"
+              }
+            ]
+          },
+          {
+            "title": "摩根大通發布AI半導體週期報告",
+            "importance": 4,
+            "country": "US",
+            "domain": "AI與半導體",
+            "summary": "摩根大通發布了關於AI半導體週期的報告，分析了AI技術對半導體產業的影響及未來發展週期。",
+            "trend": "AI技術的發展將持續驅動半導體產業的創新，特別是在AI晶片設計、製造和封裝測試等領域。報告可能指出，AI半導體市場將進入高速成長期，但同時也需關注供應鏈穩定性及技術迭代速度帶來的挑戰。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "摩根大通",
+                "url": "https://drive.google.com/file/d/17m5GTYSurap-RfTdbtI8RfNH0fb1V_ve/view?usp=drivesdk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "消費、零售與傳產",
+        "items": [
+          {
+            "title": "愛媛三福集團溫泉與迷你豬咖啡廳推集章活動",
+            "importance": 2,
+            "country": "JP",
+            "domain": "觀光零售",
+            "summary": "日本愛媛三福集團自12月1日起，在其4處設施（3處溫泉及迷你豬咖啡廳P・SPO Pig Cafe）推出紀念集章活動，以吸引顧客。",
+            "trend": "此類結合觀光與特色體驗的行銷活動有助於提升品牌知名度及顧客參與度，尤其在疫情後觀光復甦的背景下，透過創新活動吸引人潮是常見的策略。迷你豬咖啡廳等特色主題店也反映了消費者對獨特休閒體驗的需求。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "報新聞",
+                "url": "https://www.contentplatform.info/articles/597233/%25E6%2584%259B%25E5%25AA%259B%25E4%25B8%2589%25E7%25A6%258F%25E9%259B%2586%25E5%259C%2598%25E6%25BA%25AB%25E6%25B3%2589%25E8%2588%2587%25E8%25BF%25B7%25E4%25BD%25A0%25E8%25B1%25AC%25E5%2592%2596"
+              }
+            ]
+          },
+          {
+            "title": "可口可樂COKE+®推出聖誕跨年集星抽獎活動",
+            "importance": 2,
+            "country": "TW",
+            "domain": "消費零售",
+            "summary": "可口可樂COKE+®平台為迎接聖誕與跨年，推出一系列集星抽獎活動，獎品包括Marshall藍牙喇叭等，旨在提升會員參與度並刺激消費。",
+            "trend": "節慶行銷是快消品產業常見的促銷策略，透過會員機制和抽獎活動，可有效提升品牌忠誠度及產品銷量。此類活動也反映了品牌在數位化時代，透過線上平台與消費者互動的趨勢。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "The Coca-Cola Company",
+                "url": "https://cdn.apac.coca-cola.com/ef9124c6-c277-40e5-9124-c6c27730e5a2/urn:aaid:aem:dadcd3d1-d9cd-43af-a2e7-38028e898f6b/oak:1.0::ci:7c8f32866ff6c03814a876bda1715c24/9857155a-e4ac-3356-b6b5-d5fc8cfe9330"
+              }
+            ]
+          },
+          {
+            "title": "台北遠東香格里拉推出聖誕到跨年節慶活動與餐飲優惠",
+            "importance": 2,
+            "country": "TW",
+            "domain": "觀光餐飲",
+            "summary": "台北遠東香格里拉酒店推出一系列聖誕到跨年節慶活動，包括夢幻造型蛋糕、精緻巧克力及聖誕禮籃等餐飲優惠，以吸引消費者共度佳節。",
+            "trend": "高端酒店在節慶期間推出特色餐飲和活動，是提升品牌形象和營收的重要手段。這反映了消費者在特殊節日對高品質餐飲和體驗的需求，也預示著年底消費旺季的到來。",
+            "tickers": "N/A",
+            "links": [
+              {
+                "label": "台北遠東香格里拉",
+                "url": "https://shangri-la.benchurl.com/c/o?e=1C0BCE5&c=858FE&relid=&l=F1BB89CF&email=jlav3Y2eKa%2FvoouBnIlWpwif8GG0Zxj9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-01_AM",
     "date": "2026-12-01",
     "period": "早報",
