@@ -904,6 +904,108 @@
     ]
   },
   {
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-03 07:31",
+    "items": [
+      {
+        "id": "2026-12-03-2-905",
+        "date": "2026-12-03",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 4,
+        "title": "Inventiva S.A.",
+        "ticker": "IVA",
+        "summary": "旗下治療非酒精性脂肪性肝炎（NASH）之Lanifibranor（NATiV3）三期臨床完成病人招募，[[+4Q 2026將公布Topline結果]]。",
+        "analysis": "若數據達標將成為重要臨床里程碑，[[+搶佔NASH龐大未滿足市場]]。",
+        "links": [
+          {
+            "label": "InvestBio Telegram",
+            "url": "https://t.me/biopharm_T/110361"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-03-1-651",
+        "date": "2026-12-03",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 5,
+        "title": "SIGA Technologies",
+        "ticker": "SIGA",
+        "summary": "與加拿大簽署TPOXX採購協議，金額達[[+4,700萬美元]]，含2,700萬美元保證訂單。",
+        "analysis": "合約將一路延續至2028年2月，有助挹注[[+穩健之現金流與政府合約營收]]。",
+        "links": [
+          {
+            "label": "InvestBio Telegram",
+            "url": "https://t.me/biopharm_T/110360"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-03-0-940",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "廣達",
+        "ticker": "2382.TW",
+        "summary": "法說會釋出[[+2027年AI伺服器營收高雙位數年增]]展望，僅計入已談成之客供料專案。",
+        "analysis": "毛利率維持4.75%水準，受筆電材料成本上揚與AI伺服器出貨微幅調整影響，實質成長[[+動能聚焦大型雲端客戶擴建]]。",
+        "links": [
+          {
+            "label": "財報狗新聞",
+            "url": "https://statementdog.com"
+          }
+        ]
+      }
+    ],
+    "briefs": [
+      {
+        "id": "b-2026-12-03-3",
+        "date": "2026-12-03",
+        "industry": "科技硬體與軟體",
+        "country": "US",
+        "ticker": "—",
+        "text": "高盛指出美國就業市場已開始出現[[+AI取代人力]]的首波跡象。",
+        "source": "快訊",
+        "url": ""
+      },
+      {
+        "id": "b-2026-12-03-2",
+        "date": "2026-12-03",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "KTTA",
+        "text": "Pasithea Therapeutics獲FDA授予[[+PAS-004快速審查資格]]以治療神經纖維瘤。",
+        "source": "快訊",
+        "url": ""
+      },
+      {
+        "id": "b-2026-12-03-1",
+        "date": "2026-12-03",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "華爾街預估隨著AI熱潮趨緩，[[+2027年美國GDP成長率]]將放緩至1.9%至2.5%。",
+        "source": "快訊",
+        "url": ""
+      },
+      {
+        "id": "b-2026-12-03-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "傳副總裁Kimberly Powell請假並自論壇講者名單移除。",
+        "source": "快訊",
+        "url": ""
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "updatedAt": "2026-12-02 16:37",
     "items": [
@@ -8070,142 +8172,6 @@
             "url": "https://www.google.com/url?q=https://life.tw/article/%25E7%25BE%258E%25E5%259C%258B%25E8%25A6%2581%25E6%25B1%2582%25E7%2598%25A6%25E7%2598%25A6%25E9%2587%259D%25E5%258A%25A0%25E8%25A8%25BB%25E8%25A6%2596%25E7%25A5%259E%25E7%25B6%2593%25E8%25AD%25A6%25E8%25AA%259E-%25E5%258F%25B0%25E7%2581%25A3%25E5%2593%25AA%25E4%25BA%259B%25E4%25BB%25BF%25E5%2596%25AE%25E5%25B7%25B2%25E6%259B%25B4%25E6%2596%25B0-3214335&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
           }
         ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "updatedAt": "2026-11-10 16:30",
-    "items": [
-      {
-        "id": "2026-11-10-0-648",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局；今日股價隨生技板塊拉回整理。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-1-186",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-2-415",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-3-486",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-4-277",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-5-167",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-6-337",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-7-587",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-8-548",
-        "date": "2026/11/10–11/11 宣布現金增資 2.25 億元全數到位，將用於雙層白血球減除過濾器量產及接軌國際市場布局。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "增資資金到位，加速國際 OEM 與產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-10-9-760",
-        "date": "2026/11/10 宣布現增 2.25 億元全數到位；資金將用於加速雙層白血球減除過濾器量產、接軌國際 CDMO 供應鏈與對齊中國 NMPA 於 11/1 上路之新版醫材 GMP 合規在地化。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
-        "analysis": "",
-        "links": []
       }
     ]
   }
