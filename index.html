@@ -34,10 +34,10 @@
             <i data-lucide="globe" class="w-4 h-4"></i>
           </div>
           <h1 class="text-base font-extrabold tracking-tight">Info Hub</h1>
-          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.0</span>
+          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.2</span>
         </div>
 
-        <!-- 搜尋框直接併入第一列 -->
+        <!-- 搜尋框 -->
         <div class="relative flex-1 min-w-[180px]">
           <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
           <input id="searchInput" type="text" autocomplete="off" placeholder="搜尋個股、代號或主題（點選公司／代號可直接篩選）" class="w-full pl-8 pr-7 py-1 text-xs rounded-lg border focus:outline-none focus:ring-2 focus:ring-sky-500 transition" />
@@ -129,6 +129,20 @@
       <span id="activeFilterText" class="font-medium"></span>
       <button id="btnResetFilters" type="button" class="px-2 py-0.5 rounded bg-amber-200/80 hover:bg-amber-300 text-amber-950 font-bold shrink-0 cursor-pointer">清除篩選</button>
     </div>
+
+    <!-- 市場快訊（簡訊區：一般重要新聞與 Telegram 篩選快訊，不做冗長分析） -->
+    <section id="briefsSection" class="hidden rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs">
+      <div id="briefsHeader" class="px-4 py-2 bg-slate-800 text-white flex items-center justify-between cursor-pointer select-none">
+        <div class="flex items-center gap-2">
+          <span class="text-sm font-extrabold">⚡ 市場快訊</span>
+          <span id="briefsCountBadge" class="px-2 py-0.5 rounded-full bg-white/20 text-[11px] font-bold">0 則</span>
+        </div>
+        <button id="btnToggleBriefs" type="button" class="text-xs font-semibold text-slate-200 hover:text-white cursor-pointer">收合</button>
+      </div>
+      <div id="briefsBody" class="divide-y divide-slate-100 text-xs"></div>
+    </section>
+
+    <!-- 深度追蹤與研報（四欄式表格／卡片） -->
     <div id="contentRoot" class="space-y-5"></div>
   </main>
 
@@ -304,10 +318,9 @@
     };
 
     const DEFAULT_ITEMS = [
-      { id: 'def-1', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'TW', importance: 5, title: '浩鼎 / 鼎晉生技', ticker: '4174.TW / 7876.TW', summary: '新型肉毒桿菌素 OBI-858 於 2 項中重度皺眉紋三期樞紐試驗均達主要療效指標，12/1 恢復交易。', analysis: '兩項樞紐試驗同步達標大幅提高取證與醫美授權籌碼，有助分散集團單一腫瘤管線風險。', links: [{ label: '經理人', url: 'https://www.managertoday.com.tw/articles/view/73463' }] },
-      { id: 'def-2', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Cogent Biosciences', ticker: 'COGT', summary: 'FDA 受理 bezuclastinib 治療晚期系統性肥大細胞增多症（AdvSM）之 NDA（PDUFA 2027/06/29），免召開 AdCom。', analysis: 'APEX 試驗 ORR 達 65%，下個催化劑為 12/30 非晚期適應症 PDUFA 決策。', links: [{ label: 'Wisevoter', url: 'https://wisevoter.com/world/us/2026/12/01/fda-accepts-bezuclastinib-advanced-systemic-mastocytosis' }] },
-      { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit Therapeutics / 康方生物', ticker: 'SMMT / 9926.HK', summary: '全球三期 HARMONi-3（一線鱗狀 NSCLC）頭對頭擊敗 Keytruda（HR 0.70、mPFS 10.4 vs. 6.4 個月）。', analysis: '打破中國數據難以於歐美複製的疑慮，確立 PD-1/VEGF 雙抗作為次世代腫瘤免疫基石地位。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] },
-      { id: 'def-4', date: '2026-11-29', industry: '科技硬體、AI 與衛星', bioType: '', country: 'TW', importance: 5, title: '智邦 (Accton)', ticker: '2345.TW', summary: 'Morgan Stanley 維持 OW 首選、目標價 2,250 元；1.6T 交換器放量、CPO/NPO 並存並推機櫃級方案，26-27 年投入 10 億美元擴產。', analysis: '以 2027E EPS 112.87 元計本益比偏低，具備 AI 網路升級與整機櫃價值提升雙引擎。', links: [] }
+      { id: 'def-1', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'TW', importance: 5, title: '浩鼎 / 鼎晉生技', ticker: '4174.TW / 7876.TW', summary: '肉毒桿菌素 OBI-858 兩項皺眉紋三期樞紐試驗[[+全數達標]]，12/1 復牌。', analysis: '大幅提高[[+取證與醫美授權籌碼]]，分散單一腫瘤管線風險。', links: [{ label: '經理人', url: 'https://www.managertoday.com.tw/articles/view/73463' }] },
+      { id: 'def-2', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Cogent Biosciences', ticker: 'COGT', summary: 'FDA 受理 bezuclastinib 治療 AdvSM 之 NDA，[[+免召開 AdCom]]（PDUFA 2027/06/29）。', analysis: 'APEX 試驗 [[+ORR 達 65%]]，下關鎖定 12/30 非晚期適應症決策。', links: [{ label: 'Wisevoter', url: 'https://wisevoter.com/world/us/2026/12/01/fda-accepts-bezuclastinib-advanced-systemic-mastocytosis' }] },
+      { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit / 康方生物', ticker: 'SMMT / 9926.HK', summary: 'HARMONi-3 三期頭對頭[[+擊敗 Keytruda]]（[[+HR 0.70]]、mPFS 10.4 vs 6.4 月）。', analysis: '打破中國數據難以複製疑慮，確立 [[+PD-1/VEGF 雙抗]]基石地位；惟需留意[[-嚴重不良事件略高]]。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] }
     ];
 
     function calcStartDate(endStr, days) {
@@ -329,6 +342,7 @@
         sortBy: 'date_desc',
         countryFilter: 'all',
         watchlistOnly: false,
+        collapseBriefs: false,
         watchlist: ['6446.TW', '6785.TW', '6847.TW', 'BLSM', 'INDV']
       };
       try {
@@ -350,7 +364,7 @@
 
     function savePrefs() {
       try {
-        const keys = ['theme','viewMode','periodDays','startDate','endDate','excludedDates','activeIndustry','groupBy','sortBy','countryFilter','watchlistOnly','watchlist'];
+        const keys = ['theme','viewMode','periodDays','startDate','endDate','excludedDates','activeIndustry','groupBy','sortBy','countryFilter','watchlistOnly','collapseBriefs','watchlist'];
         const obj = {};
         keys.forEach(k => obj[k] = state[k]);
         localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
@@ -359,6 +373,7 @@
 
     const state = Object.assign({}, loadPrefs(), {
       items: DEFAULT_ITEMS,
+      briefs: [],
       searchQuery: ''
     });
 
@@ -366,13 +381,27 @@
     function esc(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
     function normDate(s) { const m = String(s || '').match(/(\d{4})[\/-](\d{2})[\/-](\d{2})/); return m ? `${m[1]}-${m[2]}-${m[3]}` : null; }
     function shortDate(d) { return (normDate(d) || String(d || '')).slice(5).replace('-', '/'); }
+
+    // 支援 [[+正向關鍵字]]（大紅粗體）、[[-負向關鍵字]]（綠色粗體）與搜尋關鍵字高亮
+    function renderRich(text, q) {
+      let s = esc(text);
+      s = s.replace(/\[\[\+([^\]]+)\]\]/g, '<span class="text-red-600 font-extrabold">$1</span>');
+      s = s.replace(/\[\[[-−]([^\]]+)\]\]/g, '<span class="text-emerald-600 font-extrabold">$1</span>');
+      if (q && q.trim()) {
+        const re = new RegExp(`(${q.trim().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})(?![^<]*>)`, 'gi');
+        s = s.replace(re, '<mark>$1</mark>');
+      }
+      return s;
+    }
+
     function hi(text, q) {
       const s = esc(text);
       if (!q || !q.trim()) return s;
       const re = new RegExp(`(${q.trim().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`, 'gi');
       return s.replace(re, '<mark>$1</mark>');
     }
-    function normKey(s) { return String(s || '').toLowerCase().replace(/[\s\u3000\-—–_.,，。、：:；;（）()【】\[\]「」'"!?！？\/]+/g, ''); }
+
+    function normKey(s) { return String(s || '').toLowerCase().replace(/[\s\u3000\-—–_.,，。、：:；;（）()【】\[\]「」'"!?！？\/\+]+/g, ''); }
     function sim(a, b) {
       const sa = normKey(a), sb = normKey(b);
       if (!sa || !sb) return 0;
@@ -400,7 +429,7 @@
     }
     function mapLegacyIndustry(cat) {
       const s = String(cat || '');
-      if (/總體|美台股|金融|總經|關稅/.test(s)) return '總體經濟與美台股';
+      if (/生醫|醫藥|醫療|生技/.test(s)) return '生醫產業';
       if (/科技|AI|半導體|衛星|資安|硬體|PCB/.test(s)) return '科技硬體、AI 與衛星';
       if (/消費|零售|傳產|餐飲|電商/.test(s)) return '消費、零售與傳產';
       return '總體經濟與美台股';
@@ -478,7 +507,8 @@
     }
 
     function getAllDatesSorted() {
-      return Array.from(new Set(state.items.map(i => normDate(i.date)).filter(Boolean))).sort((a, b) => b.localeCompare(a));
+      const all = [...state.items.map(i => normDate(i.date)), ...state.briefs.map(b => normDate(b.date))].filter(Boolean);
+      return Array.from(new Set(all)).sort((a, b) => b.localeCompare(a));
     }
     function getAvailableDatesInRange() {
       return getAllDatesSorted().filter(d => d >= state.startDate && d <= state.endDate);
@@ -530,14 +560,14 @@
     }
 
     function renderSummaryCell(r, q) {
-      return `<div class="space-y-1.5">${r._updates.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${hi(u.summary, q)}</div>`).join('')}</div>`;
+      return `<div class="space-y-1.5">${r._updates.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${renderRich(u.summary, q)}</div>`).join('')}</div>`;
     }
     function renderAnalysisCell(r, q) {
-      if (r._updates.length <= 1) return hi(r.analysis, q);
+      if (r._updates.length <= 1) return renderRich(r.analysis, q);
       const uniq = [];
       r._updates.forEach(u => { if (u.analysis && !uniq.some(x => sim(x.analysis, u.analysis) >= 0.6)) uniq.push(u); });
-      if (uniq.length <= 1) return hi(uniq[0]?.analysis || r.analysis, q);
-      return `<div class="space-y-1.5">${uniq.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-100 text-slate-600 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${hi(u.analysis, q)}</div>`).join('')}</div>`;
+      if (uniq.length <= 1) return renderRich(uniq[0]?.analysis || r.analysis, q);
+      return `<div class="space-y-1.5">${uniq.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-100 text-slate-600 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${renderRich(u.analysis, q)}</div>`).join('')}</div>`;
     }
     function renderLinksCell(links, btnCls) {
       if (!links || !links.length) return '<span class="text-[11px] text-slate-400">—</span>';
@@ -644,6 +674,42 @@
       return `<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">${items.map(r => renderSingleCard(r, btnCls, q, false)).join('')}</div>`;
     }
 
+    function renderBriefsSection(selectedDateSet, q) {
+      const filtered = state.briefs.filter(b => {
+        const d = normDate(b.date);
+        if (!d || !selectedDateSet.has(d)) return false;
+        if (state.activeIndustry !== 'all' && b.industry !== state.activeIndustry) return false;
+        if (state.countryFilter !== 'all' && b.country !== state.countryFilter) return false;
+        if (state.watchlistOnly && !isWL(`${b.ticker || ''} ${b.text || ''}`)) return false;
+        if (q && !`${b.industry} ${b.ticker || ''} ${b.text || ''}`.toLowerCase().includes(q)) return false;
+        return true;
+      }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+
+      const sec = $('briefsSection');
+      sec.classList.toggle('hidden', filtered.length === 0);
+      if (!filtered.length) return;
+
+      $('briefsCountBadge').textContent = `${filtered.length} 則`;
+      $('btnToggleBriefs').textContent = state.collapseBriefs ? '展開' : '收合';
+      $('briefsBody').classList.toggle('hidden', state.collapseBriefs);
+
+      $('briefsBody').innerHTML = filtered.map(b => {
+        const meta = INDUSTRY_META[b.industry] || INDUSTRY_META['總體經濟與美台股'];
+        const cm = COUNTRY_MAP[b.country] || COUNTRY_MAP.GL;
+        return `
+          <div class="px-3.5 py-2 flex items-start justify-between gap-2 hover:bg-slate-50/80">
+            <div class="flex items-start gap-1.5 flex-wrap leading-relaxed">
+              <span class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono text-[10px] font-bold shrink-0">${shortDate(b.date)}</span>
+              <span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 text-[10px] font-bold shrink-0">${meta.icon} ${esc(b.industry)}</span>
+              <span class="text-[11px] shrink-0">${cm.flag}</span>
+              ${b.ticker && b.ticker !== '—' ? renderClickableTokens(b.ticker, true, q) : ''}
+              <span class="text-slate-800">${renderRich(b.text, q)}</span>
+            </div>
+            ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-sky-600 hover:underline shrink-0">↗ ${esc(b.source || '原文')}</a>` : ''}
+          </div>`;
+      }).join('');
+    }
+
     function render() {
       applyTheme();
       const t = THEMES[state.theme] || THEMES.light_slate;
@@ -670,6 +736,8 @@
       const selectedDateSet = new Set(availDates.filter(d => !state.excludedDates.includes(d)));
       const q = state.searchQuery.trim().toLowerCase();
 
+      renderBriefsSection(selectedDateSet, q);
+
       const rawFiltered = state.items.filter(it => {
         const d = normDate(it.date);
         if (!d || !selectedDateSet.has(d)) return false;
@@ -691,7 +759,7 @@
       const hasFilter = Boolean(q || state.watchlistOnly || state.countryFilter !== 'all' || state.activeIndustry !== 'all');
       $('activeFilterBanner').classList.toggle('hidden', !hasFilter);
       if (hasFilter) {
-        const parts = [`${consolidated.length} 則`];
+        const parts = [`深度 ${consolidated.length} 則`];
         if (state.activeIndustry !== 'all') parts.push(`產業：${state.activeIndustry}`);
         if (state.countryFilter !== 'all') parts.push(`國家：${COUNTRY_MAP[state.countryFilter].label}`);
         if (state.watchlistOnly) parts.push('僅看關注股');
@@ -701,7 +769,7 @@
 
       let html = '';
       if (!consolidated.length) {
-        html = `<div class="bg-white rounded-xl border border-slate-200 p-8 text-center text-sm text-slate-500">目前篩選條件下無符合的情報資料。</div>`;
+        html = `<div class="bg-white rounded-xl border border-slate-200 p-8 text-center text-sm text-slate-500">目前篩選條件下無符合的深度情報或研報資料。</div>`;
       } else if (state.groupBy === 'industry') {
         INDUSTRY_ORDER.forEach(ind => {
           const list = consolidated.filter(x => x.industry === ind);
@@ -769,10 +837,7 @@
 
     function renderWatchlistModalChips() {
       const box = $('wlChipList');
-      if (!state.watchlist.length) {
-        box.innerHTML = '<span class="text-slate-400">尚未設定關注股。</span>';
-        return;
-      }
+      if (!state.watchlist.length) { box.innerHTML = '<span class="text-slate-400">尚未設定關注股。</span>'; return; }
       box.innerHTML = state.watchlist.map(w => `
         <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-950 font-semibold">
           ★ ${esc(w)}
@@ -817,9 +882,8 @@
 
     async function loadRemoteData() {
       if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
-      let loadedItems = [];
+      let loadedItems = [], loadedBriefs = [];
 
-      // 1. 優先讀取 v6.0 統一格式 data/daily_hub.json
       try {
         const res = await fetch('./data/daily_hub.json?t=' + Date.now(), { cache: 'no-store' });
         if (res.ok) {
@@ -842,84 +906,33 @@
                   links: Array.isArray(it.links) ? it.links : []
                 });
               });
+              (dayObj.briefs || []).forEach((b, idx) => {
+                loadedBriefs.push({
+                  id: b.id || `b-${d}-${idx}`,
+                  date: normDate(b.date) || d,
+                  industry: INDUSTRY_ORDER.includes(b.industry) ? b.industry : mapLegacyIndustry(b.industry),
+                  country: inferCountry(`${b.ticker || ''} ${b.text || ''}`, b.country),
+                  ticker: b.ticker || '—',
+                  text: b.text || '',
+                  source: b.source || '快訊',
+                  url: b.url || ''
+                });
+              });
             });
           }
         }
       } catch (_) {}
 
-      // 2. 若尚無 daily_hub.json，自動向下相容讀取舊版 market_briefs.json 與 data/reports_index.json
-      if (!loadedItems.length) {
-        try {
-          const [resM, resB] = await Promise.all([
-            fetch('./market_briefs.json?t=' + Date.now(), { cache: 'no-store' }).catch(() => null),
-            fetch('./data/reports_index.json?t=' + Date.now(), { cache: 'no-store' }).catch(() => null)
-          ]);
-          if (resM && resM.ok) {
-            const arrM = await resM.json();
-            if (Array.isArray(arrM)) {
-              arrM.forEach(b => {
-                const d = normDate(b.date);
-                (b.sections || []).forEach(sec => {
-                  const ind = mapLegacyIndustry(sec.category);
-                  (sec.items || []).forEach((it, idx) => {
-                    loadedItems.push({
-                      id: `m-${b.id}-${idx}`, date: d, industry: ind, bioType: '',
-                      country: inferCountry(`${it.title} ${it.tickers} ${it.summary}`, it.country),
-                      importance: Number(it.importance) || 4,
-                      title: it.title || '', ticker: it.tickers || '—',
-                      summary: it.summary || '', analysis: it.trend || '',
-                      links: Array.isArray(it.links) ? it.links : []
-                    });
-                  });
-                });
-              });
-            }
-          }
-          if (resB && resB.ok) {
-            const arrB = await resB.json();
-            if (Array.isArray(arrB)) {
-              arrB.forEach(r => {
-                const d = normDate(r.date);
-                (r.co || []).forEach((c, idx) => loadedItems.push({
-                  id: `bc-${r.id}-${idx}`, date: normDate(c.date) || d, industry: '生醫產業', bioType: '公司動態',
-                  country: inferCountry(`${c.name} ${c.ticker} ${c.summary}`, c.country),
-                  importance: Number(c.importance) || 4, title: c.name || '', ticker: c.ticker || '—',
-                  summary: c.summary || '', analysis: c.analysis || '',
-                  links: c.url ? [{ label: c.source || '來源', url: c.url }] : []
-                }));
-                (r.reg || []).forEach((g, idx) => loadedItems.push({
-                  id: `br-${r.id}-${idx}`, date: normDate(g.date) || d, industry: '生醫產業', bioType: '藥監機關',
-                  country: inferCountry(`${g.agency} ${g.title} ${g.detail}`, g.country, g.agency),
-                  importance: Number(g.importance) || 4, title: `${g.agency}｜${g.title}`, ticker: g.agency || '—',
-                  summary: g.detail || '', analysis: g.analysis || '',
-                  links: g.url ? [{ label: g.source || '來源', url: g.url }] : []
-                }));
-                (r.deep || []).forEach((dp, idx) => loadedItems.push({
-                  id: `bd-${r.id}-${idx}`, date: normDate(dp.date) || d, industry: '生醫產業', bioType: '重大政策',
-                  country: inferCountry(`${dp.title} ${dp.summary || dp.body || ''}`, dp.country),
-                  importance: Number(dp.importance) || 4, title: dp.title || '',
-                  ticker: Array.isArray(dp.companies) ? dp.companies.join(' / ') : '—',
-                  summary: [dp.summary || dp.body, dp.background].filter(Boolean).join(' '),
-                  analysis: [dp.impact, dp.forecast || dp.analysis].filter(Boolean).join(' '),
-                  links: dp.url ? [{ label: dp.source || '來源', url: dp.url }] : []
-                }));
-              });
-            }
-          }
-        } catch (_) {}
+      if (loadedItems.length) state.items = loadedItems;
+      if (loadedBriefs.length) state.briefs = loadedBriefs;
+
+      const latest = getAllDatesSorted()[0];
+      if (latest && latest > TODAY_STR) TODAY_STR = latest;
+      if (state.periodDays && Number(state.periodDays) > 0) {
+        state.endDate = TODAY_STR;
+        state.startDate = calcStartDate(TODAY_STR, Number(state.periodDays));
       }
 
-      if (loadedItems.length) {
-        state.items = loadedItems;
-        const latest = getAllDatesSorted()[0];
-        if (latest && latest > TODAY_STR) TODAY_STR = latest;
-        if (state.periodDays && Number(state.periodDays) > 0) {
-          state.endDate = TODAY_STR;
-          state.startDate = calcStartDate(TODAY_STR, Number(state.periodDays));
-        }
-      }
-
-      // 3. 讀取名單更新時間資訊
       try {
         const resU = await fetch('./data/universe_meta.json?t=' + Date.now(), { cache: 'no-store' });
         if (resU.ok) {
@@ -944,30 +957,19 @@
       let idx = all.indexOf(avail[0] || all[0]);
       if (idx === -1) idx = 0;
       const targetIdx = idx + delta;
-      if (targetIdx < 0 || targetIdx >= all.length) {
-        showToast(delta < 0 ? '已是最新日期' : '已是最早日期');
-        return;
-      }
+      if (targetIdx < 0 || targetIdx >= all.length) { showToast(delta < 0 ? '已是最新日期' : '已是最早日期'); return; }
       const el = $('unifiedMain');
       el.classList.add(delta > 0 ? 'swipe-left' : 'swipe-right');
       setTimeout(() => {
-        state.periodDays = 1;
-        state.startDate = all[targetIdx];
-        state.endDate = all[targetIdx];
-        state.excludedDates = [];
-        render();
-        el.classList.remove('swipe-left', 'swipe-right');
-        showToast('已切換至 ' + all[targetIdx]);
+        state.periodDays = 1; state.startDate = all[targetIdx]; state.endDate = all[targetIdx]; state.excludedDates = [];
+        render(); el.classList.remove('swipe-left', 'swipe-right'); showToast('已切換至 ' + all[targetIdx]);
       }, 120);
     }
 
     let toastTimer = null;
     function showToast(msg) {
-      const t = $('swipeToast');
-      t.textContent = msg;
-      t.classList.remove('hidden');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => t.classList.add('hidden'), 1500);
+      const t = $('swipeToast'); t.textContent = msg; t.classList.remove('hidden');
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.add('hidden'), 1500);
     }
 
     // 事件綁定
@@ -978,6 +980,7 @@
     $('sortBySelect').addEventListener('change', e => { state.sortBy = e.target.value; render(); });
     $('countrySelect').addEventListener('change', e => { state.countryFilter = e.target.value; render(); });
     $('btnWatchlistOnly').addEventListener('click', () => { state.watchlistOnly = !state.watchlistOnly; render(); });
+    $('briefsHeader').addEventListener('click', () => { state.collapseBriefs = !state.collapseBriefs; render(); });
     $('searchInput').addEventListener('input', e => { state.searchQuery = e.target.value; $('btnClearSearch').classList.toggle('hidden', !state.searchQuery); render(); });
     $('btnClearSearch').addEventListener('click', () => { state.searchQuery = ''; $('searchInput').value = ''; $('btnClearSearch').classList.add('hidden'); render(); });
     $('btnResetFilters').addEventListener('click', () => {
@@ -999,7 +1002,7 @@
     $('btnSwipePrev').addEventListener('click', () => stepDate(-1));
     $('btnSwipeNext').addEventListener('click', () => stepDate(1));
     $('industryTabs').addEventListener('click', e => { const btn = e.target.closest('.ind-tab'); if (!btn) return; state.activeIndustry = btn.dataset.ind; render(); });
-    $('contentRoot').addEventListener('click', e => {
+    $('unifiedMain').addEventListener('click', e => {
       const star = e.target.closest('.wl-star'); if (star) { toggleWL(star.dataset.wl); return; }
       const tok = e.target.closest('.token-search-btn'); if (tok) { setSearchFromClick(tok.dataset.searchToken); return; }
     });
