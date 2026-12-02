@@ -905,8 +905,26 @@
   },
   {
     "date": "2026-12-02",
-    "updatedAt": "2026-12-02 15:30",
+    "updatedAt": "2026-12-02 16:37",
     "items": [
+      {
+        "id": "2026-12-02-0-879",
+        "date": "2026-12-02",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "汎銓",
+        "ticker": "6830.TW",
+        "summary": "汎銓公布11月合併營收達[[+2.76億元創歷史新高]]，月增8.2％、年增33.09％；累計前11月營收同步改寫同期新高。受惠先進製程與AI晶片分析需求強勁，[[+海外營收占比達42％]]，AI客戶專區與矽光子業務持續挹注動能。",
+        "analysis": "受惠全球半導體先進製程與埃米世代製程分析需求擴張，加上四大市場海外據點效益顯現，整體營運保持強勁成長，[[+營運成長動能延續]]。",
+        "links": [
+          {
+            "label": "Service IR Trust",
+            "url": "mailto:service15@ir-trust.tw"
+          }
+        ]
+      },
       {
         "id": "2026-12-02-2-597",
         "date": "2026-12-02",
@@ -1161,6 +1179,36 @@
       }
     ],
     "briefs": [
+      {
+        "id": "b-2026-12-02-5",
+        "date": "2026-12-02",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "彭博美元指數自高點回落，[[+選擇權交易員]]對美元續漲存疑。",
+        "source": "TradeWatcher",
+        "url": "https://t.me/stockbot/9218"
+      },
+      {
+        "id": "b-2026-12-02-3",
+        "date": "2026-12-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "執行長黃仁勳完成[[+美國國會閉門聽證]]釐清相關爭議。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56190"
+      },
+      {
+        "id": "b-2026-12-02-2",
+        "date": "2026-12-02",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "MRKR",
+        "text": "Marker Therapeutics獲得[[+420萬美元]]非稀釋性政府補助。",
+        "source": "InvestBio",
+        "url": "https://t.me/biopharm_T/110351"
+      },
       {
         "id": "b-2026-12-02-3",
         "date": "2026-12-02",
