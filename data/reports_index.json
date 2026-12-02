@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-02-am",
+    "date": "2026/12/02",
+    "session": "早報",
+    "headline": "鼎晉生技獲券商正面覆蓋，聚焦生技新藥與高階醫材研發進展",
+    "topics": [
+      "鼎晉生技 7876.TT 獲得凱基證券深入研報覆蓋",
+      "台灣生技類股維持基本面選股邏輯，嚴控無實質進展之公關消息",
+      "美歐生醫市場聚焦年終臨床數據與藥監審批進展",
+      "高階醫材與新藥研發公司持續推進資本市場與臨床里程碑"
+    ],
+    "co": [
+      {
+        "ticker": "7876.TW",
+        "name": "鼎晉生技",
+        "price": "—",
+        "change": "● 0.0%",
+        "date": "2026/12/02",
+        "importance": 4,
+        "summary": "凱基證券發布針對鼎晉生技 7876.TT 之研究報告，深入評估其生技新藥與核心產品線之開發進度與潛在市場價值。",
+        "analysis": "研究報告指出其在特定適應症之臨床與研發具備潛在推進動能，建議投資人持續追蹤後續臨床試驗里程碑及藥監溝通進度。",
+        "url": "https://drive.google.com/file/d/1kPGRWa9uGgCBTSBn3yhDbDyuaGAsh7CI/view?usp=drivesdk",
+        "source": "凱基證券研究報告"
+      }
+    ],
+    "reg": [],
+    "cat": [
+      {
+        "asset": "鼎晉生技 7876.TT",
+        "type": "券商研究覆蓋",
+        "date": "2026/12/02",
+        "importance": 4,
+        "outcome": "正面評估",
+        "note": "凱基證券發布專題研究報告",
+        "analysis": "顯示本土生技新藥及研發型企業逐漸獲得法人機構關注，有助於提升市場對早期臨床資產的定價透明度。",
+        "url": "https://drive.google.com/file/d/1kPGRWa9uGgCBTSBn3yhDbDyuaGAsh7CI/view?usp=drivesdk",
+        "source": "凱基證券"
+      }
+    ],
+    "deep": [
+      {
+        "cat": "技術突破",
+        "date": "2026/12/02",
+        "importance": 4,
+        "title": "鼎晉生技研發進展與新藥資產評估",
+        "summary": "凱基證券發布針對鼎晉生技 7876.TT 的深入研究報告，解析其核心生技資產之臨床試驗規劃與未來商業化潛力。",
+        "background": "隨著生技產業逐漸走向實質基本面檢驗，法人機構對於未上市櫃或興櫃生技公司的研報覆蓋更加聚焦於臨床數據真實性與財務實力。",
+        "impact": "有助於資本市場建立對該公司技術平台之合理估值模型，並吸引機構投資人關注台灣新藥研發實力。",
+        "forecast": "預期公司將依臨床進度逐步推進管線，未來關鍵臨床數據讀出將是決定估值重估的核心催化劑。",
+        "companies": [
+          "鼎晉生技 (7876.TT)"
+        ],
+        "url": "https://drive.google.com/file/d/1kPGRWa9uGgCBTSBn3yhDbDyuaGAsh7CI/view?usp=drivesdk",
+        "source": "凱基證券研究報告"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-pm",
     "date": "2026/12/01",
     "session": "晚報",
@@ -7477,175 +7534,6 @@
         "status": "已完成 (completed)",
         "outcome": "預期發生",
         "note": "大幅優於預期 (Blowout Beat)",
-        "url": ""
-      }
-    ],
-    "deep": []
-  },
-  {
-    "id": "2026-11-08-am",
-    "date": "2026/11/08",
-    "session": "早報",
-    "window": "2026/11/08",
-    "headline": "重點個股、五大藥監與催化劑追蹤",
-    "topics": [
-      "6446.TW 藥華藥 6446.TW 藥華藥",
-      "6785.TW 昱展新藥 6785.TW 昱展新藥",
-      "6847.TW 普瑞博 6847.TW 普瑞博",
-      "INDV / SUPN Indivior / Supernus INDV / SUPN Indivior / Supernus",
-      "MDGL Madrigal",
-      "RVMD Revolution",
-      "SMMT Summit"
-    ],
-    "co": [
-      {
-        "ticker": "6446.TW",
-        "name": "6446.TW 藥華藥",
-        "price": "1,245.00 元 ▲ +40.00 (+3.32%) 2026/11/06",
-        "change": "●",
-        "date": "10 月營收年增翻倍報喜，週五大漲 40 元收 1,245 元；真性紅血球增多症 (PV) 美日處方續創新高，原發性血小板增多症 (ET) 蓄水池效益蓄勢待發，引領生技千金股多頭氣勢。",
-        "summary": "美日商業化放量創高，骨髓纖維化與 ET 三期推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6785.TW",
-        "name": "6785.TW 昱展新藥",
-        "price": "78.90 元 ▼ -5.10 (-6.07%) 2026/11/06",
-        "change": "●",
-        "date": "11/05 董事會通過 Q3 財務報告，週五隨中小型生技回檔整理收 78.90 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 合併落地後加速三期臨床推進。",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "6847.TW",
-        "name": "6847.TW 普瑞博",
-        "price": "67.60 元 ▼ -0.74 (-1.08%) 2026/11/06",
-        "change": "●",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      },
-      {
-        "ticker": "INDV",
-        "name": "INDV / SUPN Indivior / Supernus",
-        "price": "$36.40 ▲ +0.5%",
-        "change": "2026/11/06",
-        "date": "2026/11/03 合併生效與新交易架構落地；雙方全面整併中樞神經疾病與鴉片類成癮治療專科管線，Q3 淨利 1.37 億美元提供充沛現金流。",
-        "summary": "進入業務整併期，擴大美國市場專科商業化通路與臨床綜效。",
-        "url": "",
-        "source": "來源",
-        "watchlist": true
-      }
-    ],
-    "reg": [
-      {
-        "agency": "MDGL Madrigal",
-        "date": "$441.52 ▲ +2.4% (2026/11/06)",
-        "title": "Q3 達成首次單季獲利（淨利 5,540 萬美元）；11/05–11/07 於 AASLD 肝病年會發表逾 1.2 萬名患者之真實世界數據，Rezdiffra 治療一年肝臟硬度改善或穩定高達 93%，一年處方依從率達 72%。",
-        "detail": "首款 MASH 新藥商業化壁壘極高，真實世界數據大幅減輕 GLP-1 競爭疑慮。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "RVMD Revolution",
-        "date": "$53.40 ▲ +3.1% (創歷史新高)",
-        "title": "首款 RAS(ON) 抑制劑 RASONQUE (daraxonrasib) 首季商業化營收狂飆至 1.976 億美元並迅速納入 NCCN 指引，華爾街投行大幅上調目標價至 $350，週五續創歷史新高。",
-        "detail": "徹底打破 RAS 不可成藥魔咒，商業放量超預期，帶動股價年內漲幅逾 138%。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "SMMT Summit",
-        "date": "$16.80 ▲ +1.8% (2026/11/06)",
-        "title": "Ivonescimab 針對 EGFR-TKI 經治非小細胞肺癌二線治療之美國 FDA PDUFA 決策日（2026/11/14）進入最後 6 天倒數，機構買盤提前卡位監管里程碑。",
-        "detail": "全球肺癌免疫治療標竿事件，審查結果將牽動全球腫瘤雙抗板塊估值體系。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "ARWR Arrowhead",
-        "date": "$22.80 ▲ +3.4% (2026/11/06)",
-        "title": "11/07 於 AHA 2026 心臟年會公布首款雙靶點 RNAi 藥物 ARO-DIMER-PA 一期臨床數據，以及 Plozasiran 治療家族性乳糜微粒血症 (FCS) 之三年長期安全性數據。",
-        "detail": "RNAi 雙靶點干擾技術跨入臨床驗證，引領心血管代謝標靶創新。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "JNJ Johnson & Johnson",
-        "date": "$163.20 ▲ +0.2% (2026/11/06)",
-        "title": "2026/11/05 美國 FDA 正式授予 RYBREVANT FASPRO（皮下注射劑型）加速核准，成為首款針對晚期頭頸鱗狀細胞癌 (HNSCC) 之 EGFR/MET 雙抗皮下療法。",
-        "detail": "皮下雙抗突破實體瘤新適應症，給藥時間縮短至數分鐘，大幅強化腫瘤管線壁壘。",
-        "url": "",
-        "source": "來源"
-      },
-      {
-        "agency": "TMO / DHR Thermo / Danaher",
-        "date": "$534.50 / $242.30 ● 持穩築底",
-        "title": "生技新藥融資回溫與大型藥廠研發外包需求重啟，歐美 CDMO 生物製劑與質體代工產能訂單能見度改善。",
-        "detail": "生命科學工具與消耗品板塊處於築底溫和復甦階段。",
-        "url": "",
-        "source": "來源"
-      }
-    ],
-    "cat": [
-      {
-        "asset": "SMMT Ivonescimab",
-        "type": "PDUFA 藥證審查",
-        "date": "2026/11/14",
-        "status": "即將到來 (pending)",
-        "outcome": "預期發生",
-        "note": "待觀察",
-        "url": ""
-      },
-      {
-        "asset": "ARWR ARO-DIMER-PA / Plozasiran",
-        "type": "AHA 心臟年會臨床讀出",
-        "date": "2026/11/07",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Positive)",
-        "url": ""
-      },
-      {
-        "asset": "MDGL Rezdiffra (MASH)",
-        "type": "AASLD 肝病年會真實數據",
-        "date": "2026/11/05–11/07",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "大幅優於預期 (Robust RWE)",
-        "url": ""
-      },
-      {
-        "asset": "JNJ RYBREVANT FASPRO",
-        "type": "FDA 加速核准決策",
-        "date": "2026/11/05",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "成功核准 (Accelerated Approval)",
-        "url": ""
-      },
-      {
-        "asset": "RVMD RASONQUE (daraxonrasib)",
-        "type": "Q3 財報與首季銷售",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "預期發生",
-        "note": "大幅優於預期 (Blowout Beat)",
-        "url": ""
-      },
-      {
-        "asset": "NVO Wegovy / Ozempic",
-        "type": "Q3 財報與全年指引",
-        "date": "2026/11/04",
-        "status": "已完成 (completed)",
-        "outcome": "優於預期",
-        "note": "(Beat & Raised)",
         "url": ""
       }
     ],
