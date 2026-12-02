@@ -905,8 +905,62 @@
   },
   {
     "date": "2026-12-02",
-    "updatedAt": "2026-12-02 13:54",
+    "updatedAt": "2026-12-02 15:30",
     "items": [
+      {
+        "id": "2026-12-02-2-597",
+        "date": "2026-12-02",
+        "industry": "科技硬體與AI",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "輝達",
+        "ticker": "NVDA",
+        "summary": "執行長黃仁勳完成長達 [[+11小時國會閉門聽證會]]，針對與中國間之爭議與國安疑慮做出說明，引發兩黨議員高度關注與後續效應。",
+        "analysis": "高層面臨 [[-美國國會嚴格審查與國家安全質疑]]，相關調查進展與高層人事變動可能對公司治理與市場信心帶來短期干擾。",
+        "links": [
+          {
+            "label": "TradeWatcher",
+            "url": "https://t.me/stockbot/9221"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-02-1-905",
+        "date": "2026-12-02",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 4,
+        "title": "磐石醫藥",
+        "ticker": "—",
+        "summary": "磐石醫藥預計 [[+12月底登錄興櫃]]。旗下低醣廣效疫苗RBM001已完成美一期臨床試驗並證實安全性與療效，將尋求國際大藥廠授權合作。",
+        "analysis": "翁啟惠醣科學技術商品化推進，旗下糖優化抗體與醣免疫檢查點調節劑預計於 [[+2028年起陸續推進IND]]，具備長線生醫研發價值。",
+        "links": [
+          {
+            "label": "生策會",
+            "url": "https://innoaward.taiwan-healthcare.org/"
+          }
+        ]
+      },
+      {
+        "id": "2026-12-02-0-638",
+        "date": "2026-12-02",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "汎銓",
+        "ticker": "6830.TW",
+        "summary": "汎銓公告11月合併營收達 [[+2.76億元]]，月增8.2%、年增33.09%，創單月歷史新高紀錄。累計1至11月合併營收達 [[+25.04億元]] 同步改寫同期新高。受惠先進製程、AI晶片需求增加，海外營收占比達42%。",
+        "analysis": "受惠全球半導體先進製程與AI晶片演進，高階材料與故障分析需求強勁。海外據點效益展現，加上 [[+AI客戶專區與矽光子業務]] 挹注，營運保持強勁成長動能。",
+        "links": [
+          {
+            "label": "Service IR Trust",
+            "url": "http://www.msscorps.com"
+          }
+        ]
+      },
       {
         "id": "2026-12-02-4-916",
         "date": "2026-12-02",
@@ -1104,6 +1158,48 @@
             "url": "https://drive.google.com/file/d/1kPGRWa9uGgCBTSBn3yhDbDyuaGAsh7CI/view?usp=drivesdk"
           }
         ]
+      }
+    ],
+    "briefs": [
+      {
+        "id": "b-2026-12-02-3",
+        "date": "2026-12-02",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "BIAF",
+        "text": "bioAffinity 獲得加拿大專利授權 [[+保護siRNA技術]]。",
+        "source": "InvestBio",
+        "url": "https://t.me/biopharm_T/110350"
+      },
+      {
+        "id": "b-2026-12-02-2",
+        "date": "2026-12-02",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "TPST",
+        "text": "Tempest Therapeutics 公布 [[+DELIVER-1一期試驗]] 早期正向數據。",
+        "source": "InvestBio",
+        "url": "https://t.me/biopharm_T/110347"
+      },
+      {
+        "id": "b-2026-12-02-1",
+        "date": "2026-12-02",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國聯準會將於 [[+停止處理加幣及外國支票]]。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79517"
+      },
+      {
+        "id": "b-2026-12-02-0",
+        "date": "2026-12-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "蘋果指控 [[+OpenAI竊取481項機密]] 並點名硬體主管。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56191"
       }
     ]
   },
