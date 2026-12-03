@@ -908,6 +908,24 @@
     "updatedAt": "2026-12-03 07:31",
     "items": [
       {
+        "id": "gd-14Imqp-0eYpgE8uRZAxDZow_HDxKSa5OW-0",
+        "date": "2026-12-03",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 5,
+        "title": "台灣抗體製藥產業與個股總覽",
+        "ticker": "—",
+        "summary": "🔺 全球抗體藥物持續朝向[[+免疫腫瘤]]、[[+雙抗]]與[[+ADC]]演進，台灣生技業者在底層技術與CDMO領域獲重大突破。合一、中裕、圓祥、浩鼎、台康、永昕等全面搶攻全球重磅市場。",
+        "analysis": "精準醫療與新一代平台技術使台灣生醫鏈成功切入國際一線供應鏈，[[+國際授權案]]與[[+CDMO轉單紅利]]將推動產業進入高速收穫期。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/14Imqp-0eYpgE8uRZAxDZow_HDxKSa5OW/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1wE-ykL8evRzxKVEYfdM-o9nrX6goIkvT-0",
         "date": "2026-12-03",
         "industry": "消費、零售與傳產",
