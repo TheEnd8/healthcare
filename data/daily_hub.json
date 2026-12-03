@@ -908,6 +908,42 @@
     "updatedAt": "2026-12-03 07:31",
     "items": [
       {
+        "id": "gd-199kb5r6p4DcO1oEJHpzqGbEELFNkfw0n-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "兆利熱處理",
+        "ticker": "8996.TW",
+        "summary": "🔺 花旗首評兆利給予 [[+買進]] 評等，目標價 [[+NT$1,700]]。受惠於 [[+AI資料中心電力與散熱雙重瓶頸]]，SOFC 固態氧化物燃料電池熱箱與液冷系統雙引擎齊發，預估 2025-2028 年 [[+EPS年複合成長率達107%]]。",
+        "analysis": "憑藉真空銲接技術優勢，兆利成功轉型為 AI 基礎設施供應商。2027 至 2028 年 [[+產能擴增達 6 倍]] 且 [[+能見度極高]]，評價具備上檔空間，為佈局 AI 綠能與散熱的優質標的。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/199kb5r6p4DcO1oEJHpzqGbEELFNkfw0n/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1Q7kZKcdO69JDSHu6AZUccpjmpNPUZ6uS-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "順德電業 (Sinbon Electronics)",
+        "ticker": "3023.TW",
+        "summary": "🔺 11月營收達 34.52 億元，月增 1.9%、[[+年增 35.3%]]；前 11 個月營收年增 18.5%。受惠於工業與醫療需求強勁，[[+訂單能見度直達 2030 年]]，預估 2027 年營收可達 420 億元。",
+        "analysis": "維持買進評等但將目標價微調至 [[+TWD350]]，反映短期毛利率壓力與獲利成長動能放緩，但非 AI 與防禦性定位具備投資吸引力。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1Q7kZKcdO69JDSHu6AZUccpjmpNPUZ6uS/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq-2",
         "date": "2026-12-03",
         "industry": "科技硬體、AI 與衛星",
