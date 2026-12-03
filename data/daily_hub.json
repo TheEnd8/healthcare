@@ -908,6 +908,24 @@
     "updatedAt": "2026-12-03 07:31",
     "items": [
       {
+        "id": "gd-1AArzz3nppHxLt3Cl-4tyoANO8GAr0RB7-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "雙鍵",
+        "ticker": "4764.TW",
+        "summary": "🔻 3Q26營收季減【15%】因CCL客戶產線調整致電材訂單遞延，毛利率降至【18.5%】，EPS【-0.10元】。[[ -營運承壓 ]] 🔺 PPO已送M8認證預計【1Q27】結果，碳氫樹脂Df萬分之六與萬分之三產品積極送樣。[[ +產品升級 ]]",
+        "analysis": "短期營運雖因客戶產線調整而 [[ -陷入低谷 ]]，但隨著 PPO 認證通過及高階碳氫樹脂陸續送樣，有望 [[ +優化產品組合 ]] 並推升中長期評價。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1AArzz3nppHxLt3Cl-4tyoANO8GAr0RB7/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-14Imqp-0eYpgE8uRZAxDZow_HDxKSa5OW-0",
         "date": "2026-12-03",
         "industry": "生醫產業",
