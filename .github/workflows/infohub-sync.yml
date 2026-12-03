@@ -1,0 +1,35 @@
+name: InfoHub Telegram Sync
+
+on:
+  schedule:
+    - cron: '0 * * * *' # 每小時整點執行一次（可依需求調整）
+  workflow_dispatch:    # 支援在 GitHub 手機 App 或網頁一鍵手動執行
+
+permissions:
+  contents: write       # 允許直接寫回 data/*.json，免設額外 GH_TOKEN
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run InfoHub Sync Script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: node scripts/sync_infohub.mjs
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || (git commit -m "Auto-sync InfoHub feed" && git push)
