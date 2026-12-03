@@ -180,17 +180,18 @@ async function main() {
           : [ch.defaultTag];
 
 
-        // 1. 推送至 Telegram Channel（統一 🔺/🔻/🔹 格式 + 產業 Hashtag）
+        const tgBody = String(analysis.telegram_summary || '').trim();
 
-        if (TG_BOT_TOKEN && TG_CHAT_ID && analysis.telegram_html) {
 
-          await sendUnifiedTelegramCard({
+        // 1. 極簡推播至 Telegram Channel（頂部 Hashtags + 空行 + 🔺/🔻/🔹 精簡重點）
 
-            categoryLabel: ch.label,
+        if (TG_BOT_TOKEN && TG_CHAT_ID && tgBody) {
+
+          await sendMinimalTelegramCard({
 
             sourceUrl: post.url,
 
-            bodyHtml: analysis.telegram_html,
+            bodyText: tgBody,
 
             hashtags: finalTags
 
@@ -330,7 +331,6 @@ async function analyzeWithGemini(post, ch) {
 
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${CFG.GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
 
-
   const isBiotech = ch.mode === 'biotech_multimodal';
 
 
@@ -338,30 +338,25 @@ async function analyzeWithGemini(post, ch) {
 
     ? `
 
-你是專精全球生技醫藥產業的投資分析師。請同時讀取以下 Telegram (@${ch.id}) 的「完整文字」與「所有附圖（表格、數據圖、FDA／催化劑清單截圖）」，嚴格以 JSON 格式回傳繁體中文結果。
+你是專精全球生技醫藥產業的投資分析師。請同時讀取以下 Telegram (@${ch.id}) 的「完整文字」與「所有附圖（表格、數據圖、FDA／催化劑清單截圖）」，嚴格以 JSON 格式回傳繁體中文結果（不查詢即時股價）。
 
 
-【生技多模態與格式規範】
+【Telegram 極簡摘要規範（務必嚴格遵守）】
 
-1. 完整擷取文字與附圖中的所有公司，不可遺漏（不查詢即時股價）。
+- "hashtags"：字串陣列，3~6 個精準標籤（必含 #生技醫療，加上涉及公司簡稱、股票代號如 #VRTX、核心適應症或題材）。
 
-2. **禁止使用 1. 2. 3. 數字編號**。每個公司或事件開頭一律以台灣市場慣例符號標示：
+- "telegram_summary"：將貼文與附圖中的所有公司整合於同一則訊息，**禁止使用 1. 2. 3. 數字編號**，也不要加任何開頭標題、分隔線或 HTML/Markdown 語法。
 
-   - 🔺 正面利多（達標、獲准、授權、正面數據）
+  - 每家公司或每點開頭一律依正負向標示：🔺（正向利多）、🔻（負向利空）、🔹（中性／進展觀察）。
 
-   - 🔻 負面利空（失敗、延遲、CRL、安全性疑慮）
+  - 關鍵數據、臨床結果、時程或結論一律用中式括號【】包覆（例如：三期試驗【主要終點達標】、PDUFA 訂於【2027/06/29】）。
 
-   - 🔹 中性／重要進展觀察
+  - 精簡扼要，每點 1~2 句即可。
 
-3. 若貼文或單張圖片包含多家公司：
 
-   - "telegram_html" 必須將**所有公司合併於同一則訊息**輸出（僅用 <b>、<i>、<code>，勿用 Markdown 星號）。
+【Info Hub 網頁資料規範】
 
-   - "hub_items" 則將**每家公司拆成獨立物件**放進陣列，供 Info Hub 表格呈現。
-
-4. 網頁精簡與上色語法（僅用於 hub_items 的 summary 與 analysis）：
-
-   - 篇幅精簡至約 80%，正向關鍵字用 [[+關鍵字]] 標示，負向關鍵字用 [[-關鍵字]] 標示（例如：[[+三期試驗達標]]、[[-安全性疑慮]]）。
+- "hub_items"：將每家公司拆成獨立物件放進陣列，篇幅精簡至約 80%，正向關鍵字用 [[+關鍵字]] 標示，負向關鍵字用 [[-關鍵字]] 標示。
 
 
 【JSON 輸出結構】
@@ -370,9 +365,9 @@ async function analyzeWithGemini(post, ch) {
 
   "skip": false,
 
-  "telegram_html": "🔺 <b>公司名稱 (代號)</b>\n• 事件／藥物：...\n• 關鍵數據／時程：...",
+  "hashtags": ["#生技醫療", "#新藥臨床", "#VRTX"],
 
-  "hashtags": ["#生技醫療", "#新藥臨床"],
+  "telegram_summary": "🔺 Vertex (VRTX) 三期試驗【主要終點達標】，預計【2027Q1】遞交 NDA。\n🔻 某某生技二期試驗【未達標】，股價面臨修正壓力。",
 
   "hub_items": [
 
@@ -417,13 +412,20 @@ ${post.text || '(此貼文無文字，請完全依據附圖內容解析)'}
 - 若為地方社會新聞、娛樂、瑣碎消息或廣告，直接回傳 {"skip": true}。
 
 
-【統一格式規範】
+【Telegram 極簡摘要規範（務必嚴格遵守）】
 
-1. **禁止使用 1. 2. 3. 數字編號**。開頭一律使用 🔺（正面利多）、🔻（負面利空）、🔹（中性觀察）。
+- "hashtags"：字串陣列，3~5 個精準標籤（必含 ${ch.defaultTag}，加上相關公司、代號或主題）。
 
-2. "telegram_html" 僅用 <b>、<i>、<code>，勿用 Markdown 星號。
+- "telegram_summary"：精煉為 1~4 點，**禁止使用 1. 2. 3. 數字編號**，不加開頭標題、分隔線或 HTML/Markdown 語法。
 
-3. "hub_briefs" 供 Info Hub「⚡ 市場快訊」顯示，文字精簡扼要（1~2 句），正向關鍵字用 [[+關鍵字]]，負向關鍵字用 [[-關鍵字]]。
+  - 每點開頭一律依正負向標示：🔺（正向利多）、🔻（負向利空）、🔹（中性／客觀觀察）。
+
+  - 關鍵數據、金額、政策或核心結論用中式括號【】包覆。
+
+
+【Info Hub 網頁資料規範】
+
+- "hub_briefs"：供網頁「⚡ 市場快訊」顯示，文字精簡扼要（1~2 句），正向關鍵字用 [[+關鍵字]]，負向關鍵字用 [[-關鍵字]]。
 
 
 【JSON 輸出結構】
@@ -432,9 +434,9 @@ ${post.text || '(此貼文無文字，請完全依據附圖內容解析)'}
 
   "skip": false,
 
-  "telegram_html": "🔺 <b>事件標題</b>\n• 核心重點：...",
+  "hashtags": ["${ch.defaultTag}", "#關鍵主題"],
 
-  "hashtags": ["${ch.defaultTag}", "#其他標籤"],
+  "telegram_summary": "🔺 精簡重點一，關鍵數據【...】。\n🔹 精簡重點二，影響【...】。",
 
   "hub_briefs": [
 
@@ -527,15 +529,15 @@ ${post.text || ''}
 }
 
 
-async function sendUnifiedTelegramCard(opts) {
+async function sendMinimalTelegramCard(opts) {
+
+  const tagLine = opts.hashtags?.length ? opts.hashtags.join(' ') : '';
 
   const linkPart = opts.sourceUrl ? ` <a href="${opts.sourceUrl}">原文</a>` : '';
 
-  const header = `📌 <b>[${opts.categoryLabel || '產業快訊'}]</b>${linkPart}\n`;
+  const header = `${tagLine}${linkPart}`;
 
-  const tagLine = opts.hashtags?.length ? `\n\n${opts.hashtags.join(' ')}` : '';
-
-  const fullHtml = `${header}${opts.bodyHtml}${tagLine}`;
+  const fullHtml = `${header}\n\n${escapeHtml(opts.bodyText)}`.trim();
 
 
   const chunks = splitMessageSafely(fullHtml, CFG.TG_MAX_LEN);
@@ -675,6 +677,13 @@ async function fetchImageAsBase64(imageUrl) {
     return null;
 
   }
+
+}
+
+
+function escapeHtml(s) {
+
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 }
 
