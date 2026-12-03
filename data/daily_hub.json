@@ -908,6 +908,24 @@
     "updatedAt": "2026-12-03 07:31",
     "items": [
       {
+        "id": "gd-1wE-ykL8evRzxKVEYfdM-o9nrX6goIkvT-0",
+        "date": "2026-12-03",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 3,
+        "title": "宏盛",
+        "ticker": "2534.TW",
+        "summary": "🔹 前三季每股盈餘為 [[-0.12元]]，管理層將爭取分配保留盈餘；石牌案規劃兩棟出售一棟出租，出售總銷約 [[+70億元]]，預計 [[+2Q27]] 取得使照後開賣。 [[+凱基]] 預期 2026 年為營運谷底， [[+2Q27]] 起營運動能顯著轉強。",
+        "analysis": "🔹 現價交易於每股淨值之 [[+0.48倍]]，[[+評價偏低]]；房市展望維持現況，預期 [[-量縮價穩]]。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1wE-ykL8evRzxKVEYfdM-o9nrX6goIkvT/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1EO5EArLpQP6ljctz2uz1dd0ucPp1PsH0-0",
         "date": "2026-12-03",
         "industry": "消費、零售與傳產",
