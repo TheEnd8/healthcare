@@ -908,6 +908,132 @@
     "updatedAt": "2026-12-03 07:31",
     "items": [
       {
+        "id": "gd-1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq-2",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台光電",
+        "ticker": "2383.TW",
+        "summary": "🔺 隨著 AI GPU/ASIC 規格升級，高階 CCL 需求暢旺，[[+市占率領先]]地位穩固，目標價設定 7,400 元。",
+        "analysis": "持續產品組合優化與[[+規格升級趨勢]]有助毛利率擴張。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq-1",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "奇鋐",
+        "ticker": "3017.TW",
+        "summary": "🔺 軌道資料中心設計轉向液冷與散熱系統，憑藉冷板技術優勢與深厚 CSP 滲透率，[[+散熱需求]]持續提升，目標價設定 4,350 元。",
+        "analysis": "受惠於功率密度攀升及[[+液冷滲透率擴大]]，評價維持歷史高檔溢價。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "鴻海精密",
+        "ticker": "2317.TW",
+        "summary": "🔺 受惠於 NVIDIA 與 SpaceX 合作之 Kyber Galaxy 專案，以及與 NVIDIA 共同推出的 DSX Pod 平台，[[+營運成長]]動能強勁，目標價上看 400 元。",
+        "analysis": "憑藉深厚 CSP 與 xAI/SpaceX 客戶基礎，[[+潛在轉單]]與伺服器業務將挹發[[+獲利成長]]。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1iB-nu-nL07lCbN6ikc1tyOROowGu7aoq/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1Eo852js0NfHIuNk2i0fkle7azjA88M6Z-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "世芯-KY",
+        "ticker": "3661.TW",
+        "summary": "🔺 AWS re:Invent 透露 Trainium3 [[+強勁需求]] 且 Trainium4 效能 [[+超越預期]]，預計 2027 下半年推出。2027 年 Trainium3 產量預估達 670k 顆，[[+2028年總營收看增]]。",
+        "analysis": "受惠於雲端大廠客製化 ASIC 趨勢與強固的供應鏈地位，[[+評價面具備吸引力]]，維持 [[+優於大盤]] 評等。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1Eo852js0NfHIuNk2i0fkle7azjA88M6Z/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1Uj1RtHNILFQNygM_4LWKhzGBMATv6yR--0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "亞德客-KY",
+        "ticker": "1590.TW",
+        "summary": "🔺 11月營收達 37 億元（年增 23%），其中電子（[[+年增18%]]）與工具機（[[+年增20%]]）維持強勁；[[+中國市佔率持續擴張]]，長期受惠半導體產品成長機會。\n🔻 電池（[[-年減4%]]）與汽車（[[-年減2%]]）領域因高基期與需求不確定性成為主要拖累，管理層下修 4Q26 營收預期至季減低至中個位數。",
+        "analysis": "短期受電池與汽車需求疲弱及高基期影響，股價可能維持震盪，但花旗維持買進評等，看好[[+長期市佔率提升]]與[[+扎實執行力]]。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1Uj1RtHNILFQNygM_4LWKhzGBMATv6yR-/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1cv3uJeT-7OcjHniqV3i_eAWlioU4m3T3-0",
+        "date": "2026-12-03",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "貿聯-KY",
+        "ticker": "3665.TW",
+        "summary": "🔺 受惠 [[+Credo]] F2Q27 財報優於預期，帶動 [[+AEC]]（主動式電纜）持續成長與 [[+ALC]]（主動式光纜）新興機會，作為主要組裝夥伴的貿聯營運前景正向。",
+        "analysis": "維持 [[+Overweight]] 評等與目標價 [[+NT$2,500]]，看好 AI 基礎設施佈署帶動的高速傳輸與半導體設備動能。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1cv3uJeT-7OcjHniqV3i_eAWlioU4m3T3/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1rlCu37ygAboYlpPZ05_RZCiLu_5CJdGV-0",
+        "date": "2026-12-03",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "亞德客-KY",
+        "ticker": "1590.TW",
+        "summary": "🔺 11 月營收達 37.16 億台幣，[[+年增 23%]]、[[+月增 4%]]；QTD 營收達 114.82 億台幣，符合預期。",
+        "analysis": "管理階層對 [[+產業上升循環]] 維持正面看法，預期政府政策效應將延續至 2027 年，目前本益比具備吸引力。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1rlCu37ygAboYlpPZ05_RZCiLu_5CJdGV/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "tg-biopharm_T_110364-9",
         "date": "2026-12-03",
         "industry": "生醫產業",
