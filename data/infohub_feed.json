@@ -1,0 +1,339 @@
+[
+  {
+    "id": "stockbot/9223",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T16:31:01+00:00",
+    "category": "市場快訊",
+    "source": "Telegram @stockbot",
+    "url": "https://t.me/stockbot/9223",
+    "companies": [
+      "Telegram"
+    ],
+    "hashtags": [
+      "#金融市場",
+      "#科技供應鏈",
+      "#人工智慧"
+    ],
+    "hub_html": "🔺 <b>Telegram 推出 <strong style=\"color:#d93025;\">Serverless 機器人平台</strong></b>\n• 事件：推出免費雲端服務運行機器人與迷你應用，無需自建伺服器。\n• 影響：程式碼與資料由平台全面處理，並支援 <strong style=\"color:#d93025;\">AI 程式碼代理</strong>直接從手機建構與部署。"
+  },
+  {
+    "id": "stockbot/9222",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T14:31:56+00:00",
+    "category": "市場快訊",
+    "source": "Telegram @stockbot",
+    "url": "https://t.me/stockbot/9222",
+    "companies": [
+      "JPMorgan (JPM)",
+      "Bank of America (BAC)",
+      "Morgan Stanley (MS)"
+    ],
+    "hashtags": [
+      "#金融市場",
+      "#總體經濟",
+      "#聯準會",
+      "#人工智慧"
+    ],
+    "hub_html": "🔺 <strong style=\"color:#188038;\">華爾街</strong>預測美國經濟成長在2027年因<strong style=\"color:#188038;\">AI熱潮消退</strong>而放緩，GDP預估值下修至 1.9–2.5%。<strong style=\"color:#188038;\">聯準會</strong>預期將再升息，通膨與高房貸利率持續壓抑市場，<strong style=\"color:#188038;\">經濟衰退風險</strong>升溫。"
+  },
+  {
+    "id": "stockbot/9220",
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T21:46:03+00:00",
+    "category": "市場快訊",
+    "source": "Telegram @stockbot",
+    "url": "https://t.me/stockbot/9220",
+    "companies": [
+      "輝達 (NVDA)"
+    ],
+    "hashtags": [
+      "#金融市場",
+      "#科技供應鏈",
+      "#關鍵企業"
+    ],
+    "hub_html": "🔻 <b>輝達 (NVDA)</b>\n• 事件：醫療保健副總裁 <strong style=\"color:#188038;\">請假中</strong> 並退出近期公開活動。\n• 影響：高階主管變動可能對相關業務推進造成 <strong style=\"color:#188038;\">不確定性</strong>。"
+  },
+  {
+    "id": "stockbot/9219",
+    "date": "2026-12-01",
+    "timestamp": "2026-12-01T13:55:21+00:00",
+    "category": "市場快訊",
+    "source": "Telegram @stockbot",
+    "url": "https://t.me/stockbot/9219",
+    "companies": [
+      "輝達 (NVDA)"
+    ],
+    "hashtags": [
+      "#金融市場",
+      "#科技供應鏈",
+      "#地緣政治"
+    ],
+    "hub_html": "🔺 輝達執行長黃仁勳否認洩密，於國會聽證會聲明未提供敏感資訊給涉嫌中共間諜者，且未受美國政府警告，化解潛在<strong style=\"color:#d93025;\">合規疑慮</strong>與地緣政治風險。"
+  },
+  {
+    "id": "Science_News_Facts_Updates_daily/56796",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T21:17:15+00:00",
+    "category": "前沿科學",
+    "source": "Telegram @Science_News_Facts_Updates_daily",
+    "url": "https://t.me/Science_News_Facts_Updates_daily/56796",
+    "companies": [],
+    "hashtags": [
+      "#科學技術",
+      "#全球衛生",
+      "#生技醫療"
+    ],
+    "hub_html": "🔻 登革熱全球疫情與世衛目標：病例暴增超過 <strong style=\"color:#188038;\">12倍</strong>，年感染達 <strong style=\"color:#188038;\">3,750萬例</strong> 並造成 <strong style=\"color:#188038;\">5萬多死</strong>，幼童受創最深。全球無一區域能達成 <strong style=\"color:#188038;\">2030年目標</strong>，公衛危機擴大。"
+  },
+  {
+    "id": "Science_News_Facts_Updates_daily/56795",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T20:52:08+00:00",
+    "category": "前沿科學",
+    "source": "Telegram @Science_News_Facts_Updates_daily",
+    "url": "https://t.me/Science_News_Facts_Updates_daily/56795",
+    "companies": [],
+    "hashtags": [
+      "#科學技術",
+      "#總體經濟",
+      "#醫療健康"
+    ],
+    "hub_html": "🔺 跨國研究顯示全球多數地區中年族群的<strong style=\"color:#d93025;\">記憶力逐代進步</strong>；但美國年輕世代因面臨<strong style=\"color:#188038;\">健康較差</strong>、<strong style=\"color:#188038;\">財富下滑</strong>與<strong style=\"color:#188038;\">憂鬱增加</strong>等因素，導致認知表現表現退步。"
+  },
+  {
+    "id": "Technology_News_Updates/56208",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T21:53:07+00:00",
+    "category": "科技供應鏈",
+    "source": "Telegram @Technology_News_Updates",
+    "url": "https://t.me/Technology_News_Updates/56208",
+    "companies": [
+      "Goldman Sachs (GS)"
+    ],
+    "hashtags": [
+      "#科技產業",
+      "#人工智慧",
+      "#總體經濟"
+    ],
+    "hub_html": "🔻 <b>高盛 (GS)</b>\n• 事件／藥物：高盛觀察到<strong style=\"color:#188038;\">人工智慧</strong>開始對美國就業市場造成影響的第一個跡象。\n• 關鍵數據／影響：顯示 AI 技術正逐步影響<strong style=\"color:#188038;\">就業結構</strong>，對總體經濟產生潛在風險升溫。"
+  },
+  {
+    "id": "Technology_News_Updates/56207",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T21:13:09+00:00",
+    "category": "科技供應鏈",
+    "source": "Telegram @Technology_News_Updates",
+    "url": "https://t.me/Technology_News_Updates/56207",
+    "companies": [
+      "Meta (META)"
+    ],
+    "hashtags": [
+      "#科技產業",
+      "#穿戴式裝置",
+      "#隱私安全"
+    ],
+    "hub_html": "🔻 <b>Meta 智慧眼鏡</b>\n• 事件：全球學校與法院紛紛禁止使用，引發<strong style=\"color:#188038;\">隱私權</strong>爭議。\n• 影響：恐對穿戴式裝置的<strong style=\"color:#188038;\">市場普及</strong>造成負面打擊，面臨法規挑戰。"
+  },
+  {
+    "id": "Technology_News_Updates/56206",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T20:13:13+00:00",
+    "category": "科技供應鏈",
+    "source": "Telegram @Technology_News_Updates",
+    "url": "https://t.me/Technology_News_Updates/56206",
+    "companies": [
+      "Kalshi"
+    ],
+    "hashtags": [
+      "#科技產業",
+      "#金融科技",
+      "#監管風險"
+    ],
+    "hub_html": "🔻 <strong>加州</strong>起訴預測市場平台 <strong>Kalshi</strong>，指控其經營<strong style=\"color:#188038;\">非法賭博業務</strong>，使預測市場面臨<strong style=\"color:#188038;\">法律挑戰</strong>與<strong style=\"color:#188038;\">合規風險升溫</strong>。"
+  },
+  {
+    "id": "worldnews/79537",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T23:44:44+00:00",
+    "category": "總經地緣",
+    "source": "Telegram @worldnews",
+    "url": "https://t.me/worldnews/79537",
+    "companies": [],
+    "hashtags": [
+      "#總體經濟",
+      "#地緣政治",
+      "#能源大宗商品"
+    ],
+    "hub_html": "🔻 俄烏戰爭全球化風險升溫：美國警告衝突恐<strong style=\"color:#d93025;\">蔓延至全球</strong>，地緣政治風險升溫將對<strong style=\"color:#d93025;\">總體經濟</strong>與能源供應造成潛在衝擊。"
+  },
+  {
+    "id": "worldnews/79536",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T23:34:36+00:00",
+    "category": "總經地緣",
+    "source": "Telegram @worldnews",
+    "url": "https://t.me/worldnews/79536",
+    "companies": [],
+    "hashtags": [
+      "#總體經濟",
+      "#地緣政治",
+      "#中東局勢"
+    ],
+    "hub_html": "🔻 以色列軍隊拆除六個定居點前哨站。\n• 事件：約旦河西岸地區發生拆除行動，引發關注。\n• 影響：地緣政治風險與區域衝突動向牽動市場神經，<strong style=\"color:#d93025;\">地緣政治風險升溫</strong>，需持續觀察後續發展。"
+  },
+  {
+    "id": "worldnews/79535",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:29:21+00:00",
+    "category": "總經地緣",
+    "source": "Telegram @worldnews",
+    "url": "https://t.me/worldnews/79535",
+    "companies": [],
+    "hashtags": [
+      "#總體經濟",
+      "#地緣政治",
+      "#烏克蘭戰爭"
+    ],
+    "hub_html": "🔺 烏克蘭總統澤倫斯基視察札波羅熱前線，回報取得<strong style=\"color:#d93025;\">戰場斬獲</strong>，地緣政治風險與軍事動態持續牽動區域局勢。"
+  },
+  {
+    "id": "worldnews/79534",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:24:14+00:00",
+    "category": "總經地緣",
+    "source": "Telegram @worldnews",
+    "url": "https://t.me/worldnews/79534",
+    "companies": [],
+    "hashtags": [
+      "#總體經濟",
+      "#地緣政治",
+      "#烏俄戰爭"
+    ],
+    "hub_html": "🔻 <b>俄羅斯無人機攻擊基輔</b>\n• 事件／藥物：德國駐基輔大使館在俄羅斯無人機攻擊中受損。\n• 關鍵數據／影響：烏俄地緣政治衝突持續升溫，加劇區域安全風險與 <strong style=\"color:#188038;\">總體經濟</strong> 不確定性。"
+  },
+  {
+    "id": "worldnews/79533",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T20:44:15+00:00",
+    "category": "總經地緣",
+    "source": "Telegram @worldnews",
+    "url": "https://t.me/worldnews/79533",
+    "companies": [],
+    "hashtags": [
+      "#總體經濟",
+      "#地緣政治",
+      "#國防安全"
+    ],
+    "hub_html": "🔻 <b>俄羅斯與伊朗導彈合作升級</b>\n• 事件：俄羅斯協助伊朗建造洲際彈道飛彈。\n• 關鍵影響：射程恐涵蓋歐洲與美國，地緣政治<strong style=\"color:#d93025;\">風險升溫</strong>，引發全球安全擔憂。"
+  },
+  {
+    "id": "biopharm_T/110364",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:07:29+00:00",
+    "category": "生技快訊",
+    "source": "Telegram @biopharm_T",
+    "url": "https://t.me/biopharm_T/110364",
+    "companies": [
+      "Orgenes Inc. (ORGS)",
+      "Aditxt Inc. (ADTX)",
+      "Purple Biotech Ltd. (PPBT)",
+      "Evofem Biosciences Inc. (EVFM)",
+      "Exicure Inc. (XCUR)",
+      "Cyclerion Therapeutics Inc. (CYCN)",
+      "POMDOCTOR LIMITED (POM)",
+      "bioAffinity Technologies Inc. (BIAF)",
+      "ZeroStack Corp Com (FLGC)",
+      "Curanex Pharmaceuticals Inc (CURX)"
+    ],
+    "hashtags": [
+      "#生技醫療",
+      "#股市動態",
+      "#跌幅排行"
+    ],
+    "hub_html": "🔻 <strong>生技股跌幅排行榜</strong>\n• 影響：多檔生技醫療類股出現顯著<strong style=\"color:#188038;\">跌幅</strong>，其中 Orgenes (ORGS) 重挫 <strong style=\"color:#188038;\">-96.67%</strong>，Aditxt (ADTX) 下跌 <strong style=\"color:#188038;\">-50.00%</strong>，Purple Biotech (PPBT) 下跌 <strong style=\"color:#188038;\">-31.97%</strong>，其餘多檔小型生技股同步走弱。"
+  },
+  {
+    "id": "biopharm_T/110363",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:07:25+00:00",
+    "category": "生技快訊",
+    "source": "Telegram @biopharm_T",
+    "url": "https://t.me/biopharm_T/110363",
+    "companies": [
+      "60 Degrees Pharmaceuticals (SXTP)",
+      "ASP Isotopes (ASPI)",
+      "GeoVax Labs (GOVX)",
+      "PAVmed (PAVM)",
+      "Applied DNA Sciences (APDN)",
+      "Wellgistics Health (WGRX)",
+      "Tevogen (TVGN)",
+      "Virax Biolabs (VRAX)"
+    ],
+    "hashtags": [
+      "#生技醫療",
+      "#生技股",
+      "#股市動態"
+    ],
+    "hub_html": "🔺 <strong>生技與相關類股漲幅排行</strong>\n• 60 Degrees Pharmaceuticals (SXTP) 股價強勢大漲 <strong style=\"color:#d93025;\">53.94%</strong>。\n• ASP Isotopes (ASPI) 漲幅達 <strong style=\"color:#d93025;\">51.88%</strong>。\n• GeoVax Labs (GOVX) 漲幅達 <strong style=\"color:#d93025;\">43.51%</strong>。\n• 其他如 PAVmed (PAVM)、Applied DNA Sciences (APDN)、Wellgistics Health (WGRX)、Tevogen (TVGN) 與 Virax Biolabs (VRAX) 同步呈現強勁漲幅。"
+  },
+  {
+    "id": "biopharm_T/110362",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:07:22+00:00",
+    "category": "生技快訊",
+    "source": "Telegram @biopharm_T",
+    "url": "https://t.me/biopharm_T/110362",
+    "companies": [
+      "ArriVent BioPharma Inc. (AVBP)",
+      "Immunome Inc. (IMNM)",
+      "Cellectar Biosciences Inc. (CLRB)"
+    ],
+    "hashtags": [
+      "#生技醫療",
+      "#臨床試驗",
+      "#FDA"
+    ],
+    "hub_html": "🔺 <b>ArriVent BioPharma (AVBP)</b>：ARR-217 用於實體瘤獲 <strong style=\"color:#d93025;\">FDA 快速審查認定</strong>，1 期試驗展現 <strong style=\"color:#d93025;\">44.8% ORR</strong> 與良好安全性，2027 年將迎來 <strong style=\"color:#d93025;\">1b 期數據</strong>更新。\n\n🔺 <b>Immunome (IMNM)</b>：IM-1340 獲 <strong style=\"color:#d93025;\">IND 許可</strong>並正式啟動 <strong style=\"color:#d93025;\">1 期給藥</strong>。\n\n🔺 <b>Cellectar Biosciences (CLRB)</b>：CLR 121125 將於醫學會議發表 <strong style=\"color:#d93025;\">1b 期數據</strong>，預計 2027 年上半年公布 <strong style=\"color:#d93025;\">安全性與療效結果</strong>。"
+  },
+  {
+    "id": "biopharm_T/110361",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:07:18+00:00",
+    "category": "生技快訊",
+    "source": "Telegram @biopharm_T",
+    "url": "https://t.me/biopharm_T/110361",
+    "companies": [
+      "Inventiva S.A. (IVA)",
+      "Annexon Inc. (ANNX)",
+      "Nanobiotix S.A. (NBTX)",
+      "Enlivex Ltd. (ENLV)",
+      "Trevi Therapeutics Inc. (TRVI)",
+      "Atossa Therapeutics Inc. (ATOS)",
+      "BioVie Inc. (BIVI)"
+    ],
+    "hashtags": [
+      "#生技醫療",
+      "#臨床試驗",
+      "#FDA進展",
+      "#藥物研發"
+    ],
+    "hub_html": "🔺 <strong style=\"color:#d93025;\">Inventiva (IVA)</strong>：Lanifibranor (Phase 3) 治療 NASH，三期收案完成，<strong style=\"color:#d93025;\">預計 2026Q4 公布頂線數據</strong>。<br><br>🔺 <strong style=\"color:#d93025;\">Annexon (ANNX)</strong>：ANX007 (Phase 2/3) 治療地圖樣萎縮，收案完成，<strong style=\"color:#d93025;\">預計 2026Q4 公布 15 個月數據</strong>。<br><br>🔺 <strong style=\"color:#d93025;\">Nanobiotix (NBTX)</strong>：NBTXR3 (Phase 1/2) 治療非小細胞肺癌，獲 <strong style=\"color:#d93025;\">FDA 快速通道資格</strong>，初期療效優於預期（ORR 71.4%）。<br><br>🔺 <strong style=\"color:#d93025;\">Enlivex (ENLV)</strong>：Allocetra (Phase 2b) 治療膝骨關節炎，獲 <strong style=\"color:#d93025;\">RMAT 資格</strong>，12 個月持續療效顯著（p=0.027），預計 2027Q2 公布 6 個月頂線數據。<br><br>🔺 <strong style=\"color:#d93025;\">Trevi (TRVI)</strong>：Haduvio (Phase 2b) 治療慢性咳嗽，已達 50% 收案，<strong style=\"color:#d93025;\">預計 2027 下半年公布頂線數據</strong>。<br><br>🔺 <strong style=\"color:#d93025;\">Atossa (ATOS)</strong>：(Z)-Endoxifen (Phase 2) 治療原位導管癌，耐效性數據將於研討會發表。<br><br>🔺 <strong style=\"color:#d93025;\">BioVie (BIVI)</strong>：Bezisterim (Phase 3) 治療長新冠，次族群分析顯示針對不同亞型具顯著改善效果。"
+  },
+  {
+    "id": "biopharm_T/110360",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T22:07:14+00:00",
+    "category": "生技快訊",
+    "source": "Telegram @biopharm_T",
+    "url": "https://t.me/biopharm_T/110360",
+    "companies": [
+      "SIGA Technologies (SIGA)"
+    ],
+    "hashtags": [
+      "#生技醫療",
+      "#SIGA",
+      "#TPOXX"
+    ],
+    "hub_html": "🔺 <strong style=\"color:#d93025;\">SIGA Technologies (SIGA)</strong> 獲得加拿大高達 <strong style=\"color:#d93025;\">4,700 萬美元</strong>的 TPOXX 採購協議，包含近 2,700 萬美元的保證訂單。此舉將 2026 年累計承諾金額推升至 6,200 萬美元，顯著強化<strong style=\"color:#d93025;\">營收能見度</strong>，帶動股價強勢收高 15%。"
+  }
+]
