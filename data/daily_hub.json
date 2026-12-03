@@ -908,6 +908,24 @@
     "updatedAt": "2026-12-03 07:31",
     "items": [
       {
+        "id": "gd-1EO5EArLpQP6ljctz2uz1dd0ucPp1PsH0-0",
+        "date": "2026-12-03",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Five Below",
+        "ticker": "FIVE.US",
+        "summary": "🔺 3Q26 營收年增 [[+25%至13億美元]]，調整後 EPS 大幅超越共識達 [[+1.55美元]]。\n🔺 同店銷售加速至 [[+16%]]，受惠商品毛利率改善及規模經濟，毛利率年增 [[+1.9個百分點至35.8%]]。\n🔹 管理層上調 FY26 全年營收預估至 [[+57.8億美元]] (年增 21%)，調整後 EPS 上修至 [[+10.69美元]]。",
+        "analysis": "受惠消費者持續追求高性價比趨勢，公司透過商品創新與擴大展店策略持續擴大 [[+市佔率]]，凱基維持 [[+增加持股]] 評等，目標價 [[+300美元]]。",
+        "links": [
+          {
+            "label": "Drive 報告",
+            "url": "https://drive.google.com/file/d/1EO5EArLpQP6ljctz2uz1dd0ucPp1PsH0/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-199kb5r6p4DcO1oEJHpzqGbEELFNkfw0n-0",
         "date": "2026-12-03",
         "industry": "科技硬體、AI 與衛星",
