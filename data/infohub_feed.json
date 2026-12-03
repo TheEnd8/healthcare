@@ -1,5 +1,99 @@
 [
   {
+    "id": "stockbot/9221",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T02:47:07+00:00",
+    "category": "市場快訊",
+    "source": "Telegram @stockbot",
+    "url": "https://t.me/stockbot/9221",
+    "companies": [
+      "Nvidia (NVDA)"
+    ],
+    "hashtags": [
+      "#金融市場",
+      "#科技供應鏈",
+      "#地緣政治"
+    ],
+    "hub_html": "🔺 <b>輝達 (NVDA) 執行長黃仁勳完成美國眾議院閉門聽證會</b>\n• 事件：結束逾 11 小時閉門作證，週四將續出席參議院聽證會。\n• 影響：跨黨派議員對回應表示不滿，引發<strong style=\"color:#188038;\">國家安全</strong>疑慮與監管風險。"
+  },
+  {
+    "id": "Science_News_Facts_Updates_daily/56799",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T23:27:14+00:00",
+    "category": "前沿科學",
+    "source": "Telegram @Science_News_Facts_Updates_daily",
+    "url": "https://t.me/Science_News_Facts_Updates_daily/56799",
+    "companies": [],
+    "hashtags": [
+      "#科學技術",
+      "#醫療研究",
+      "#全球健康"
+    ],
+    "hub_html": "🔺 <strong style=\"color:#d93025;\">臨床試驗</strong>資源分配失衡，研究顯示富裕國家參與人數遠超實際疾病負擔。此現象凸顯<strong style=\"color:#d93025;\">全球醫療研究</strong>的結構性落差，將對生技製藥產業的<strong style=\"color:#d93025;\">研發佈局</strong>與國際衛生政策帶來深遠影響。"
+  },
+  {
+    "id": "Science_News_Facts_Updates_daily/56798",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T23:12:34+00:00",
+    "category": "前沿科學",
+    "source": "Telegram @Science_News_Facts_Updates_daily",
+    "url": "https://t.me/Science_News_Facts_Updates_daily/56798",
+    "companies": [],
+    "hashtags": [
+      "#科學技術",
+      "#新材料",
+      "#創新應用"
+    ],
+    "hub_html": "🔺 研發團隊透過將<strong style=\"color:#d93025;\">高分子聚合物</strong>加入摺紙摺痕中，成功讓結構變得更強韌或更具彈性，未來有望在<strong style=\"color:#d93025;\">醫學、建築及太空船</strong>等領域實現重要應用。"
+  },
+  {
+    "id": "Technology_News_Updates/56210",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T01:28:08+00:00",
+    "category": "科技供應鏈",
+    "source": "Telegram @Technology_News_Updates",
+    "url": "https://t.me/Technology_News_Updates/56210",
+    "companies": [],
+    "hashtags": [
+      "#科技產業",
+      "#人工智慧",
+      "#美國政策"
+    ],
+    "hub_html": "🔺 美國參議員桑德斯擬宣佈人工智慧<strong style=\"color:#d93025;\">國家緊急狀態</strong>，凸顯政界對 AI 發展風險之擔憂，未來可能迎來更嚴格的<strong style=\"color:#d93025;\">監管政策</strong>。"
+  },
+  {
+    "id": "Technology_News_Updates/56209",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T00:28:37+00:00",
+    "category": "科技供應鏈",
+    "source": "Telegram @Technology_News_Updates",
+    "url": "https://t.me/Technology_News_Updates/56209",
+    "companies": [
+      "輝達 (NVDA)"
+    ],
+    "hashtags": [
+      "#科技產業",
+      "#Nvidia",
+      "#USChinaRelations"
+    ],
+    "hub_html": "🔺 <b>輝達 (NVDA) 中國晶片銷售</b>\n• 事件：美國議員指出川普最初要求達輝達中國晶片銷售額的一半。\n• 關鍵影響：凸顯美中<strong style=\"color:#d93025;\">地緣政治</strong>與<strong style=\"color:#d93025;\">科技供應鏈</strong>的緊密關聯，牽動未來半導體出口政策。"
+  },
+  {
+    "id": "worldnews/79538",
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T01:19:05+00:00",
+    "category": "總經地緣",
+    "source": "Telegram @worldnews",
+    "url": "https://t.me/worldnews/79538",
+    "companies": [],
+    "hashtags": [
+      "#總體經濟",
+      "#地緣政治",
+      "#俄烏戰爭"
+    ],
+    "hub_html": "🔻 俄烏戰爭衝突升溫，基輔死傷擴大：俄羅斯對烏克蘭發動空襲造成至少 <strong style=\"color:#188038;\">24人死亡</strong>，基輔死傷人數上升；地緣政治<strong style=\"color:#188038;\">風險升溫</strong>，持續衝擊總體經濟與市場。"
+  },
+  {
     "id": "stockbot/9223",
     "date": "2026-12-02",
     "timestamp": "2026-12-02T16:31:01+00:00",
