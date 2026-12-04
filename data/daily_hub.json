@@ -907,6 +907,24 @@
     "date": "2026-12-04",
     "items": [
       {
+        "id": "gd-1sa-_HO8AfGs5a5uvjIfZU2NQOeA4dfJ8-0",
+        "date": "2026-12-04",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "精測",
+        "ticker": "6510.TW",
+        "summary": "🔺 因整體探針卡市場供不應求，新增CPU及ASIC大型驗證專案，順利放量可帶來超過 [[+15%營收]] 上修空間。",
+        "analysis": "探針卡為毛利率最高產品線，新增專案放量與占比提升將帶動產品組合改善，推升整體毛利率與獲利。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1sa-_HO8AfGs5a5uvjIfZU2NQOeA4dfJ8/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1rpEFvy5CRAyWP_8UEyI4ZG1u_bRAbPjT-0",
         "date": "2026-12-04",
         "industry": "消費、零售與傳產",
