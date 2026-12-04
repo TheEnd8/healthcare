@@ -904,6 +904,30 @@
     ]
   },
   {
+    "date": "2026-12-04",
+    "items": [
+      {
+        "id": "gd-1gyyNpOiBfpfDSHwgaRGWGGtsFjt3mTkt-0",
+        "date": "2026-12-04",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "聚陽",
+        "ticker": "1477.TW",
+        "summary": "🔹 聚陽公布11月營收30.03億元，年增15.8%，第四季營收表現符合預期，出貨持平而平均售價年增8%，展現穩健營運韌性並具備吸引人的股息殖利率。",
+        "analysis": "大和證券維持[[+持有]]評等，並將12個月目標價上調至260元，看好2027年獲利動能與毛利率改善。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1gyyNpOiBfpfDSHwgaRGWGGtsFjt3mTkt/view?usp=drivesdk"
+          }
+        ]
+      }
+    ],
+    "briefs": []
+  },
+  {
     "date": "2026-12-03",
     "updatedAt": "2026-12-03 07:31",
     "items": [
@@ -9056,30 +9080,6 @@
         "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
         "analysis": "",
         "links": []
-      }
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "updatedAt": "2026-11-11 16:30",
-    "items": [
-      {
-        "id": "2026-11-11-0-482",
-        "date": "2026/11/11–17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "TFDA｜GLP-1 安全再評估 / 智慧醫材加速審查",
-        "ticker": "TFDA",
-        "summary": "2026/11/11 啟動 GLP-1 瘦瘦針視神經警語整類安全再評估（含 semaglutide 14 張藥證需於 2027/4/30 前變更仿單）；2026/11/17 公布 13 團隊獲國家藥科獎，強調智慧醫材專案加速審查與 T-RMAT 法規輔導。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Life 生活網",
-            "url": "https://www.google.com/url?q=https://life.tw/article/%25E7%25BE%258E%25E5%259C%258B%25E8%25A6%2581%25E6%25B1%2582%25E7%2598%25A6%25E7%2598%25A6%25E9%2587%259D%25E5%258A%25A0%25E8%25A8%25BB%25E8%25A6%2596%25E7%25A5%259E%25E7%25B6%2593%25E8%25AD%25A6%25E8%25AA%259E-%25E5%258F%25B0%25E7%2581%25A3%25E5%2593%25AA%25E4%25BA%259B%25E4%25BB%25BF%25E5%2596%25AE%25E5%25B7%25B2%25E6%259B%25B4%25E6%2596%25B0-3214335&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
       }
     ]
   }
