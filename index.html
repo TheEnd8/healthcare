@@ -34,7 +34,7 @@
             <i data-lucide="globe" class="w-4 h-4"></i>
           </div>
           <h1 class="text-base font-extrabold tracking-tight">Info Hub</h1>
-          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.2</span>
+          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.3</span>
         </div>
 
         <!-- 搜尋框 -->
@@ -130,16 +130,26 @@
       <button id="btnResetFilters" type="button" class="px-2 py-0.5 rounded bg-amber-200/80 hover:bg-amber-300 text-amber-950 font-bold shrink-0 cursor-pointer">清除篩選</button>
     </div>
 
-    <!-- 市場快訊（簡訊區：一般重要新聞與 Telegram 篩選快訊，不做冗長分析） -->
-    <section id="briefsSection" class="hidden rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs">
-      <div id="briefsHeader" class="px-4 py-2 bg-slate-800 text-white flex items-center justify-between cursor-pointer select-none">
+    <!-- 市場快訊（同日期、同類別整合，字體與深度區一致，支援每頁筆數／分頁／逐步展開收合） -->
+    <section id="briefsSection" class="hidden rounded-2xl border-2 border-slate-300 bg-white overflow-hidden shadow-sm">
+      <div id="briefsHeader" class="px-4 py-2.5 bg-slate-800 text-white flex items-center justify-between gap-2 flex-wrap cursor-pointer select-none">
         <div class="flex items-center gap-2">
-          <span class="text-sm font-extrabold">⚡ 市場快訊</span>
-          <span id="briefsCountBadge" class="px-2 py-0.5 rounded-full bg-white/20 text-[11px] font-bold">0 則</span>
+          <span class="text-sm sm:text-base font-extrabold">⚡ 市場快訊</span>
+          <span id="briefsCountBadge" class="px-2 py-0.5 rounded-full bg-white/20 text-xs font-bold">0 則</span>
         </div>
-        <button id="btnToggleBriefs" type="button" class="text-xs font-semibold text-slate-200 hover:text-white cursor-pointer">收合</button>
+        <div class="flex items-center gap-2">
+          <select id="briefsPageSizeSelect" aria-label="每頁顯示筆數" class="px-2 py-0.5 rounded-md bg-slate-700 border border-slate-500 text-white text-xs font-semibold focus:outline-none cursor-pointer">
+            <option value="5">每頁 5 則</option>
+            <option value="10">每頁 10 則</option>
+            <option value="20">每頁 20 則</option>
+            <option value="50">每頁 50 則</option>
+            <option value="0">全部顯示</option>
+          </select>
+          <button id="btnToggleBriefs" type="button" class="px-2.5 py-0.5 rounded-md bg-white/15 hover:bg-white/25 text-xs font-bold text-white cursor-pointer">收合</button>
+        </div>
       </div>
-      <div id="briefsBody" class="divide-y divide-slate-100 text-xs"></div>
+      <div id="briefsBody" class="bg-slate-50/70"></div>
+      <div id="briefsPager" class="hidden px-4 py-2.5 bg-slate-100 border-t-2 border-slate-300 flex items-center justify-between gap-2 flex-wrap text-xs sm:text-sm"></div>
     </section>
 
     <!-- 深度追蹤與研報（四欄式表格／卡片） -->
@@ -232,7 +242,7 @@
     const THEMES = {
       light_slate: {
         isDark: false,
-        body: 'bg-slate-50 text-slate-900',
+        body: 'bg-slate-100 text-slate-900',
         header: 'bg-slate-200/95 text-slate-900 border-slate-300',
         logo: 'bg-slate-800 text-white',
         ver: 'bg-sky-600 text-white',
@@ -245,7 +255,7 @@
       },
       light_sky: {
         isDark: false,
-        body: 'bg-slate-50 text-slate-900',
+        body: 'bg-slate-100 text-slate-900',
         header: 'bg-sky-100/95 text-slate-900 border-sky-300',
         logo: 'bg-sky-700 text-white',
         ver: 'bg-indigo-600 text-white',
@@ -258,7 +268,7 @@
       },
       light_warm: {
         isDark: false,
-        body: 'bg-stone-50 text-stone-900',
+        body: 'bg-stone-100 text-stone-900',
         header: 'bg-amber-100/90 text-stone-900 border-amber-300',
         logo: 'bg-amber-700 text-white',
         ver: 'bg-stone-800 text-white',
@@ -271,7 +281,7 @@
       },
       dark_indigo: {
         isDark: true,
-        body: 'bg-slate-100 text-slate-900',
+        body: 'bg-slate-200/80 text-slate-900',
         header: 'bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border-slate-800',
         logo: 'bg-white/15 text-sky-300',
         ver: 'bg-sky-500/30 text-sky-200',
@@ -284,7 +294,7 @@
       },
       dark_ocean: {
         isDark: true,
-        body: 'bg-sky-50/50 text-slate-900',
+        body: 'bg-sky-100/50 text-slate-900',
         header: 'bg-gradient-to-r from-cyan-950 via-sky-900 to-blue-950 text-white border-cyan-900',
         logo: 'bg-white/15 text-cyan-300',
         ver: 'bg-cyan-500/30 text-cyan-200',
@@ -311,17 +321,29 @@
     const INDUSTRY_ORDER = ['生醫產業', '總體經濟與美台股', '科技硬體、AI 與衛星', '消費、零售與傳產'];
     const BIO_SUB_ORDER = ['公司動態', '藥監機關', '重大政策'];
     const INDUSTRY_META = {
-      '生醫產業': { icon: '🧬', banner: 'bg-emerald-700', dot: 'bg-emerald-500', btn: 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-600 hover:text-white' },
-      '總體經濟與美台股': { icon: '📈', banner: 'bg-indigo-700', dot: 'bg-indigo-500', btn: 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-600 hover:text-white' },
-      '科技硬體、AI 與衛星': { icon: '🚀', banner: 'bg-sky-700', dot: 'bg-sky-500', btn: 'bg-sky-50 text-sky-700 border-sky-200 hover:bg-sky-600 hover:text-white' },
-      '消費、零售與傳產': { icon: '🛒', banner: 'bg-amber-700', dot: 'bg-amber-500', btn: 'bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-600 hover:text-white' }
+      '生醫產業': { icon: '🧬', banner: 'bg-emerald-700', dot: 'bg-emerald-500', btn: 'bg-emerald-50 text-emerald-700 border-emerald-300 hover:bg-emerald-600 hover:text-white' },
+      '總體經濟與美台股': { icon: '📈', banner: 'bg-indigo-700', dot: 'bg-indigo-500', btn: 'bg-indigo-50 text-indigo-700 border-indigo-300 hover:bg-indigo-600 hover:text-white' },
+      '科技硬體、AI 與衛星': { icon: '🚀', banner: 'bg-sky-700', dot: 'bg-sky-500', btn: 'bg-sky-50 text-sky-700 border-sky-300 hover:bg-sky-600 hover:text-white' },
+      '消費、零售與傳產': { icon: '🛒', banner: 'bg-amber-700', dot: 'bg-amber-500', btn: 'bg-amber-50 text-amber-800 border-amber-300 hover:bg-amber-600 hover:text-white' }
     };
 
     const DEFAULT_ITEMS = [
-      { id: 'def-1', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'TW', importance: 5, title: '浩鼎 / 鼎晉生技', ticker: '4174.TW / 7876.TW', summary: '肉毒桿菌素 OBI-858 兩項皺眉紋三期樞紐試驗[[+全數達標]]，12/1 復牌。', analysis: '大幅提高[[+取證與醫美授權籌碼]]，分散單一腫瘤管線風險。', links: [{ label: '經理人', url: 'https://www.managertoday.com.tw/articles/view/73463' }] },
-      { id: 'def-2', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Cogent Biosciences', ticker: 'COGT', summary: 'FDA 受理 bezuclastinib 治療 AdvSM 之 NDA，[[+免召開 AdCom]]（PDUFA 2027/06/29）。', analysis: 'APEX 試驗 [[+ORR 達 65%]]，下關鎖定 12/30 非晚期適應症決策。', links: [{ label: 'Wisevoter', url: 'https://wisevoter.com/world/us/2026/12/01/fda-accepts-bezuclastinib-advanced-systemic-mastocytosis' }] },
-      { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit / 康方生物', ticker: 'SMMT / 9926.HK', summary: 'HARMONi-3 三期頭對頭[[+擊敗 Keytruda]]（[[+HR 0.70]]、mPFS 10.4 vs 6.4 月）。', analysis: '打破中國數據難以複製疑慮，確立 [[+PD-1/VEGF 雙抗]]基石地位；惟需留意[[-嚴重不良事件略高]]。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] }
+      { id: 'def-1', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'TW', importance: 5, title: '浩鼎 / 鼎晉生技', ticker: '4174.TW / 7876.TW', summary: '肉毒桿菌素 OBI-858 兩項皺眉紋三期樞紐試驗[[+全數達標]]，12/1 復牌。', analysis: '大幅提高取證與醫美授權籌碼，分散單一腫瘤管線風險。', links: [{ label: '經理人', url: 'https://www.managertoday.com.tw/articles/view/73463' }] },
+      { id: 'def-2', date: '2026-12-01', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Cogent Biosciences', ticker: 'COGT', summary: 'FDA 受理 bezuclastinib 治療 AdvSM 之 NDA，[[+免召開 AdCom]]（PDUFA 2027/06/29）。', analysis: 'APEX 試驗 ORR 達 65%，下關鎖定 12/30 非晚期適應症決策。', links: [{ label: 'Wisevoter', url: 'https://wisevoter.com/world/us/2026/12/01/fda-accepts-bezuclastinib-advanced-systemic-mastocytosis' }] },
+      { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit / 康方生物', ticker: 'SMMT / 9926.HK', summary: 'HARMONi-3 三期頭對頭[[+擊敗 Keytruda]]（HR 0.70、mPFS 10.4 vs 6.4 月）。', analysis: '打破中國數據難以複製疑慮，確立 PD-1/VEGF 雙抗基石地位；惟需留意嚴重不良事件略高。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] }
     ];
+
+    // 縮短過長的頻道名稱，保持原連結可連
+    function shortenSourceLabel(label) {
+      const s = String(label || '').trim();
+      if (!s) return '原文';
+      if (/Technology_News_Updates/i.test(s)) return 'TechNews';
+      if (/Science_News_Facts_Updates_daily/i.test(s)) return 'SciNews';
+      if (/biopharm_T/i.test(s)) return 'BioPharm';
+      if (/worldnews/i.test(s)) return 'WorldNews';
+      if (/stockbot/i.test(s)) return 'StockBot';
+      return s.replace(/^Telegram\s*@?/i, '').slice(0, 14);
+    }
 
     function calcStartDate(endStr, days) {
       const end = new Date(endStr + 'T00:00:00');
@@ -343,6 +365,7 @@
         countryFilter: 'all',
         watchlistOnly: false,
         collapseBriefs: false,
+        briefsPageSize: 10,
         watchlist: ['6446.TW', '6785.TW', '6847.TW', 'BLSM', 'INDV']
       };
       try {
@@ -364,7 +387,7 @@
 
     function savePrefs() {
       try {
-        const keys = ['theme','viewMode','periodDays','startDate','endDate','excludedDates','activeIndustry','groupBy','sortBy','countryFilter','watchlistOnly','collapseBriefs','watchlist'];
+        const keys = ['theme','viewMode','periodDays','startDate','endDate','excludedDates','activeIndustry','groupBy','sortBy','countryFilter','watchlistOnly','collapseBriefs','briefsPageSize','watchlist'];
         const obj = {};
         keys.forEach(k => obj[k] = state[k]);
         localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
@@ -374,7 +397,9 @@
     const state = Object.assign({}, loadPrefs(), {
       items: DEFAULT_ITEMS,
       briefs: [],
-      searchQuery: ''
+      searchQuery: '',
+      briefsPage: 1,
+      collapsedBriefGroups: {}
     });
 
     const $ = id => document.getElementById(id);
@@ -382,11 +407,12 @@
     function normDate(s) { const m = String(s || '').match(/(\d{4})[\/-](\d{2})[\/-](\d{2})/); return m ? `${m[1]}-${m[2]}-${m[3]}` : null; }
     function shortDate(d) { return (normDate(d) || String(d || '')).slice(5).replace('-', '/'); }
 
-    // 支援 [[+正向關鍵字]]（大紅粗體）、[[-負向關鍵字]]（綠色粗體）與搜尋關鍵字高亮
+    // 支援 [[+正向關鍵字]]（大紅粗體）、[[-負向關鍵字]]（綠色粗體）、多行換行與搜尋高亮
     function renderRich(text, q) {
       let s = esc(text);
       s = s.replace(/\[\[\+([^\]]+)\]\]/g, '<span class="text-red-600 font-extrabold">$1</span>');
       s = s.replace(/\[\[[-−]([^\]]+)\]\]/g, '<span class="text-emerald-600 font-extrabold">$1</span>');
+      s = s.replace(/\n/g, '<br>');
       if (q && q.trim()) {
         const re = new RegExp(`(${q.trim().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})(?![^<]*>)`, 'gi');
         s = s.replace(re, '<mark>$1</mark>');
@@ -430,7 +456,7 @@
     function mapLegacyIndustry(cat) {
       const s = String(cat || '');
       if (/生醫|醫藥|醫療|生技/.test(s)) return '生醫產業';
-      if (/科技|AI|半導體|衛星|資安|硬體|PCB/.test(s)) return '科技硬體、AI 與衛星';
+      if (/科技|AI|半導體|衛星|資安|硬體|PCB|科學/.test(s)) return '科技硬體、AI 與衛星';
       if (/消費|零售|傳產|餐飲|電商/.test(s)) return '消費、零售與傳產';
       return '總體經濟與美台股';
     }
@@ -454,6 +480,7 @@
       const clean = String(keyword || '').trim();
       if (!clean) return;
       state.searchQuery = clean;
+      state.briefsPage = 1;
       $('searchInput').value = clean;
       $('btnClearSearch').classList.remove('hidden');
       render();
@@ -465,7 +492,7 @@
       return parts.map(p => {
         const cleanVal = p.replace(/[()（）]/g, '').trim();
         const cls = isTicker
-          ? 'inline-block px-1.5 py-0.5 rounded bg-slate-100 hover:bg-sky-100 text-sky-700 hover:text-sky-900 font-mono text-[11px] font-semibold border border-slate-200 hover:border-sky-300 transition cursor-pointer'
+          ? 'inline-block px-1.5 py-0.5 rounded bg-slate-100 hover:bg-sky-100 text-sky-700 hover:text-sky-900 font-mono text-[11px] font-semibold border border-slate-300 hover:border-sky-400 transition cursor-pointer'
           : 'hover:text-sky-700 hover:underline decoration-sky-400 underline-offset-2 transition cursor-pointer';
         return `<button type="button" data-search-token="${esc(cleanVal)}" title="點擊篩選「${esc(cleanVal)}」" class="token-search-btn text-left ${cls}">${hi(p, q)}</button>`;
       }).join(isTicker ? ' ' : '<span class="text-slate-400 mx-0.5">/</span>');
@@ -504,6 +531,7 @@
       $('btnWatchlistOnly').className = `hdr-btn inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border text-xs font-semibold cursor-pointer transition ${state.watchlistOnly ? 'bg-amber-400 border-amber-500 text-slate-950' : t.btn}`;
       $('themeSelect').value = state.theme;
       $('watchlistCountBadge').textContent = state.watchlist.length;
+      $('briefsPageSizeSelect').value = String(state.briefsPageSize ?? 10);
     }
 
     function getAllDatesSorted() {
@@ -560,18 +588,18 @@
     }
 
     function renderSummaryCell(r, q) {
-      return `<div class="space-y-1.5">${r._updates.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${renderRich(u.summary, q)}</div>`).join('')}</div>`;
+      return `<div class="space-y-1.5">${r._updates.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-200/80 border border-slate-300 text-slate-700 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${renderRich(u.summary, q)}</div>`).join('')}</div>`;
     }
     function renderAnalysisCell(r, q) {
       if (r._updates.length <= 1) return renderRich(r.analysis, q);
       const uniq = [];
       r._updates.forEach(u => { if (u.analysis && !uniq.some(x => sim(x.analysis, u.analysis) >= 0.6)) uniq.push(u); });
       if (uniq.length <= 1) return renderRich(uniq[0]?.analysis || r.analysis, q);
-      return `<div class="space-y-1.5">${uniq.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-100 text-slate-600 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${renderRich(u.analysis, q)}</div>`).join('')}</div>`;
+      return `<div class="space-y-1.5">${uniq.map(u => `<div><span class="inline-block px-1.5 py-0.5 mr-1.5 rounded bg-slate-200/80 text-slate-700 font-mono text-[10px] font-bold">${shortDate(u.date)}</span>${renderRich(u.analysis, q)}</div>`).join('')}</div>`;
     }
     function renderLinksCell(links, btnCls) {
       if (!links || !links.length) return '<span class="text-[11px] text-slate-400">—</span>';
-      return `<div class="flex flex-wrap gap-1">${links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-semibold transition ${btnCls}">↗ ${esc(l.label)}</a>`).join('')}</div>`;
+      return `<div class="flex flex-wrap gap-1">${links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-semibold transition ${btnCls}">↗ ${esc(shortenSourceLabel(l.label))}</a>`).join('')}</div>`;
     }
 
     function renderTable(items, btnCls, q, forceCountrySubgroup) {
@@ -586,34 +614,35 @@
         const sortedCountries = Array.from(byCountry.entries()).sort((a, b) => (COUNTRY_MAP[a[0]]?.order ?? 99) - (COUNTRY_MAP[b[0]]?.order ?? 99));
         sortedCountries.forEach(([cid, list]) => {
           const cm = COUNTRY_MAP[cid] || COUNTRY_MAP.GL;
-          rowsHtml += `<tr class="bg-slate-100/90 border-y border-slate-200"><td colspan="4" class="py-1 px-3 text-xs font-extrabold text-slate-700">${cm.flag} ${cm.label}（${list.length}）</td></tr>`;
+          rowsHtml += `<tr class="bg-slate-200/85 border-y-2 border-slate-300"><td colspan="4" class="py-1.5 px-3 text-xs font-extrabold text-slate-800">${cm.flag} ${cm.label}（${list.length}）</td></tr>`;
           rowsHtml += list.map((r, i) => renderRow(r, i, btnCls, q)).join('');
         });
       } else {
         rowsHtml = items.map((r, i) => renderRow(r, i, btnCls, q)).join('');
       }
       return `
-        <div class="overflow-x-auto bg-white rounded-xl border border-slate-200 shadow-2xs">
+        <div class="overflow-x-auto bg-white rounded-xl border-2 border-slate-300 shadow-xs">
           <table class="hub-table min-w-[740px] lg:min-w-0 text-left text-xs sm:text-sm">
             <colgroup><col style="width:20%"><col style="width:36%"><col style="width:30%"><col style="width:14%"></colgroup>
             <thead>
-              <tr class="bg-slate-50 text-slate-600 border-b border-slate-200 text-xs">
-                <th class="py-2 px-3 font-bold">主題 / 公司 / 代號</th>
-                <th class="py-2 px-3 font-bold">內容摘要</th>
-                <th class="py-2 px-3 font-bold">短評及趨勢或影響分析</th>
-                <th class="py-2 px-3 font-bold">相關連結</th>
+              <tr class="bg-slate-200/75 text-slate-700 border-b-2 border-slate-300 text-xs">
+                <th class="py-2.5 px-3 font-bold">主題 / 公司 / 代號</th>
+                <th class="py-2.5 px-3 font-bold">內容摘要</th>
+                <th class="py-2.5 px-3 font-bold">短評及趨勢或影響分析</th>
+                <th class="py-2.5 px-3 font-bold">相關連結</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-slate-100">${rowsHtml}</tbody>
+            <tbody class="divide-y-2 divide-slate-300">${rowsHtml}</tbody>
           </table>
         </div>`;
     }
 
     function renderRow(r, idx, btnCls, q) {
       const cm = COUNTRY_MAP[r.country] || COUNTRY_MAP.GL;
+      const zebraBg = r._isWL ? 'bg-amber-50/80' : (idx % 2 === 1 ? 'bg-slate-100/90' : 'bg-white');
       return `
-        <tr class="${r._isWL ? 'bg-amber-50/45' : (idx % 2 === 1 ? 'bg-slate-50/40' : 'bg-white')} hover:bg-sky-50/35">
-          <td class="py-2.5 px-3 space-y-1">
+        <tr class="${zebraBg} hover:bg-sky-50/60 transition-colors">
+          <td class="py-3 px-3 space-y-1">
             <div class="flex items-center gap-1.5 text-[11px] text-slate-500">
               <button type="button" data-wl="${esc(r.ticker || r.title)}" class="wl-star text-sm leading-none cursor-pointer ${r._isWL ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">${r._isWL ? '★' : '☆'}</button>
               <span>${cm.flag} ${cm.label}</span>
@@ -622,30 +651,31 @@
             <div class="font-bold text-slate-900 leading-snug">${renderClickableTokens(r.title, false, q)}</div>
             ${r.ticker && r.ticker !== '—' ? `<div class="flex flex-wrap gap-1 pt-0.5">${renderClickableTokens(r.ticker, true, q)}</div>` : ''}
           </td>
-          <td class="py-2.5 px-3 text-slate-700 leading-relaxed">${renderSummaryCell(r, q)}</td>
-          <td class="py-2.5 px-3 text-slate-700 leading-relaxed">${renderAnalysisCell(r, q)}</td>
-          <td class="py-2.5 px-3">${renderLinksCell(r.links, btnCls)}</td>
+          <td class="py-3 px-3 text-slate-800 leading-relaxed">${renderSummaryCell(r, q)}</td>
+          <td class="py-3 px-3 text-slate-800 leading-relaxed">${renderAnalysisCell(r, q)}</td>
+          <td class="py-3 px-3">${renderLinksCell(r.links, btnCls)}</td>
         </tr>`;
     }
 
-    function renderSingleCard(r, btnCls, q, hideCountryLabel) {
+    function renderSingleCard(r, idx, btnCls, q, hideCountryLabel) {
       const cm = COUNTRY_MAP[r.country] || COUNTRY_MAP.GL;
+      const cardBg = r._isWL ? 'bg-amber-50/80 border-amber-300' : (idx % 2 === 1 ? 'bg-slate-100/90 border-slate-300' : 'bg-white border-slate-300');
       return `
-        <div class="rounded-xl border border-slate-200 p-3 space-y-2 shadow-2xs flex flex-col justify-between ${r._isWL ? 'bg-amber-50/45' : 'bg-white'}">
-          <div class="space-y-1.5">
+        <div class="rounded-xl border-2 p-3.5 space-y-2.5 shadow-sm flex flex-col justify-between ${cardBg}">
+          <div class="space-y-2">
             <div class="flex items-start justify-between gap-2">
               <div class="font-bold text-slate-900 text-sm leading-snug">${renderClickableTokens(r.title, false, q)}</div>
               <button type="button" data-wl="${esc(r.ticker || r.title)}" class="wl-star text-sm leading-none shrink-0 cursor-pointer ${r._isWL ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">${r._isWL ? '★' : '☆'}</button>
             </div>
             <div class="flex items-center gap-1.5 flex-wrap">
-              ${hideCountryLabel ? '' : `<span class="text-[11px] text-slate-500">${cm.flag} ${cm.label}</span>`}
+              ${hideCountryLabel ? '' : `<span class="text-[11px] text-slate-600 font-medium">${cm.flag} ${cm.label}</span>`}
               ${r.ticker && r.ticker !== '—' ? renderClickableTokens(r.ticker, true, q) : ''}
               ${r._updates.length > 1 ? `<span class="px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[10px] font-bold">整合 ${r._updates.length} 則</span>` : ''}
             </div>
-            <div class="text-xs text-slate-700 leading-relaxed">${renderSummaryCell(r, q)}</div>
-            <div class="p-2 rounded-lg bg-slate-50 border border-slate-200/80 text-xs text-slate-700 leading-relaxed"><span class="font-bold text-slate-900">短評：</span>${renderAnalysisCell(r, q)}</div>
+            <div class="text-xs sm:text-sm text-slate-800 leading-relaxed">${renderSummaryCell(r, q)}</div>
+            <div class="p-2.5 rounded-lg bg-white/85 border border-slate-300 text-xs sm:text-sm text-slate-800 leading-relaxed"><span class="font-bold text-slate-900">短評：</span>${renderAnalysisCell(r, q)}</div>
           </div>
-          <div class="pt-1.5 border-t border-slate-100">${renderLinksCell(r.links, btnCls)}</div>
+          <div class="pt-2 border-t border-slate-300/80">${renderLinksCell(r.links, btnCls)}</div>
         </div>`;
     }
 
@@ -659,21 +689,22 @@
         });
         const sortedCountries = Array.from(byCountry.entries()).sort((a, b) => (COUNTRY_MAP[a[0]]?.order ?? 99) - (COUNTRY_MAP[b[0]]?.order ?? 99));
         const colCls = sortedCountries.length === 1 ? 'grid-cols-1' : (sortedCountries.length === 2 ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1 md:grid-cols-2 xl:grid-cols-3');
-        return `<div class="grid ${colCls} gap-3 items-start">` + sortedCountries.map(([cid, list]) => {
+        return `<div class="grid ${colCls} gap-3.5 items-start">` + sortedCountries.map(([cid, list]) => {
           const cm = COUNTRY_MAP[cid] || COUNTRY_MAP.GL;
           return `
-            <div class="rounded-xl bg-slate-100/80 border border-slate-200/90 p-2.5 space-y-2">
+            <div class="rounded-xl bg-slate-200/70 border-2 border-slate-300 p-2.5 space-y-2.5">
               <div class="flex items-center justify-between px-1">
                 <span class="text-xs font-extrabold text-slate-800">${cm.flag} ${cm.label}</span>
-                <span class="px-1.5 py-0.5 rounded-full bg-white border border-slate-200 text-[10px] font-bold text-slate-600">${list.length}</span>
+                <span class="px-1.5 py-0.5 rounded-full bg-white border border-slate-300 text-[10px] font-bold text-slate-700">${list.length}</span>
               </div>
-              <div class="space-y-2">${list.map(r => renderSingleCard(r, btnCls, q, true)).join('')}</div>
+              <div class="space-y-2.5">${list.map((r, i) => renderSingleCard(r, i, btnCls, q, true)).join('')}</div>
             </div>`;
         }).join('') + `</div>`;
       }
-      return `<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">${items.map(r => renderSingleCard(r, btnCls, q, false)).join('')}</div>`;
+      return `<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">${items.map((r, i) => renderSingleCard(r, i, btnCls, q, false)).join('')}</div>`;
     }
 
+    // 市場快訊：同日期整合、同類別整合、字體與深度區一致、每頁筆數選擇＋分頁＋逐步展開收合
     function renderBriefsSection(selectedDateSet, q) {
       const filtered = state.briefs.filter(b => {
         const d = normDate(b.date);
@@ -683,31 +714,113 @@
         if (state.watchlistOnly && !isWL(`${b.ticker || ''} ${b.text || ''}`)) return false;
         if (q && !`${b.industry} ${b.ticker || ''} ${b.text || ''}`.toLowerCase().includes(q)) return false;
         return true;
-      }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      }).sort((a, b) => {
+        const dCmp = String(b.date).localeCompare(String(a.date));
+        if (dCmp !== 0) return dCmp;
+        const ia = INDUSTRY_ORDER.indexOf(a.industry);
+        const ib = INDUSTRY_ORDER.indexOf(b.industry);
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      });
 
       const sec = $('briefsSection');
       sec.classList.toggle('hidden', filtered.length === 0);
       if (!filtered.length) return;
 
-      $('briefsCountBadge').textContent = `${filtered.length} 則`;
+      const total = filtered.length;
+      const pageSize = Number(state.briefsPageSize) || 0;
+      const totalPages = pageSize > 0 ? Math.max(1, Math.ceil(total / pageSize)) : 1;
+      if (state.briefsPage > totalPages) state.briefsPage = totalPages;
+      if (state.briefsPage < 1) state.briefsPage = 1;
+
+      const startIdx = pageSize > 0 ? (state.briefsPage - 1) * pageSize : 0;
+      const endIdx = pageSize > 0 ? Math.min(total, startIdx + pageSize) : total;
+      const pageItems = filtered.slice(startIdx, endIdx);
+
+      $('briefsCountBadge').textContent = `${total} 則`;
       $('btnToggleBriefs').textContent = state.collapseBriefs ? '展開' : '收合';
       $('briefsBody').classList.toggle('hidden', state.collapseBriefs);
+      $('briefsPager').classList.toggle('hidden', state.collapseBriefs || total === 0);
 
-      $('briefsBody').innerHTML = filtered.map(b => {
-        const meta = INDUSTRY_META[b.industry] || INDUSTRY_META['總體經濟與美台股'];
-        const cm = COUNTRY_MAP[b.country] || COUNTRY_MAP.GL;
-        return `
-          <div class="px-3.5 py-2 flex items-start justify-between gap-2 hover:bg-slate-50/80">
-            <div class="flex items-start gap-1.5 flex-wrap leading-relaxed">
-              <span class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-mono text-[10px] font-bold shrink-0">${shortDate(b.date)}</span>
-              <span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 text-[10px] font-bold shrink-0">${meta.icon} ${esc(b.industry)}</span>
-              <span class="text-[11px] shrink-0">${cm.flag}</span>
-              ${b.ticker && b.ticker !== '—' ? renderClickableTokens(b.ticker, true, q) : ''}
-              <span class="text-slate-800">${renderRich(b.text, q)}</span>
+      if (state.collapseBriefs) return;
+
+      // 依「日期」→「產業類別」雙層整合
+      const dateMap = new Map();
+      pageItems.forEach(b => {
+        const d = normDate(b.date) || b.date;
+        if (!dateMap.has(d)) dateMap.set(d, new Map());
+        const indMap = dateMap.get(d);
+        const ind = b.industry || '總體經濟與美台股';
+        if (!indMap.has(ind)) indMap.set(ind, []);
+        indMap.get(ind).push(b);
+      });
+
+      let bodyHtml = '';
+      for (const [dateStr, indMap] of dateMap.entries()) {
+        const sortedInds = Array.from(indMap.entries()).sort((a, b) => {
+          const ia = INDUSTRY_ORDER.indexOf(a[0]);
+          const ib = INDUSTRY_ORDER.indexOf(b[0]);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        });
+
+        bodyHtml += `
+          <div class="border-b-2 border-slate-300 last:border-b-0">
+            <div class="px-4 py-1.5 bg-slate-200/90 border-b border-slate-300 flex items-center justify-between">
+              <span class="font-mono text-xs sm:text-sm font-extrabold text-slate-800">📅 ${dateStr}（${shortDate(dateStr)}）</span>
+              <span class="text-xs font-semibold text-slate-600">${Array.from(indMap.values()).reduce((acc, arr) => acc + arr.length, 0)} 則快訊</span>
             </div>
-            ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-sky-600 hover:underline shrink-0">↗ ${esc(b.source || '原文')}</a>` : ''}
+            <div class="p-3 space-y-3">
+              ${sortedInds.map(([ind, list]) => {
+                const meta = INDUSTRY_META[ind] || INDUSTRY_META['總體經濟與美台股'];
+                const gKey = `${dateStr}__${ind}`;
+                const isCollapsed = Boolean(state.collapsedBriefGroups[gKey]);
+                return `
+                  <div class="rounded-xl border-2 border-slate-300 bg-white overflow-hidden shadow-2xs">
+                    <button type="button" data-brief-group="${esc(gKey)}" class="brief-group-toggle w-full px-3.5 py-2 bg-slate-100 hover:bg-slate-200/80 border-b border-slate-300 flex items-center justify-between text-left cursor-pointer transition">
+                      <span class="text-xs sm:text-sm font-extrabold text-slate-800">${meta.icon} ${esc(ind)}（${list.length}）</span>
+                      <span class="text-xs font-bold text-slate-600">${isCollapsed ? '▸ 展開' : '▾ 收合'}</span>
+                    </button>
+                    <div class="${isCollapsed ? 'hidden' : ''} divide-y divide-slate-300 text-xs sm:text-sm">
+                      ${list.map((b, idx) => {
+                        const cm = COUNTRY_MAP[b.country] || COUNTRY_MAP.GL;
+                        const rowBg = idx % 2 === 1 ? 'bg-slate-100/90' : 'bg-white';
+                        return `
+                          <div class="${rowBg} px-3.5 py-2.5 flex items-start justify-between gap-3 hover:bg-sky-50/50 transition-colors">
+                            <div class="flex items-start gap-2 flex-wrap leading-relaxed flex-1">
+                              <span class="shrink-0 mt-0.5">${cm.flag}</span>
+                              ${b.ticker && b.ticker !== '—' ? renderClickableTokens(b.ticker, true, q) : ''}
+                              <span class="text-slate-800">${renderRich(b.text, q)}</span>
+                            </div>
+                            ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded-md border border-sky-300 bg-sky-50 hover:bg-sky-600 hover:text-white text-xs font-semibold text-sky-700 shrink-0 transition">↗ ${esc(shortenSourceLabel(b.source))}</a>` : ''}
+                          </div>`;
+                      }).join('')}
+                    </div>
+                  </div>`;
+              }).join('')}
+            </div>
           </div>`;
-      }).join('');
+      }
+      $('briefsBody').innerHTML = bodyHtml;
+
+      // 分頁與逐步展開控制列
+      let pagerHtml = `<span class="text-slate-700 font-semibold">顯示第 ${startIdx + 1}–${endIdx} 則（共 ${total} 則）</span>`;
+      pagerHtml += `<div class="flex items-center gap-1.5 flex-wrap">`;
+      if (pageSize > 0 && endIdx < total) {
+        pagerHtml += `<button type="button" id="btnBriefsLoadMore" class="px-2.5 py-1 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold cursor-pointer transition">逐步展開 +10 則</button>`;
+      }
+      if (totalPages > 1) {
+        pagerHtml += `<button type="button" data-brief-page="${state.briefsPage - 1}" class="brief-page-btn px-2.5 py-1 rounded-lg border border-slate-300 bg-white hover:bg-slate-200 text-slate-800 text-xs font-bold cursor-pointer disabled:opacity-40" ${state.briefsPage <= 1 ? 'disabled' : ''}>‹ 上一頁</button>`;
+        for (let p = 1; p <= totalPages; p++) {
+          if (totalPages <= 7 || p === 1 || p === totalPages || Math.abs(p - state.briefsPage) <= 1) {
+            const activeCls = p === state.briefsPage ? 'bg-slate-900 text-white border-slate-900' : 'bg-white hover:bg-slate-200 text-slate-800 border-slate-300';
+            pagerHtml += `<button type="button" data-brief-page="${p}" class="brief-page-btn px-2.5 py-1 rounded-lg border text-xs font-bold cursor-pointer ${activeCls}">${p}</button>`;
+          } else if (Math.abs(p - state.briefsPage) === 2) {
+            pagerHtml += `<span class="px-1 text-slate-400">…</span>`;
+          }
+        }
+        pagerHtml += `<button type="button" data-brief-page="${state.briefsPage + 1}" class="brief-page-btn px-2.5 py-1 rounded-lg border border-slate-300 bg-white hover:bg-slate-200 text-slate-800 text-xs font-bold cursor-pointer disabled:opacity-40" ${state.briefsPage >= totalPages ? 'disabled' : ''}>下一頁 ›</button>`;
+      }
+      pagerHtml += `</div>`;
+      $('briefsPager').innerHTML = pagerHtml;
     }
 
     function render() {
@@ -769,7 +882,7 @@
 
       let html = '';
       if (!consolidated.length) {
-        html = `<div class="bg-white rounded-xl border border-slate-200 p-8 text-center text-sm text-slate-500">目前篩選條件下無符合的深度情報或研報資料。</div>`;
+        html = `<div class="bg-white rounded-xl border-2 border-slate-300 p-8 text-center text-sm text-slate-500">目前篩選條件下無符合的深度情報或研報資料。</div>`;
       } else if (state.groupBy === 'industry') {
         INDUSTRY_ORDER.forEach(ind => {
           const list = consolidated.filter(x => x.industry === ind);
@@ -786,27 +899,27 @@
                 <div class="space-y-2">
                   <div class="flex items-center gap-2">
                     <span class="px-2 py-0.5 rounded-md text-xs font-bold text-white ${subBadge}">${sub}</span>
-                    <span class="text-xs font-semibold text-slate-500">${subList.length} 則${needCountrySub ? ' · 依國家別分組' : ''}</span>
+                    <span class="text-xs font-semibold text-slate-600">${subList.length} 則${needCountrySub ? ' · 依國家別分組' : ''}</span>
                   </div>
                   ${state.viewMode === 'table' ? renderTable(subList, meta.btn, q, needCountrySub) : renderCards(subList, meta.btn, q, needCountrySub)}
                 </div>`;
             });
             html += `
-              <section class="rounded-2xl border border-slate-200 bg-white/80 overflow-hidden shadow-xs">
+              <section class="rounded-2xl border-2 border-slate-300 bg-white overflow-hidden shadow-sm">
                 <div class="px-4 py-2.5 ${meta.banner} text-white flex items-center justify-between">
                   <h2 class="text-sm sm:text-base font-extrabold">${meta.icon} ${ind}</h2>
-                  <span class="px-2 py-0.5 rounded-full bg-white/20 text-[11px] font-bold">${list.length} 則</span>
+                  <span class="px-2 py-0.5 rounded-full bg-white/20 text-xs font-bold">${list.length} 則</span>
                 </div>
-                <div class="p-3 sm:p-4 space-y-4">${subHtml}</div>
+                <div class="p-3 sm:p-4 space-y-4 bg-slate-50/70">${subHtml}</div>
               </section>`;
           } else {
             html += `
-              <section class="rounded-2xl border border-slate-200 bg-white/80 overflow-hidden shadow-xs">
+              <section class="rounded-2xl border-2 border-slate-300 bg-white overflow-hidden shadow-sm">
                 <div class="px-4 py-2.5 ${meta.banner} text-white flex items-center justify-between">
                   <h2 class="text-sm sm:text-base font-extrabold">${meta.icon} ${ind}</h2>
-                  <span class="px-2 py-0.5 rounded-full bg-white/20 text-[11px] font-bold">${list.length} 則</span>
+                  <span class="px-2 py-0.5 rounded-full bg-white/20 text-xs font-bold">${list.length} 則</span>
                 </div>
-                <div class="p-3 sm:p-4">${state.viewMode === 'table' ? renderTable(list, meta.btn, q, false) : renderCards(list, meta.btn, q, false)}</div>
+                <div class="p-3 sm:p-4 bg-slate-50/70">${state.viewMode === 'table' ? renderTable(list, meta.btn, q, false) : renderCards(list, meta.btn, q, false)}</div>
               </section>`;
           }
         });
@@ -961,7 +1074,7 @@
       const el = $('unifiedMain');
       el.classList.add(delta > 0 ? 'swipe-left' : 'swipe-right');
       setTimeout(() => {
-        state.periodDays = 1; state.startDate = all[targetIdx]; state.endDate = all[targetIdx]; state.excludedDates = [];
+        state.periodDays = 1; state.startDate = all[targetIdx]; state.endDate = all[targetIdx]; state.excludedDates = []; state.briefsPage = 1;
         render(); el.classList.remove('swipe-left', 'swipe-right'); showToast('已切換至 ' + all[targetIdx]);
       }, 120);
     }
@@ -978,30 +1091,61 @@
     $('btnViewCard').addEventListener('click', () => { state.viewMode = 'card'; render(); });
     $('groupBySelect').addEventListener('change', e => { state.groupBy = e.target.value; render(); });
     $('sortBySelect').addEventListener('change', e => { state.sortBy = e.target.value; render(); });
-    $('countrySelect').addEventListener('change', e => { state.countryFilter = e.target.value; render(); });
-    $('btnWatchlistOnly').addEventListener('click', () => { state.watchlistOnly = !state.watchlistOnly; render(); });
-    $('briefsHeader').addEventListener('click', () => { state.collapseBriefs = !state.collapseBriefs; render(); });
-    $('searchInput').addEventListener('input', e => { state.searchQuery = e.target.value; $('btnClearSearch').classList.toggle('hidden', !state.searchQuery); render(); });
-    $('btnClearSearch').addEventListener('click', () => { state.searchQuery = ''; $('searchInput').value = ''; $('btnClearSearch').classList.add('hidden'); render(); });
+    $('countrySelect').addEventListener('change', e => { state.countryFilter = e.target.value; state.briefsPage = 1; render(); });
+    $('btnWatchlistOnly').addEventListener('click', () => { state.watchlistOnly = !state.watchlistOnly; state.briefsPage = 1; render(); });
+    $('briefsHeader').addEventListener('click', e => {
+      if (e.target.closest('#briefsPageSizeSelect')) return;
+      state.collapseBriefs = !state.collapseBriefs;
+      render();
+    });
+    $('briefsPageSizeSelect').addEventListener('change', e => {
+      e.stopPropagation();
+      state.briefsPageSize = Number(e.target.value);
+      state.briefsPage = 1;
+      render();
+    });
+    $('briefsBody').addEventListener('click', e => {
+      const btn = e.target.closest('.brief-group-toggle');
+      if (!btn) return;
+      const k = btn.dataset.briefGroup;
+      state.collapsedBriefGroups[k] = !state.collapsedBriefGroups[k];
+      render();
+    });
+    $('briefsPager').addEventListener('click', e => {
+      if (e.target.closest('#btnBriefsLoadMore')) {
+        state.briefsPageSize = (Number(state.briefsPageSize) || 10) + 10;
+        render();
+        return;
+      }
+      const pBtn = e.target.closest('.brief-page-btn');
+      if (pBtn && !pBtn.disabled) {
+        state.briefsPage = Number(pBtn.dataset.briefPage) || 1;
+        render();
+        $('briefsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+
+    $('searchInput').addEventListener('input', e => { state.searchQuery = e.target.value; state.briefsPage = 1; $('btnClearSearch').classList.toggle('hidden', !state.searchQuery); render(); });
+    $('btnClearSearch').addEventListener('click', () => { state.searchQuery = ''; state.briefsPage = 1; $('searchInput').value = ''; $('btnClearSearch').classList.add('hidden'); render(); });
     $('btnResetFilters').addEventListener('click', () => {
       state.searchQuery = ''; $('searchInput').value = ''; $('btnClearSearch').classList.add('hidden');
-      state.activeIndustry = 'all'; state.countryFilter = 'all'; state.watchlistOnly = false; render();
+      state.activeIndustry = 'all'; state.countryFilter = 'all'; state.watchlistOnly = false; state.briefsPage = 1; render();
     });
     document.querySelectorAll('.period-btn').forEach(b => b.addEventListener('click', () => {
       state.periodDays = Number(b.dataset.days); state.endDate = TODAY_STR;
-      state.startDate = calcStartDate(TODAY_STR, state.periodDays); state.excludedDates = []; render();
+      state.startDate = calcStartDate(TODAY_STR, state.periodDays); state.excludedDates = []; state.briefsPage = 1; render();
     }));
-    $('startDateInput').addEventListener('change', e => { if (!e.target.value) return; state.periodDays = 0; state.startDate = e.target.value; if (state.startDate > state.endDate) state.endDate = state.startDate; state.excludedDates = []; render(); });
-    $('endDateInput').addEventListener('change', e => { if (!e.target.value) return; state.periodDays = 0; state.endDate = e.target.value; if (state.endDate < state.startDate) state.startDate = state.endDate; state.excludedDates = []; render(); });
+    $('startDateInput').addEventListener('change', e => { if (!e.target.value) return; state.periodDays = 0; state.startDate = e.target.value; if (state.startDate > state.endDate) state.endDate = state.startDate; state.excludedDates = []; state.briefsPage = 1; render(); });
+    $('endDateInput').addEventListener('change', e => { if (!e.target.value) return; state.periodDays = 0; state.endDate = e.target.value; if (state.endDate < state.startDate) state.startDate = state.endDate; state.excludedDates = []; state.briefsPage = 1; render(); });
     $('dateMultiSelectBar').addEventListener('click', e => {
       const btn = e.target.closest('.date-pill'); if (!btn) return;
       const d = btn.dataset.date; const idx = state.excludedDates.indexOf(d);
-      if (idx !== -1) state.excludedDates.splice(idx, 1); else state.excludedDates.push(d); render();
+      if (idx !== -1) state.excludedDates.splice(idx, 1); else state.excludedDates.push(d); state.briefsPage = 1; render();
     });
-    $('btnSelectAllDates').addEventListener('click', () => { state.excludedDates = []; render(); });
+    $('btnSelectAllDates').addEventListener('click', () => { state.excludedDates = []; state.briefsPage = 1; render(); });
     $('btnSwipePrev').addEventListener('click', () => stepDate(-1));
     $('btnSwipeNext').addEventListener('click', () => stepDate(1));
-    $('industryTabs').addEventListener('click', e => { const btn = e.target.closest('.ind-tab'); if (!btn) return; state.activeIndustry = btn.dataset.ind; render(); });
+    $('industryTabs').addEventListener('click', e => { const btn = e.target.closest('.ind-tab'); if (!btn) return; state.activeIndustry = btn.dataset.ind; state.briefsPage = 1; render(); });
     $('unifiedMain').addEventListener('click', e => {
       const star = e.target.closest('.wl-star'); if (star) { toggleWL(star.dataset.wl); return; }
       const tok = e.target.closest('.token-search-btn'); if (tok) { setSearchFromClick(tok.dataset.searchToken); return; }
