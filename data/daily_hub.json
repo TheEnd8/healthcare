@@ -907,6 +907,42 @@
     "date": "2026-12-04",
     "items": [
       {
+        "id": "gd-1Q7ZFEDXPHDNEXzfV4jU8MuFqpLrdGdr9-0",
+        "date": "2026-12-04",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "瑞銀亞太半導體脈動：瑞銀全球技術大會7大關鍵 takeaways",
+        "ticker": "2330.TW",
+        "summary": "🔺 雲端AI需求強勁並延伸至2027至2028年，台積電14A製程推動設備支出增加，資本支出預估維持[[+高檔擴張]]，同時評估德州作為第二個美國據點。",
+        "analysis": "受惠AI晶片與先進製程需求熱絡，台積電與聯發科等台灣半導體供應鏈展望正向，惟部分零組件面臨短線評價過熱與庫存調整。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1Q7ZFEDXPHDNEXzfV4jU8MuFqpLrdGdr9/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1t0yuj_j3eInFky6UCn56vM6WkroP6GZU-0",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 5,
+        "title": "抗體製藥產業：台灣藥柱-抗體藥物群星錄",
+        "ticker": "4743.TW",
+        "summary": "🔺 全球抗體藥物與[[+生物藥]]市場規模增長顯著，台灣生技廠如合一、浩鼎、台康、永昕等在創新靶點、ADC平台及CDMO領域取得重大國際授權與技術突破。",
+        "analysis": "台灣生技產業從早期技術授權轉向高階CDMO與創新藥自主研發，隨著國際大廠專利懸崖與地緣政治轉單效應，整體供應鏈迎來高速收穫期。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1t0yuj_j3eInFky6UCn56vM6WkroP6GZU/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1zbQ6O17LiLK6Tyi8gomPgsIsgbV0HQf5-0",
         "date": "2026-12-04",
         "industry": "科技硬體、AI 與衛星",
