@@ -907,6 +907,24 @@
     "date": "2026-12-04",
     "items": [
       {
+        "id": "gd-1rpEFvy5CRAyWP_8UEyI4ZG1u_bRAbPjT-0",
+        "date": "2026-12-04",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Ulta Beauty",
+        "ticker": "ULTA.O",
+        "summary": "🔺 Ulta Beauty公布3Q26財報，營收年增7.8%至30.8億美元，同店營收成長5.8%超前預期，毛利率達40.5%，受惠供應鏈效率提升與新品帶動，上修[[+FY2026全年度展望]]。",
+        "analysis": "受惠美妝消費需求持穩及會員數擴增，同店來客數轉正且市佔率持續擴張，顯示全通路策略奏效，維持增加持股評等。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1rpEFvy5CRAyWP_8UEyI4ZG1u_bRAbPjT/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1LMXLW1IMEupjJVfhY9WNrN0bRF2wedUH-0",
         "date": "2026-12-04",
         "industry": "科技硬體、AI 與衛星",
