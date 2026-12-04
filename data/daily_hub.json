@@ -907,6 +907,24 @@
     "date": "2026-12-04",
     "items": [
       {
+        "id": "gd-1zbQ6O17LiLK6Tyi8gomPgsIsgbV0HQf5-0",
+        "date": "2026-12-04",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "CN",
+        "importance": 5,
+        "title": "中國AI GPU產業展望：新BIS規定後的機遇與挑戰",
+        "ticker": "688256.SS",
+        "summary": "摩根士丹利指出，受限於美方新 [[-BIS新規]] 與HBM3E短缺，下修2027及2028年中國AI加速器出貨預估；同時看好寒武紀、海光等國產化在地替代趨勢。",
+        "analysis": "儘管面臨美國出口管制及晶圓代工與記憶體瓶頸，中資AI晶片商仍具備長期國產替代商機，惟短期毛利率與獲利預期面臨下修壓力。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1zbQ6O17LiLK6Tyi8gomPgsIsgbV0HQf5/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1gyyNpOiBfpfDSHwgaRGWGGtsFjt3mTkt-0",
         "date": "2026-12-04",
         "industry": "消費、零售與傳產",
