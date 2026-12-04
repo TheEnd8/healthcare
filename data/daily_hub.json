@@ -904,8 +904,142 @@
     ]
   },
   {
+    "date": "2026-12-05",
+    "items": [],
+    "briefs": [
+      {
+        "id": "tgb-Technology_News_Updates_56243-0",
+        "date": "2026-12-05",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "美國議員指控 Nvidia 涉及對中國秘密技術交易，恐增添 [[-地緣監管風險]] 於半導體供應鏈。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56243"
+      },
+      {
+        "id": "tgb-Technology_News_Updates_56242-0",
+        "date": "2026-12-05",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "傳出可靠消息指稱 [[-ECC P-256]] 加密標準遭到破解，恐對全球資安與加密基礎設施帶來重大隱患。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56242"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "items": [
+      {
+        "id": "tg-biopharm_T_110375-5",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "MIRA Pharmaceuticals",
+        "ticker": "MIRA",
+        "summary": "🔺 公布 MIRA-55 良好臨床前穩定性與 [[+GMP製程]] 完成。",
+        "analysis": "為 2027 年 IND 遞交奠定基礎，實質估值爆發仍需等待臨床數據。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110375"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110375-4",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Valion Bio",
+        "ticker": "VBIO",
+        "summary": "🔹 計劃關閉 CDMO 單元以 [[+降低50%開支]]，延長現金流並尋求資產買家。",
+        "analysis": "有效減緩現金消耗並聚焦核心資產，但市場評價仍看資產出售與臨床進展。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110375"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110375-3",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 2,
+        "title": "60 Degrees Pharmaceuticals",
+        "ticker": "SXTP",
+        "summary": "🔹 重組合約解決千萬美元或有里程碑，提升 [[+戰略靈活性]]。",
+        "analysis": "減輕歷史財務負擔，長期價值仍取決於轉型交易是否成功。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110375"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110375-2",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "BriaCell Therapeutics",
+        "ticker": "BCTX",
+        "summary": "🔻 定價 640 萬美元 [[-現金增資]]，充實營運資金但造成股權稀釋。",
+        "analysis": "雖延長營運跑道，長期股價表現仍取決於後續臨床數據里程碑。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110375"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110375-1",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Molecular Partners",
+        "ticker": "MOLN",
+        "summary": "🔹 公布 MP0712 一期試驗數據，未見劑量限制毒性且 [[+安全性良好]]。",
+        "analysis": "早期安全性獲初步驗證，但重大估值躍升仍需等待 2027 年療效訊號。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110375"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110375-0",
+        "date": "2026-12-04",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Alvotech",
+        "ticker": "ALVO",
+        "summary": "🔺 獲FDA批准 JYELEI 生物相似藥，預計 [[+2026Q4]] 正式進入美國市場。",
+        "analysis": "與 Teva 合作持續兌現商業化價值，擴大美國市場組合。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110375"
+          }
+        ]
+      },
       {
         "id": "tg-biopharm_T_110372-2",
         "date": "2026-12-04",
@@ -1268,6 +1402,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "tgb-stockbot_9230-0",
+        "date": "2026-12-04",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "科技巨頭與美方警告 AI 威脅現行加密系統，企業正加速升級 [[-後量子密碼學]] 防禦機制。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9230"
+      },
       {
         "id": "tgb-stockbot_9228-0",
         "date": "2026-12-04",
@@ -9155,134 +9299,6 @@
             "url": "https://www.google.com/url?q=https://www.pharnexcloud.com/zixun/gpjx_392453&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
           }
         ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "updatedAt": "2026-11-12 16:30",
-    "items": [
-      {
-        "id": "2026-11-12-0-525",
-        "date": "2026/11/12–16",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "PMDA｜TAK-921 先驅審查 / 醣聯 SPD8 送件",
-        "ticker": "PMDA",
-        "summary": "武田 arcotatug tavatecan 獲 SAKIGAKE 指定（）；台灣醣聯攜手日本三菱就骨質疏鬆藥 SPD8 向 PMDA 送件申請藥證，最快 2027 年底獲准（）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Takeda",
-            "url": "https://www.google.com/url?q=https://www.takeda.com/jp/newsroom/local-newsreleases/2026/takeda-arcotatug-tavatecan-sakigake-designation-en/&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-12-1-262",
-        "date": "2026/11/12–11/13 公布 Q3 財報（在手現金 2.249 億美元可支撐營運至 2028 Q2，BH-30643 預期 2027 Q1 啟動關鍵 SOLARA-2 試驗）；2026/11/10 於 Guggenheim 大會闡述大環抗癌策略。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備充沛。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-2-53",
-        "date": "2026/11/12–11/13 公布 Q3 財報（在手現金 2.249 億美元可支撐營運至 2028 Q2，BH-30643 預期 2027 Q1 啟動關鍵 SOLARA-2 試驗）；2026/11/10 於 Guggenheim 大會闡述大環抗癌策略。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備充沛。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-3-212",
-        "date": "2026/11/12–11/13 公布 Q3 財報（每股虧損收斂、研發投入推升單季淨損至 2,400 萬美元）；2026/11/10 於 Guggenheim 生醫創新大會闡述大環化學抗癌策略與主力 EGFR 抑制劑 BH-30643 臨床路徑。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-4-434",
-        "date": "2026/11/12–11/13 公布 Q3 財報（每股虧損收斂、研發投入推升單季淨損至 2,400 萬美元）；2026/11/10 於 Guggenheim 生醫創新大會闡述大環化學抗癌策略與主力 EGFR 抑制劑 BH-30643 臨床路徑。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-5-336",
-        "date": "2026/11/12–11/13 公布 Q3 財報（每股虧損收斂、研發投入推升單季淨損至 2,400 萬美元）；2026/11/10 於 Guggenheim 生醫創新大會闡述大環化學抗癌策略與主力 EGFR 抑制劑 BH-30643 臨床路徑。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-6-926",
-        "date": "2026/11/12–11/13 公布 Q3 財報（每股虧損收斂、研發投入推升單季淨損至 2,400 萬美元）；2026/11/10 於 Guggenheim 生醫創新大會闡述大環化學抗癌策略與主力 EGFR 抑制劑 BH-30643 臨床路徑。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-7-484",
-        "date": "2026/11/12–11/13 公布 Q3 財報（每股虧損收斂、研發投入推升單季淨損至 2,400 萬美元）；2026/11/10 於 Guggenheim 生醫創新大會闡述大環化學抗癌策略與主力 EGFR 抑制劑 BH-30643 臨床路徑。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-12-8-870",
-        "date": "2026/11/12 公布 Q3 財報（單季淨損擴大至 2,400 萬美元，持續投入研發）；2026/11/10 於 Guggenheim 生醫創新大會闡述大環化學抗癌策略與主力 EGFR 抑制劑 BH-30643 臨床進展。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BLSM BlossomHill",
-        "ticker": "BLSM",
-        "summary": "BH-30643 臨床推進與法規路徑明確，現金儲備支撐後續研發。",
-        "analysis": "",
-        "links": []
       }
     ]
   }
