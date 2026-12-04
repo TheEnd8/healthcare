@@ -907,6 +907,24 @@
     "date": "2026-12-04",
     "items": [
       {
+        "id": "gd-1LMXLW1IMEupjJVfhY9WNrN0bRF2wedUH-0",
+        "date": "2026-12-04",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "世芯 (3661.TW)",
+        "ticker": "3661.TW",
+        "summary": "🔺 高盛首度覆蓋世芯給予[[+買進]]評等，12個月目標價【5,774元】，潛在漲幅約47%，受惠ASIC turnkey解決方案、新美系雲端客戶加入及N3/N2先進節點升級。",
+        "analysis": "世芯為領先的ASIC與矽智財供應商，隨先進封裝與客製化運算需求擴增，2026至2028年獲利維持強勁成長動能。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1LMXLW1IMEupjJVfhY9WNrN0bRF2wedUH/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1Q7ZFEDXPHDNEXzfV4jU8MuFqpLrdGdr9-0",
         "date": "2026-12-04",
         "industry": "科技硬體、AI 與衛星",
@@ -1219,7 +1237,6 @@
           }
         ]
       },
-     
       {
         "id": "tg-biopharm_T_110363-7",
         "date": "2026-12-03",
