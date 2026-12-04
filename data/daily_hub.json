@@ -907,6 +907,24 @@
     "date": "2026-12-04",
     "items": [
       {
+        "id": "gd-1P6dzFH8VKyRowJye_I3kbC_OSBjPAHP5-0",
+        "date": "2026-12-04",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "新興航運",
+        "ticker": "2605.TW",
+        "summary": "🔺 新興公布前三季營收【42.89億元】年增【41.8%】，稅後淨利【28.36億元】，EPS【4.85元】；11月完成購入三艘油輪交船並採售後光船租回，總購置價款【1.23億美元】以強化營運現金流穩定性。",
+        "analysis": "航運本業受惠散裝及VLCC運價高檔支撐獲利表現，且財務體質健全淨負債比低。儘管2027年散裝與油輪供給增速可能超越需求成長，運價將逐漸回歸正常化，公司長約與現貨比重配置得宜，維持穩定股利政策。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1P6dzFH8VKyRowJye_I3kbC_OSBjPAHP5/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1sa-_HO8AfGs5a5uvjIfZU2NQOeA4dfJ8-0",
         "date": "2026-12-04",
         "industry": "科技硬體、AI 與衛星",
