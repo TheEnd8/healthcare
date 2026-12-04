@@ -14,7 +14,6 @@ const CFG = {
   ALLOWED_BIO_TYPES: ['公司動態', '藥監機關', '重大政策'],
   ALLOWED_COUNTRIES: ['TW', 'US', 'EU', 'CN', 'JP', 'GL'],
 
-  // shortName 用於縮短網頁與連結顯示名稱，維持原連結可連
   CHANNELS: [
     { id: 'biopharm_T',                       shortName: 'BioPharm',  label: '生技快訊',   mode: 'biotech_multimodal', defaultTag: '#生技醫療', defaultIndustry: '生醫產業' },
     { id: 'worldnews',                        shortName: 'WorldNews', label: '總經快訊',   mode: 'macro_filtered',     defaultTag: '#總體經濟', defaultIndustry: '總體經濟與美台股' },
@@ -62,19 +61,14 @@ function getOrCreateDayBucket(daysArray, dateStr) {
   return bucket;
 }
 
-/**
- * 程式級強制淨化 Hashtags：移除 '.'、'、'、','、'-'、'/'、空白等會導致 Telegram 標籤斷裂的字元
- */
 function sanitizeHashtags(rawTags, fallbackTag) {
   const list = Array.isArray(rawTags) ? rawTags : [];
   const seen = new Set();
   const result = [];
 
   for (const item of list) {
-    // 若單一標籤內含頓號、逗號、斜線或空白，先拆開處理
     const tokens = String(item || '').split(/[、,，\/\\\s]+/);
     for (const tok of tokens) {
-      // 僅保留中文字、英文字母、數字與底線（移除 . - & 括號等）
       const clean = tok
         .replace(/^#+/, '')
         .replace(/[^A-Za-z0-9_\u4e00-\u9fff]/g, '')
@@ -95,9 +89,6 @@ function sanitizeHashtags(rawTags, fallbackTag) {
   return result.slice(0, 6);
 }
 
-/**
- * 確保每則網頁訊息最多只有 1 個 [[+...]] 或 [[-...]] 紅綠粗體標記
- */
 function enforceSingleHighlight(summaryText, analysisText = '') {
   let used = false;
   const replacer = (match, inner) => {
@@ -144,7 +135,7 @@ async function main() {
       }
 
       if (analysis.skip === true) {
-        console.log(`⏭️ [${ch.shortName}] 略過非核心訊息：${post.id}`);
+        console.log(`⏭️ [${ch.shortName}] 略過非核心／純股價漲跌訊息：${post.id}`);
       } else {
         const finalTags = sanitizeHashtags(analysis.hashtags, ch.defaultTag);
         const tgBody = String(analysis.telegram_summary || '').trim();
@@ -162,29 +153,29 @@ async function main() {
         const itemDate = toTaipeiDateStr(post.time);
         const dayBucket = getOrCreateDayBucket(dailyHub, itemDate);
 
-        if (ch.mode === 'biotech_multimodal' && analysis.hub_item) {
-          // 規則：單則貼文或單張圖涵蓋多家公司，網頁端統一並列於「同一列」，每家公司限縮在一行
-          const it = analysis.hub_item;
-          if (it.title || it.summary) {
-            const entryId = `tg-${post.id.replace(/[^a-zA-Z0-9_-]/g, '_')}`;
-            if (!dayBucket.items.some((x) => x.id === entryId)) {
-              const hl = enforceSingleHighlight(it.summary, it.analysis);
-              dayBucket.items.unshift({
-                id: entryId,
-                date: itemDate,
-                industry: '生醫產業',
-                bioType: CFG.ALLOWED_BIO_TYPES.includes(it.bioType) ? it.bioType : '公司動態',
-                country: CFG.ALLOWED_COUNTRIES.includes(it.country) ? it.country : 'US',
-                importance: Math.min(5, Math.max(1, Number(it.importance) || 4)),
-                title: String(it.title || '').trim(),
-                ticker: String(it.ticker || '—').trim() || '—',
-                summary: hl.summary,
-                analysis: hl.analysis,
-                links: [{ label: ch.shortName, url: post.url }]
-              });
-              addedItemsCount++;
-            }
-          }
+        if (ch.mode === 'biotech_multimodal' && Array.isArray(analysis.hub_items)) {
+          // 不同公司各自獨立列式，搭配 index.html v6.4（不依同 URL 合併），確保每家公司清楚呈現
+          analysis.hub_items.forEach((it, idx) => {
+            if (!it || (!it.title && !it.summary)) return;
+            const entryId = `tg-${post.id.replace(/[^a-zA-Z0-9_-]/g, '_')}-${idx}`;
+            if (dayBucket.items.some((x) => x.id === entryId)) return;
+
+            const hl = enforceSingleHighlight(it.summary, it.analysis);
+            dayBucket.items.unshift({
+              id: entryId,
+              date: itemDate,
+              industry: '生醫產業',
+              bioType: CFG.ALLOWED_BIO_TYPES.includes(it.bioType) ? it.bioType : '公司動態',
+              country: CFG.ALLOWED_COUNTRIES.includes(it.country) ? it.country : 'US',
+              importance: Math.min(5, Math.max(1, Number(it.importance) || 4)),
+              title: String(it.title || '').trim(),
+              ticker: String(it.ticker || '—').trim() || '—',
+              summary: hl.summary,
+              analysis: hl.analysis,
+              links: [{ label: ch.shortName, url: post.url }]
+            });
+            addedItemsCount++;
+          });
         } else if (Array.isArray(analysis.hub_briefs)) {
           analysis.hub_briefs.forEach((b, idx) => {
             if (!b || !b.text) return;
@@ -234,42 +225,42 @@ async function analyzeWithGemini(post, ch) {
 
   const prompt = isBiotech
     ? `
-你是專精全球生技醫藥產業的投資分析師。請同時讀取以下 Telegram (@${ch.id}) 的「完整文字」與「所有附圖（表格、臨床數據圖、FDA／催化劑清單截圖）」，嚴格以 JSON 格式回傳繁體中文結果。
+你是專精全球生技醫藥產業的投資分析師。請同時讀取以下 Telegram (@${ch.id}) 的「完整文字」與「所有附圖」，嚴格以 JSON 格式回傳繁體中文結果。
 
-【嚴格規則】
-1. 絕對不查詢即時股價，且略過無實質基本面／臨床／法規意義的純單日股價漲跌異動清單（若整則僅為無基本面原因的股價漲跌列表，回傳 {"skip": true}）。
-2. 若單則貼文或單張圖片涵蓋多家公司，**Telegram 與網頁端均必須合併列在同一則／同一列**（不可拆成多列），且每家公司的摘要與分析文字各限縮在「單行」內（以 \\n 分行）。
-3. 去除無意義與無助閱讀理解的贅字，精煉直指重點。
+【嚴格略過規則（務必優先判斷）】
+1. **純股價漲跌表一律略過**：若貼文或附圖僅列出多家公司的「股價漲跌幅、收盤價、成交量或盤前盤後異動排行（如 Top Gainers / Losers）」，而**沒有明確說明漲跌的臨床、法規或基本面原因**，一律直接回傳 {"skip": true}，不要硬編分析。
+2. 絕對不查詢即時股價；去除無意義贅字。
 
 【Telegram 極簡摘要規範】
-- "hashtags"：3~5 個純文字標籤（必含 #生技醫療），嚴禁包含「.」、「、」、「-」、「/」或空白（例如用 #VRTX、#6446TW）。
-- "telegram_summary"：**禁止使用 1. 2. 3. 數字編號**，不加開頭標題、分隔線或 HTML/Markdown 語法。
-  - 每家公司／每點限 1 行（每點 30 字內，總字數壓在 150 字內）。
-  - 開頭一律用正負向符號：🔺（正向利多）、🔻（負向利空）、🔹（中性觀察）。
-  - 關鍵數據或結論用中式括號【】包覆。
+- "hashtags"：3~5 個純文字標籤（必含 #生技醫療），嚴禁包含「.」、「、」、「-」、「/」或空白（例如 #VRTX、#6446TW）。
+- "telegram_summary"：將貼文與附圖中的各家公司合併於同一則推播，**禁止使用 1. 2. 3. 數字編號**，不加標題或分隔線。
+  - 每家公司限 1 行（30 字內），總字數壓在 150 字內。
+  - 開頭一律用正負向符號：🔺（正向利多）、🔻（負向利空）、🔹（中性觀察），關鍵數據用【】包覆。
 
-【Info Hub 網頁資料規範（單一物件 hub_item）】
-- "hub_item"：整則貼文合併為「單一物件」：
-  - "title"：主要公司名稱（若多家公司則以「 / 」並列或寫「生技催化劑彙整（X家）」）。
-  - "ticker"：股票代號，多家公司以「 / 」分隔（如 VRTX / COGT，無則填 —）。
-  - "summary"：摘要限 150 字內；多家公司時每家公司各佔 1 行（以 \\n 分隔，開頭用 🔺/🔻/🔹）。
-  - "analysis"：短評限 150 字內；多家公司時每家公司各佔 1 行（以 \\n 分隔）。
-  - **關鍵字上色上限**：整則訊息（summary 與 analysis 合計）**最多只標示 1 個**最關鍵詞彙，正向用 [[+關鍵字]]，負向用 [[-關鍵字]]。
+【Info Hub 網頁資料規範（不同公司分開列式）】
+- "hub_items"：將每家不同公司拆成獨立物件放進陣列，確保每家公司都有自己的名稱與股票代號：
+  - "title"：該公司名稱。
+  - "ticker"：該公司股票代號（無則填 —）。
+  - "summary"：精簡至 150 字內（開頭用 🔺/🔻/🔹）。
+  - "analysis"：短評精簡至 150 字內。
+  - **關鍵字上色上限**：每家公司（summary 與 analysis 合計）**最多只標示 1 個**最關鍵詞彙，正向用 [[+關鍵字]]，負向用 [[-關鍵字]]。
 
 【JSON 輸出結構】
 {
   "skip": false,
   "hashtags": ["#生技醫療", "#新藥臨床", "#VRTX"],
   "telegram_summary": "🔺 Vertex (VRTX) 三期試驗【達標】，預計【2027Q1】遞交 NDA。\\n🔻 某生技二期【未達標】，後續開發受阻。",
-  "hub_item": {
-    "title": "Vertex / 某生技",
-    "ticker": "VRTX / XXXX",
-    "bioType": "公司動態 或 藥監機關 或 重大政策",
-    "country": "US / TW / EU / CN / JP / GL 擇一",
-    "importance": 4,
-    "summary": "🔺 Vertex (VRTX)：三期試驗[[+主要終點達標]]，預計 2027Q1 遞交 NDA。\\n🔻 某生技 (XXXX)：二期試驗未達標，暫停後續收案。",
-    "analysis": "Vertex 商業化能見度大幅提升，鞏固管線護城河。\\n某生技核心資產失利，短線估值面臨下修。"
-  }
+  "hub_items": [
+    {
+      "title": "Vertex",
+      "ticker": "VRTX",
+      "bioType": "公司動態",
+      "country": "US",
+      "importance": 4,
+      "summary": "🔺 三期試驗[[+主要終點達標]]，預計 2027Q1 遞交 NDA。",
+      "analysis": "商業化能見度大幅提升，鞏固管線護城河。"
+    }
+  ]
 }
 
 【貼文原始文字】
@@ -280,12 +271,12 @@ ${post.text || '(此貼文無文字，請完全依據附圖內容解析)'}
 
 【嚴格篩選規則】
 - 僅保留影響「總體經濟、能源／大宗商品、科技供應鏈、關鍵企業財報或重大併購」的新聞。
-- **取消地緣政治**：凡屬戰爭、軍事衝突、外交政治爭議、地方社會新聞、娛樂或廣告，一律直接回傳 {"skip": true}。
+- **取消地緣政治**：凡屬戰爭、軍事衝突、外交政治爭議、純股價漲跌排行（無原因）、地方社會新聞、娛樂或廣告，一律直接回傳 {"skip": true}。
 - 去除贅字，精簡直指核心影響。
 
 【Telegram 極簡摘要規範】
 - "hashtags"：3~5 個純文字標籤（必含 ${ch.defaultTag}），嚴禁包含「.」、「、」、「-」、「/」或空白。
-- "telegram_summary"：1~4 點（每點 30 字內，總字數 150 字內），**禁止使用 1. 2. 3. 數字編號**，不加開頭標題、分隔線或 HTML/Markdown 語法。
+- "telegram_summary"：1~4 點（每點 30 字內，總字數 150 字內），**禁止使用 1. 2. 3. 數字編號**，不加標題或分隔線。
   - 開頭一律用 🔺（利多）、🔻（利空）、🔹（中性觀察），關鍵數據用【】包覆。
 
 【Info Hub 網頁資料規範】
