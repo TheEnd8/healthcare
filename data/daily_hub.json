@@ -1161,6 +1161,76 @@
     ],
     "briefs": [
       {
+        "id": "tgb-stockbot_9233-0",
+        "date": "2026-12-05",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "SPX",
+        "text": "標普 500 指數隱含波動率經歷歷史性回落，市場震盪幅度顯著收斂 [[+金融市場]]。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9233"
+      },
+      {
+        "id": "tgb-stockbot_9232-0",
+        "date": "2026-12-05",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國十一月 ISM 服務業 PMI 升至 [[+55.8]]，新訂單動能強勁且價格壓力趨緩。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9232"
+      },
+      {
+        "id": "tgb-Science_News_Facts_Updates_daily_56838-0",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示人類醫師結合 [[+AI]] 輔助可提升乳癌篩檢準確度，但獨立 AI 的高偽陽性問題仍待克服。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56838"
+      },
+      {
+        "id": "tgb-Science_News_Facts_Updates_daily_56837-0",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "country": "EU",
+        "ticker": "—",
+        "text": "人工智慧工具在英國篩查試驗中，成功運用低劑量斷層掃描精準檢出無症狀腎臟癌，展現 [[+醫療AI]] 的重大突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56837"
+      },
+      {
+        "id": "tgb-Technology_News_Updates_56253-0",
+        "date": "2026-12-05",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "加州新法規擬要求使用 AI 聊天機器人的企業，必須在 [[-15]] 分鐘內提供真人客服支援，恐增添相關科技應用成本。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56253"
+      },
+      {
+        "id": "tgb-Technology_News_Updates_56250-0",
+        "date": "2026-12-05",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "傳出 OpenAI 營收成長速度出現停滯現象，旗艦模型表現不如預期恐對 [[-人工智慧]] 相關投資熱度造成負面影響。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56250"
+      },
+      {
+        "id": "tgb-worldnews_79591-0",
+        "date": "2026-12-05",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "V",
+        "text": "駭客利用AI發動低成本網路攻擊竊取大量信用卡與CVV碼，恐對金融支付系統造成 [[-資安威脅]]。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79591"
+      },
+      {
         "id": "tgb-Science_News_Facts_Updates_daily_56836-0",
         "date": "2026-12-05",
         "industry": "生醫產業",
