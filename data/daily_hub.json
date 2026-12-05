@@ -905,8 +905,281 @@
   },
   {
     "date": "2026-12-05",
-    "items": [],
+    "items": [
+      {
+        "id": "tg-biopharm_T_110379-7",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Jazz Pharmaceuticals plc",
+        "ticker": "JAZZ",
+        "summary": "🔺 JZP6979 罕見癲癇新藥 [[+將於醫學會發表初期數據]]。",
+        "analysis": "專注於難治型罕見癲癇領域，初探安全性與藥效數據。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-6",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 2,
+        "title": "Dare Bioscience Inc.",
+        "ticker": "DARE",
+        "summary": "🔺 DARE-PTB1 預防早產新藥 [[+獲FDA清關IND]]，將正式展開一期試驗。",
+        "analysis": "女性健康管線持續推進，進入臨床開發階段。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-5",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Eupraxia Pharmaceuticals Inc.",
+        "ticker": "EPRX",
+        "summary": "🔺 EP-104GI 二期b臨床試驗 [[+達成目標收案人數]]，期中分析按計畫進行。",
+        "analysis": "嗜酸性食道炎新劑型療法推進順利，關註後續期中數據表現。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-4",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Teva Pharmaceutical Industries Limited",
+        "ticker": "TEVA",
+        "summary": "🔺 合作夥伴 Alvotech 之 AVT05 [[+獲FDA批准]] 作為 Simponi Aria 生物相似藥。",
+        "analysis": "豐富 Teva 的自體免疫疾病產品線，增添營收動能。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-3",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Bright Minds Biosciences Inc.",
+        "ticker": "DRUG",
+        "summary": "🔻 BMB-101 收到 [[-FDA部分臨床暫停]]，因毒理與藥動學數據不足影響兒科收案。",
+        "analysis": "公司需針對毒理疑慮補充數據，短期臨床推進時程面臨不確定性。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-2",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Alvotech",
+        "ticker": "ALVO",
+        "summary": "🔺 AVT03 獲 [[+FDA批准]] 作為 Xgeva 生物相似藥。",
+        "analysis": "擴大公司在腫瘤與免疫學領域的生物相似藥產品組合。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-1",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Biogen Inc.",
+        "ticker": "BIIB",
+        "summary": "🔺 與 Stoke 合作之 zorevunersen 三期完成收案，[[+預計2027下半年遞交NDA]]。",
+        "analysis": "長期追蹤數據展現持久療效與認知改善，商業化前景看好。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110379-0",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Xenon Pharmaceuticals Inc.",
+        "ticker": "XENE",
+        "summary": "🔺 三期試驗結果顯示 azetukalner 達標，[[+發作頻率顯著減少]] 達 53.2%。",
+        "analysis": "療效與安全性數據具競爭力，有助鞏固其在癲癇治療領域的市場地位。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110379"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110378-5",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "NeOnc Technologies",
+        "ticker": "NTHI",
+        "summary": "🔺 獲以色列衛生部核准開展中樞神經癌一二期試驗，[[+擴大國際臨床佈局]]。",
+        "analysis": "提升試驗執行能力，後續隨機加速核准試驗及療效數據為核心觀察指標。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110378"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110378-4",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Annovis Bio",
+        "ticker": "ANVS",
+        "summary": "🔺 帕金森氏症三期數據顯示顯著改善認知，次群體分析[[+具備生物標記物佐證]]。",
+        "analysis": "亞群分析結果具潛力，後續需取得 FDA 一致意見並推動專屬確證性試驗。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110378"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110378-3",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Verrica Pharmaceuticals",
+        "ticker": "VRCA",
+        "summary": "🔺 YCANTH 治療尋常疣之三期試驗完成患者入組，[[+頂形數據預計2027年公布]]。",
+        "analysis": "標的市場規模龐大，後續臨床療效與適應症擴展將決定長期商業潛力。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110378"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110378-2",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Valion Bio",
+        "ticker": "VBIO",
+        "summary": "🔻 擬停用 CDMO 部門以減少 50% 年營運支出，旨在[[-延長現金流儲備]]。",
+        "analysis": "此重組有效降低現金消耗並聚焦核心資產，股價表現將取決於資產出售與臨床進展。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110378"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110378-1",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Biodexa Pharmaceuticals",
+        "ticker": "BDRX",
+        "summary": "🔺 eRapa 三期試驗完成 112 例患者入組，預計[[+2027年進行療效分析]]。",
+        "analysis": "加速臨床時程為主要價值催化劑，MTX240 則提供額外管線選擇性。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110378"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110378-0",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Alvotech",
+        "ticker": "ALVO",
+        "summary": "🔺 獲 FDA 核准三款生物相似藥，包含 AVT05 及 AVT03，大幅[[+擴展美國商業版圖]]。",
+        "analysis": "合作夥伴將負責獨家商業化，市場焦點轉向上市執行力與銷售滲透率。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110378"
+          }
+        ]
+      }
+    ],
     "briefs": [
+      {
+        "id": "tgb-Science_News_Facts_Updates_daily_56836-0",
+        "date": "2026-12-05",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家發現新型爬蟲類蛋白質，能將登革熱病毒複製能力抑制達一萬倍，開啟 [[+生醫產業]] 新的抗病毒藥物開發方向。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56836"
+      },
+      {
+        "id": "tgb-Technology_News_Updates_56248-0",
+        "date": "2026-12-05",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "YouTube 擬對平台上的 [[-人工智慧音樂]] 取消營利資格，並推出偵測聲音深度偽造的新工具以維護版權與內容安全。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56248"
+      },
       {
         "id": "tgb-Technology_News_Updates_56243-0",
         "date": "2026-12-05",
