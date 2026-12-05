@@ -904,6 +904,32 @@
     ]
   },
   {
+    "date": "2026-12-06",
+    "items": [],
+    "briefs": [
+      {
+        "id": "tgb-Science_News_Facts_Updates_daily_56844-0",
+        "date": "2026-12-06",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "—",
+        "text": "HER2陽性乳癌腦膜轉移二期臨床試驗中位生存期達 [[+36.2個月]]，較傳統療法大幅躍升。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56844"
+      },
+      {
+        "id": "tgb-Technology_News_Updates_56261-0",
+        "date": "2026-12-06",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "輝達執行長指出美國政府曾要求中國晶片銷售額的 [[-50%]] 分成，凸顯出口管制壓力。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56261"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "items": [
       {
@@ -1160,6 +1186,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "tgb-stockbot_9234-0",
+        "date": "2026-12-05",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "比特幣跌破平均購買成本至 [[-50,039美元]]，未實現虧損為四年來首見。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9234"
+      },
       {
         "id": "tgb-stockbot_9233-0",
         "date": "2026-12-05",
@@ -9580,66 +9616,6 @@
           {
             "label": "TradingView",
             "url": "https://www.google.com/url?q=https://tw.tradingview.com/news/prnewswire:39a460e0512e7:0/&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "updatedAt": "2026-11-13 16:30",
-    "items": [
-      {
-        "id": "2026-11-13-0-79",
-        "date": "2026/11/13",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 5,
-        "title": "EMA｜EMA CHMP會議推薦七款新藥與多項適應症擴展",
-        "ticker": "EMA",
-        "summary": "歐洲藥品管理局(EMA)的人用藥品委員會(CHMP)於11月9日至12日的會議中，推薦七款新藥獲得上市許可，包括用於非小細胞肺癌的Aumseqa (aumolertinib)和Zybrivo (sintilimab)，以及用於高血壓的Baxfendy (baxdrostat)。此外，還推薦了兩款生物相似性胰島素和兩款學名藥，並對11種現有藥物的治療適應症擴展給予正面意見。",
-        "analysis": "EMA的積極推薦預示著歐洲市場將迎來多種新藥和治療方案，有助於滿足未被滿足的醫療需求，並為相關製藥公司帶來新的增長機會。",
-        "links": [
-          {
-            "label": "European Medicines Agency",
-            "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-13-1-782",
-        "date": "2026/11/13",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜11 月 CHMP 7 項新藥推薦清單",
-        "ticker": "EMA",
-        "summary": "正面推薦 Aumseqa（aumolertinib，NSCLC）、Baxfendy（baxdrostat，高血壓）、Zybrivo（sintilimab）及 2 款胰島素生物相似藥等共 7 款藥物。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "EMA 會議亮點",
-            "url": "https://www.google.com/url?q=https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-13-2-909",
-        "date": "2026/11/13",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NMPA｜信諾維、禮來、恆瑞 3 款創新藥",
-        "ticker": "LLY",
-        "summary": "NMPA 單日核准 3 款重磅創新藥上市，亞洲創新藥審評效率持續領跑。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "摩熵醫藥",
-            "url": "https://www.google.com/url?q=https://www.pharnexcloud.com/zixun/gpjx_392453&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
           }
         ]
       }
