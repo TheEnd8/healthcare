@@ -908,6 +908,46 @@
     "items": [],
     "briefs": [
       {
+        "id": "tgb-stockbot_9236-0",
+        "date": "2026-12-06",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國科技產業獲利利潤率創下 [[+23.5%]] 的歷史新高紀錄，顯示 AI 革命正顯著推升整體產業獲利能力。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9236"
+      },
+      {
+        "id": "tgb-stockbot_9235-0",
+        "date": "2026-12-06",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "德意志銀行研究顯示 AI 進入第五年關鍵轉折期，歷史經驗表明市場將更加關注融資與信貸風險，[[-人工智慧]]板塊的選股難度將顯著提升。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9235"
+      },
+      {
+        "id": "tgb-Science_News_Facts_Updates_daily_56847-0",
+        "date": "2026-12-06",
+        "industry": "消費、零售與傳產",
+        "country": "GL",
+        "ticker": "—",
+        "text": "鋸末製成的可回收板材抗彎測試表現媲美 PVC，具備 [[+取代傳統塑膠建材]] 的發展潛力。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56847"
+      },
+      {
+        "id": "tgb-Science_News_Facts_Updates_daily_56846-0",
+        "date": "2026-12-06",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "—",
+        "text": "研究發現永久化學物質 PFOA 與 PFOS 顯著增加罹患侵襲性 [[-乳癌]] 的風險。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56846"
+      },
+      {
         "id": "tgb-Science_News_Facts_Updates_daily_56844-0",
         "date": "2026-12-06",
         "industry": "生醫產業",
