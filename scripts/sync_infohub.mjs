@@ -4,22 +4,29 @@ import path from 'node:path';
 const CFG = {
   GEMINI_MODEL: 'gemini-2.5-flash',
   FETCH_LIMIT: 5,
+  RSS_FETCH_LIMIT: 8,
   TG_MAX_LEN: 3800,
   DAILY_HUB_FILE: 'data/daily_hub.json',
   PROCESSED_FILE: 'data/processed_tg_ids.json',
   MAX_DAYS_KEPT: 60,
-  MAX_PROCESSED_IDS: 600,
+  MAX_PROCESSED_IDS: 800,
 
   ALLOWED_INDUSTRIES: ['生醫產業', '總體經濟與美台股', '科技硬體、AI 與衛星', '消費、零售與傳產'],
   ALLOWED_BIO_TYPES: ['公司動態', '藥監機關', '重大政策'],
   ALLOWED_COUNTRIES: ['TW', 'US', 'EU', 'CN', 'JP', 'GL'],
 
+  // Telegram 公開頻道清單
   CHANNELS: [
     { id: 'biopharm_T',                       shortName: 'BioPharm',  label: '生技快訊',   mode: 'biotech_multimodal', defaultTag: '#生技醫療', defaultIndustry: '生醫產業' },
     { id: 'worldnews',                        shortName: 'WorldNews', label: '總經快訊',   mode: 'macro_filtered',     defaultTag: '#總體經濟', defaultIndustry: '總體經濟與美台股' },
     { id: 'Technology_News_Updates',          shortName: 'TechNews',  label: '科技供應鏈', mode: 'macro_filtered',     defaultTag: '#科技產業', defaultIndustry: '科技硬體、AI 與衛星' },
     { id: 'Science_News_Facts_Updates_daily', shortName: 'SciNews',   label: '前沿科學',   mode: 'macro_filtered',     defaultTag: '#科學技術', defaultIndustry: '科技硬體、AI 與衛星' },
     { id: 'stockbot',                         shortName: 'StockBot',  label: '市場快訊',   mode: 'macro_filtered',     defaultTag: '#金融市場', defaultIndustry: '總體經濟與美台股' }
+  ],
+
+  // 追蹤網站清單（透過 RSS 抓取最新文章，日後可直接在此擴充）
+  RSS_FEEDS: [
+    { id: 'technews_tw', shortName: '科技新報', label: '科技新報', url: 'https://technews.tw/feed/', mode: 'macro_filtered', defaultTag: '#科技產業', defaultIndustry: '科技硬體、AI 與衛星' }
   ]
 };
 
@@ -29,8 +36,8 @@ const TG_CHAT_ID     = process.env.TG_CHAT_ID;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-function toTaipeiDateStr(isoStr) {
-  const d = isoStr ? new Date(isoStr) : new Date();
+function toTaipeiDateStr(dateInput) {
+  const d = dateInput ? new Date(dateInput) : new Date();
   const valid = Number.isNaN(d.getTime()) ? new Date() : d;
   return new Date(valid.getTime() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 }
@@ -104,6 +111,95 @@ function enforceSingleHighlight(summaryText, analysisText = '') {
   return { summary: cleanSummary, analysis: cleanAnalysis };
 }
 
+async function processSourcePosts(source, posts, dailyHub, processedIds, processedSet) {
+  let addedItems = 0;
+  let addedBriefs = 0;
+  let processedUpdated = false;
+
+  const newPosts = posts.filter((p) => !processedSet.has(p.id));
+  if (newPosts.length === 0) return { addedItems, addedBriefs, processedUpdated };
+
+  for (const post of newPosts) {
+    console.log(`🔍 [${source.shortName}] 分析：${post.id} (附圖數：${post.images.length})`);
+    const analysis = await analyzeWithGemini(post, source);
+
+    if (!analysis) {
+      console.warn(`⚠️ 分析失敗，保留下次重試：${post.id}`);
+      continue;
+    }
+
+    if (analysis.skip === true) {
+      console.log(`⏭️ [${source.shortName}] 略過非核心／純股價漲跌訊息：${post.id}`);
+    } else {
+      const finalTags = sanitizeHashtags(analysis.hashtags, source.defaultTag);
+      const tgBody = String(analysis.telegram_summary || '').trim();
+
+      // 1. 極簡推播至 Telegram Channel
+      if (TG_BOT_TOKEN && TG_CHAT_ID && tgBody) {
+        await sendMinimalTelegramCard({
+          sourceUrl: post.url,
+          bodyText: tgBody,
+          hashtags: finalTags
+        });
+      }
+
+      // 2. 寫入 daily_hub.json 對應日期
+      const itemDate = toTaipeiDateStr(post.time);
+      const dayBucket = getOrCreateDayBucket(dailyHub, itemDate);
+
+      if (source.mode === 'biotech_multimodal' && Array.isArray(analysis.hub_items)) {
+        analysis.hub_items.forEach((it, idx) => {
+          if (!it || (!it.title && !it.summary)) return;
+          const entryId = `tg-${post.id.replace(/[^a-zA-Z0-9_-]/g, '_')}-${idx}`;
+          if (dayBucket.items.some((x) => x.id === entryId)) return;
+
+          const hl = enforceSingleHighlight(it.summary, it.analysis);
+          dayBucket.items.unshift({
+            id: entryId,
+            date: itemDate,
+            industry: '生醫產業',
+            bioType: CFG.ALLOWED_BIO_TYPES.includes(it.bioType) ? it.bioType : '公司動態',
+            country: CFG.ALLOWED_COUNTRIES.includes(it.country) ? it.country : 'US',
+            importance: Math.min(5, Math.max(1, Number(it.importance) || 4)),
+            title: String(it.title || '').trim(),
+            ticker: String(it.ticker || '—').trim() || '—',
+            summary: hl.summary,
+            analysis: hl.analysis,
+            links: [{ label: source.shortName, url: post.url }]
+          });
+          addedItems++;
+        });
+      } else if (Array.isArray(analysis.hub_briefs)) {
+        analysis.hub_briefs.forEach((b, idx) => {
+          if (!b || !b.text) return;
+          const entryId = `br-${post.id.replace(/[^a-zA-Z0-9_-]/g, '_').slice(-40)}-${idx}`;
+          if (dayBucket.briefs.some((x) => x.id === entryId)) return;
+
+          const hl = enforceSingleHighlight(b.text);
+          dayBucket.briefs.unshift({
+            id: entryId,
+            date: itemDate,
+            industry: CFG.ALLOWED_INDUSTRIES.includes(b.industry) ? b.industry : source.defaultIndustry,
+            country: CFG.ALLOWED_COUNTRIES.includes(b.country) ? b.country : 'GL',
+            ticker: String(b.ticker || '—').trim() || '—',
+            text: hl.summary,
+            source: source.shortName,
+            url: post.url
+          });
+          addedBriefs++;
+        });
+      }
+    }
+
+    processedIds.push(post.id);
+    processedSet.add(post.id);
+    processedUpdated = true;
+    await sleep(1500);
+  }
+
+  return { addedItems, addedBriefs, processedUpdated };
+}
+
 async function main() {
   if (!GEMINI_API_KEY) {
     console.error('❌ 缺少環境變數 GEMINI_API_KEY');
@@ -114,118 +210,51 @@ async function main() {
   const processedIds = readJsonArray(CFG.PROCESSED_FILE);
   const processedSet = new Set(processedIds);
 
-  let addedItemsCount = 0;
-  let addedBriefsCount = 0;
-  let processedUpdated = false;
+  let totalAddedItems = 0;
+  let totalAddedBriefs = 0;
+  let anyProcessedUpdated = false;
 
+  // 1. 抓取 Telegram 頻道
   for (const ch of CFG.CHANNELS) {
     const includeImages = ch.mode === 'biotech_multimodal';
     const posts = await fetchTelegramChannelPosts(ch.id, CFG.FETCH_LIMIT, includeImages);
-    const newPosts = posts.filter((p) => !processedSet.has(p.id));
-
-    if (newPosts.length === 0) continue;
-
-    for (const post of newPosts) {
-      console.log(`🔍 [${ch.shortName}] 分析貼文：${post.id} (附圖數：${post.images.length})`);
-      const analysis = await analyzeWithGemini(post, ch);
-
-      if (!analysis) {
-        console.warn(`⚠️ 分析失敗，保留下次重試：${post.id}`);
-        continue;
-      }
-
-      if (analysis.skip === true) {
-        console.log(`⏭️ [${ch.shortName}] 略過非核心／純股價漲跌訊息：${post.id}`);
-      } else {
-        const finalTags = sanitizeHashtags(analysis.hashtags, ch.defaultTag);
-        const tgBody = String(analysis.telegram_summary || '').trim();
-
-        // 1. 極簡推播至 Telegram Channel
-        if (TG_BOT_TOKEN && TG_CHAT_ID && tgBody) {
-          await sendMinimalTelegramCard({
-            sourceUrl: post.url,
-            bodyText: tgBody,
-            hashtags: finalTags
-          });
-        }
-
-        // 2. 寫入 daily_hub.json 對應日期
-        const itemDate = toTaipeiDateStr(post.time);
-        const dayBucket = getOrCreateDayBucket(dailyHub, itemDate);
-
-        if (ch.mode === 'biotech_multimodal' && Array.isArray(analysis.hub_items)) {
-          // 不同公司各自獨立列式，搭配 index.html v6.4（不依同 URL 合併），確保每家公司清楚呈現
-          analysis.hub_items.forEach((it, idx) => {
-            if (!it || (!it.title && !it.summary)) return;
-            const entryId = `tg-${post.id.replace(/[^a-zA-Z0-9_-]/g, '_')}-${idx}`;
-            if (dayBucket.items.some((x) => x.id === entryId)) return;
-
-            const hl = enforceSingleHighlight(it.summary, it.analysis);
-            dayBucket.items.unshift({
-              id: entryId,
-              date: itemDate,
-              industry: '生醫產業',
-              bioType: CFG.ALLOWED_BIO_TYPES.includes(it.bioType) ? it.bioType : '公司動態',
-              country: CFG.ALLOWED_COUNTRIES.includes(it.country) ? it.country : 'US',
-              importance: Math.min(5, Math.max(1, Number(it.importance) || 4)),
-              title: String(it.title || '').trim(),
-              ticker: String(it.ticker || '—').trim() || '—',
-              summary: hl.summary,
-              analysis: hl.analysis,
-              links: [{ label: ch.shortName, url: post.url }]
-            });
-            addedItemsCount++;
-          });
-        } else if (Array.isArray(analysis.hub_briefs)) {
-          analysis.hub_briefs.forEach((b, idx) => {
-            if (!b || !b.text) return;
-            const entryId = `tgb-${post.id.replace(/[^a-zA-Z0-9_-]/g, '_')}-${idx}`;
-            if (dayBucket.briefs.some((x) => x.id === entryId)) return;
-
-            const hl = enforceSingleHighlight(b.text);
-            dayBucket.briefs.unshift({
-              id: entryId,
-              date: itemDate,
-              industry: CFG.ALLOWED_INDUSTRIES.includes(b.industry) ? b.industry : ch.defaultIndustry,
-              country: CFG.ALLOWED_COUNTRIES.includes(b.country) ? b.country : 'GL',
-              ticker: String(b.ticker || '—').trim() || '—',
-              text: hl.summary,
-              source: ch.shortName,
-              url: post.url
-            });
-            addedBriefsCount++;
-          });
-        }
-      }
-
-      processedIds.push(post.id);
-      processedSet.add(post.id);
-      processedUpdated = true;
-      await sleep(1500);
-    }
+    const res = await processSourcePosts(ch, posts, dailyHub, processedIds, processedSet);
+    totalAddedItems += res.addedItems;
+    totalAddedBriefs += res.addedBriefs;
+    if (res.processedUpdated) anyProcessedUpdated = true;
     await sleep(1000);
   }
 
-  if (addedItemsCount > 0 || addedBriefsCount > 0) {
+  // 2. 抓取追蹤網站 RSS（如 technews.tw）
+  for (const feed of CFG.RSS_FEEDS) {
+    const posts = await fetchRssFeedPosts(feed, CFG.RSS_FETCH_LIMIT);
+    const res = await processSourcePosts(feed, posts, dailyHub, processedIds, processedSet);
+    totalAddedItems += res.addedItems;
+    totalAddedBriefs += res.addedBriefs;
+    if (res.processedUpdated) anyProcessedUpdated = true;
+    await sleep(1000);
+  }
+
+  if (totalAddedItems > 0 || totalAddedBriefs > 0) {
     dailyHub.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
     writeJsonFile(CFG.DAILY_HUB_FILE, dailyHub.slice(0, CFG.MAX_DAYS_KEPT));
-    console.log(`🚀 已同步更新 ${CFG.DAILY_HUB_FILE}：新增深度研報 ${addedItemsCount} 則、市場快訊 ${addedBriefsCount} 則。`);
+    console.log(`🚀 已同步更新 ${CFG.DAILY_HUB_FILE}：新增深度研報 ${totalAddedItems} 則、市場快訊 ${totalAddedBriefs} 則。`);
   } else {
     console.log('✅ 無新增需寫入網頁的資料。');
   }
 
-  if (processedUpdated) {
+  if (anyProcessedUpdated) {
     writeJsonFile(CFG.PROCESSED_FILE, processedIds.slice(-CFG.MAX_PROCESSED_IDS));
   }
 }
 
-async function analyzeWithGemini(post, ch) {
+async function analyzeWithGemini(post, source) {
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${CFG.GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
-  const isBiotech = ch.mode === 'biotech_multimodal';
+  const isBiotech = source.mode === 'biotech_multimodal';
 
   const prompt = isBiotech
     ? `
-你是專精全球生技醫藥產業的投資分析師。請同時讀取以下 Telegram (@${ch.id}) 的「完整文字」與「所有附圖」，嚴格以 JSON 格式回傳繁體中文結果。
+你是專精全球生技醫藥產業的投資分析師。請同時讀取以下來自 ${source.shortName} 的「完整文字」與「所有附圖」，嚴格以 JSON 格式回傳繁體中文結果。
 
 【嚴格略過規則（務必優先判斷）】
 1. **純股價漲跌表一律略過**：若貼文或附圖僅列出多家公司的「股價漲跌幅、收盤價、成交量或盤前盤後異動排行（如 Top Gainers / Losers）」，而**沒有明確說明漲跌的臨床、法規或基本面原因**，一律直接回傳 {"skip": true}，不要硬編分析。
@@ -263,19 +292,19 @@ async function analyzeWithGemini(post, ch) {
   ]
 }
 
-【貼文原始文字】
+【原始內容】
 ${post.text || '(此貼文無文字，請完全依據附圖內容解析)'}
 `.trim()
     : `
-你是資深投資研究分析師。請分析以下來自 Telegram (@${ch.id}) 的訊息，嚴格以 JSON 格式回傳繁體中文結果。
+你是資深投資研究分析師。請分析以下來自 ${source.shortName} 的訊息，嚴格以 JSON 格式回傳繁體中文結果。
 
 【嚴格篩選規則】
-- 僅保留影響「總體經濟、能源／大宗商品、科技供應鏈、關鍵企業財報或重大併購」的新聞。
-- **取消地緣政治**：凡屬戰爭、軍事衝突、外交政治爭議、純股價漲跌排行（無原因）、地方社會新聞、娛樂或廣告，一律直接回傳 {"skip": true}。
+- 僅保留影響「總體經濟、能源／大宗商品、科技供應鏈、生技醫療、關鍵企業財報或重大併購」的新聞。
+- **取消地緣政治與雜訊**：凡屬戰爭、軍事衝突、外交政治爭議、純股價漲跌排行（無原因）、消費開箱、娛樂、地方社會新聞或廣告，一律直接回傳 {"skip": true}。
 - 去除贅字，精簡直指核心影響。
 
 【Telegram 極簡摘要規範】
-- "hashtags"：3~5 個純文字標籤（必含 ${ch.defaultTag}），嚴禁包含「.」、「、」、「-」、「/」或空白。
+- "hashtags"：3~5 個純文字標籤（必含 ${source.defaultTag}），嚴禁包含「.」、「、」、「-」、「/」或空白。
 - "telegram_summary"：1~4 點（每點 30 字內，總字數 150 字內），**禁止使用 1. 2. 3. 數字編號**，不加標題或分隔線。
   - 開頭一律用 🔺（利多）、🔻（利空）、🔹（中性觀察），關鍵數據用【】包覆。
 
@@ -285,7 +314,7 @@ ${post.text || '(此貼文無文字，請完全依據附圖內容解析)'}
 【JSON 輸出結構】
 {
   "skip": false,
-  "hashtags": ["${ch.defaultTag}", "#科技供應鏈"],
+  "hashtags": ["${source.defaultTag}", "#科技供應鏈"],
   "telegram_summary": "🔺 重點一，關鍵數據【...】。\\n🔹 重點二，影響【...】。",
   "hub_briefs": [
     {
@@ -297,7 +326,7 @@ ${post.text || '(此貼文無文字，請完全依據附圖內容解析)'}
   ]
 }
 
-【貼文原始文字】
+【原始內容】
 ${post.text || ''}
 `.trim();
 
@@ -405,6 +434,54 @@ async function fetchTelegramChannelPosts(channel, limit, includeImages) {
   }
 }
 
+async function fetchRssFeedPosts(feed, limit) {
+  try {
+    const res = await fetch(feed.url, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
+    });
+    if (!res.ok) {
+      console.warn(`⚠️ 抓取 RSS (${feed.shortName}) 失敗：HTTP ${res.status}`);
+      return [];
+    }
+    const xml = await res.text();
+    const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+
+    const posts = [];
+    for (const block of itemMatches.slice(0, limit)) {
+      const title = extractXmlTag(block, 'title');
+      const link = extractXmlTag(block, 'link');
+      const guid = extractXmlTag(block, 'guid') || link;
+      const pubDate = extractXmlTag(block, 'pubDate');
+      const desc = extractXmlTag(block, 'description');
+
+      if (!title || !link) continue;
+
+      const cleanDesc = cleanTgHtml(desc).slice(0, 1200);
+      posts.push({
+        id: `rss-${feed.id}-${guid}`,
+        time: pubDate || '',
+        url: link,
+        text: `【標題】${title}\n【摘要】${cleanDesc}`,
+        images: []
+      });
+    }
+    return posts.reverse(); // 舊到新處理，維持時間順序
+  } catch (e) {
+    console.error(`抓取 RSS (${feed.shortName}) 異常：`, e.message);
+    return [];
+  }
+}
+
+function extractXmlTag(xmlBlock, tagName) {
+  const re = new RegExp(`<${tagName}[^>]*>([\\s\\S]*?)<\\/${tagName}>`, 'i');
+  const m = xmlBlock.match(re);
+  if (!m) return '';
+  return m[1]
+    .replace(/^<!\[CDATA\[/i, '')
+    .replace(/\]\]>$/i, '')
+    .trim();
+}
+
 async function fetchImageAsBase64(imageUrl) {
   try {
     const res = await fetch(imageUrl);
@@ -439,11 +516,12 @@ function splitMessageSafely(text, maxLen) {
 }
 
 function cleanTgHtml(rawHtml) {
-  return rawHtml
+  return String(rawHtml || '')
     .replace(/<br\s*\/?>/gi, '\n')
     .replace(/<[^>]+>/g, '')
     .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&#036;/g, '$')
+    .replace(/&#8211;/g, '–').replace(/&#8212;/g, '—').replace(/&#8230;/g, '...')
     .trim();
 }
 
