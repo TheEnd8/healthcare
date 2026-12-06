@@ -904,6 +904,42 @@
     ]
   },
   {
+    "date": "2026-12-07",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56858-0",
+        "date": "2026-12-07",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家利用冷凍電鏡解析普利昂蛋白跨物種演化機制，為神經退化疾病研究帶來 [[+重大突破]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56858"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56857-0",
+        "date": "2026-12-07",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "—",
+        "text": "研究顯示長期暴露於野火煙霧 PM2.5 將使女性乳腺癌發病率顯著上升，引發市場對環境污染與[[-醫療支出]]增加的關注。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56857"
+      },
+      {
+        "id": "br-Technology_News_Updates_56278-0",
+        "date": "2026-12-07",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國加州將自明年起強制企業揭露裁員是否因 [[-人工智慧]] 取代所致，為全球首見追蹤AI對就業衝擊的重大政策。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56278"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "items": [
       {
@@ -926,6 +962,26 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1659459-0",
+        "date": "2026-12-06",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "墨爾本大學推出 [[+DiffX-P3]] 生成式 AI 框架，實現前所未見的地點山崩與邊坡加速位移提前預測。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/"
+      },
+      {
+        "id": "br-Technology_News_Updates_56275-0",
+        "date": "2026-12-06",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "美國司法部確認輝達與執行長黃仁勳無涉及任何犯罪行為，化解了市場對其反壟斷與法律訴訟的隱憂，激勵[[+AI晶片龍頭]]穩健發展。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56275"
+      },
       {
         "id": "br-stockbot_9238-0",
         "date": "2026-12-06",
@@ -9703,48 +9759,6 @@
           {
             "label": "BioSpace",
             "url": "https://www.google.com/url?q=https://www.biospace.com/press-releases/innovent-announces-positive-chmp-opinion-recommending-zybrivo-sintilimab-for-first-line-treatment-of-non-squamous-non-small-cell-lung-cancer&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-14",
-    "updatedAt": "2026-11-14 16:30",
-    "items": [
-      {
-        "id": "2026-11-14-0-487",
-        "date": "2026/11/14",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "亞盛醫藥",
-        "ticker": "6855.HK",
-        "summary": "利生妥成功納入 2026 年中國國家醫保藥品目錄（NRDL），核心血液腫瘤藥耐立克亦完成醫保續約。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TradingView",
-            "url": "https://www.google.com/url?q=https://tw.tradingview.com/news/prnewswire:39a460e0512e7:0/&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-14-1-697",
-        "date": "2026/11/14",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NMPA｜2026 年國家醫保目錄（NRDL）調整",
-        "ticker": "NMPA",
-        "summary": "亞盛醫藥利生妥納入 2026 NRDL、耐立克續約，加速創新腫瘤藥臨床放量。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TradingView",
-            "url": "https://www.google.com/url?q=https://tw.tradingview.com/news/prnewswire:39a460e0512e7:0/&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
           }
         ]
       }
