@@ -21,7 +21,9 @@ const CFG = {
     { id: 'worldnews',                        shortName: 'WorldNews', label: '總經快訊',   mode: 'macro_filtered',     defaultTag: '#總體經濟', defaultIndustry: '總體經濟與美台股' },
     { id: 'Technology_News_Updates',          shortName: 'TechNews',  label: '科技供應鏈', mode: 'macro_filtered',     defaultTag: '#科技產業', defaultIndustry: '科技硬體、AI 與衛星' },
     { id: 'Science_News_Facts_Updates_daily', shortName: 'SciNews',   label: '前沿科學',   mode: 'macro_filtered',     defaultTag: '#科學技術', defaultIndustry: '科技硬體、AI 與衛星' },
-    { id: 'stockbot',                         shortName: 'StockBot',  label: '市場快訊',   mode: 'macro_filtered',     defaultTag: '#金融市場', defaultIndustry: '總體經濟與美台股' }
+    { id: 'stockbot',                         shortName: 'StockBot',  label: '市場快訊',   mode: 'macro_filtered',     defaultTag: '#金融市場', defaultIndustry: '總體經濟與美台股' },
+    { id: 'venture_tg',                       shortName: 'Venture',   label: '創投快訊',   mode: 'macro_filtered',     defaultTag: '#創投募資', defaultIndustry: '科技硬體、AI 與衛星' },
+    { id: 'startupsi',                        shortName: 'Startups',  label: '新創快訊',   mode: 'macro_filtered',     defaultTag: '#新創動態', defaultIndustry: '科技硬體、AI 與衛星' }
   ],
 
   // 追蹤網站清單（透過 RSS 抓取最新文章，日後可直接在此擴充）
