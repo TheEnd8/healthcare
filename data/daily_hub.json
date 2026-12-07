@@ -907,6 +907,60 @@
     "date": "2026-12-07",
     "items": [
       {
+        "id": "gd-129wV8XxRJL-MRyAjjTF1UmuMuAPUEk9U-0",
+        "date": "2026-12-07",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "鴻海 (2317.TW)",
+        "ticker": "2317.TW",
+        "summary": "🔺 鴻海11月營收達新台幣【1.3兆元】，年增49%、月減3%，主要受惠於強勁的[[+AI伺服器]]出貨增溫與新智慧型手機機款貢獻。預估4Q26營收將達3.9兆元，年增50%、季增30%。",
+        "analysis": "高盛維持鴻海買進評等與目標價400元，看好AI伺服器機櫃出貨、CPO開關及折疊手機驅動獲利成長，評價具吸引力。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/129wV8XxRJL-MRyAjjTF1UmuMuAPUEk9U/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1iKHpng2QqkOBabxTMFH8V99bOsW-aLbo-0",
+        "date": "2026-12-07",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "台灣 ODM 與品牌廠 3 個月前瞻預覽",
+        "ticker": "—",
+        "summary": "高盛預覽 AI 供應鏈 8 家公司營收，看好 [[+蘋果供應鏈]] 換機週期、AI 伺服器規格升級及 ASIC 滲透率提升，預期 11 至 1 月 YoY 平均成長達 63%、56%、69%。",
+        "analysis": "整體供應鏈受惠 AI 伺服器強勁拉貨與規格升級，雖高記憶體成本壓抑部分消費性電子需求，但 AI 相關動能仍為營運主要支撐。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1iKHpng2QqkOBabxTMFH8V99bOsW-aLbo/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1K8A6TLPoAGVym0DE0Lk1D7zyvBawTxIy-0",
+        "date": "2026-12-07",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "GUC (3443.TW): Mgmt visit: Leading-edge nodes ramp up to drive growth ahead",
+        "ticker": "3443.TW",
+        "summary": "高盛拜訪[[+創意]]管理層，看好先進製程與統包業務強勁動能，給予買進評等，目標價【8,420元】。",
+        "analysis": "受惠客戶AI與高效能運算需求擴增，3奈米以下營收比重上升，且掌握先進封裝關鍵IP，中長期成長能見度高。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1K8A6TLPoAGVym0DE0Lk1D7zyvBawTxIy/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-11S8CEjTYXpWFaZIpqqHRzGblGG4GBDUa-0",
         "date": "2026-12-07",
         "industry": "科技硬體、AI 與衛星",
