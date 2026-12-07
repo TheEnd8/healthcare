@@ -907,6 +907,42 @@
     "date": "2026-12-07",
     "items": [
       {
+        "id": "gd-11S8CEjTYXpWFaZIpqqHRzGblGG4GBDUa-0",
+        "date": "2026-12-07",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "Auras Technology (3324.TWO)",
+        "ticker": "3324.TW",
+        "summary": "雙鴻公布11月營收達 [[+46億元]]（月增24%、年增71%）創下歷史新高。主要受惠於企業客戶從GB轉向VR、持續的GB300需求以及水冷ASIC產品在11月中旬開始放量，帶動第4季營收動能強勁，預期目標可輕鬆達成。",
+        "analysis": "受惠於AI伺服器水冷滲透率快速提升，雙鴻在冷板、CDMs與CDUs產品線布局完整。花旗給予買進評等，目標價基於2027年預估EPS給予20倍本益比，目標價上看2000元。",
+        "links": [
+          {
+            "label": "Citi",
+            "url": "https://drive.google.com/file/d/11S8CEjTYXpWFaZIpqqHRzGblGG4GBDUa/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1uteiGPse54RWMdaOZU4erDefzwc4CMZB-0",
+        "date": "2026-12-07",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "台積電亞利桑那州擴廠與先進製程展望",
+        "ticker": "2330.TW",
+        "summary": "台積電舉辦亞利桑那州Fab 5動土及南校區啟用典禮，承諾美國總投資額達 [[+265億美元]]。公司預期2027年N2家族產能將倍增至150至160 kwpm，滿足強勁的AI與高效能運算需求。",
+        "analysis": "儘管市場對AI投資高峰存有疑慮，台積電結合晶圓代工與先進封裝的複雜製造週期，2027至2028年資本支出展望維持穩健，展現強大護城河與訂單能見度。",
+        "links": [
+          {
+            "label": "Citi",
+            "url": "https://drive.google.com/file/d/1uteiGPse54RWMdaOZU4erDefzwc4CMZB/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1mVxrEOviC4GzbAglzEzm-2dIPKQqb-zm-0",
         "date": "2026-12-07",
         "industry": "科技硬體、AI 與衛星",
