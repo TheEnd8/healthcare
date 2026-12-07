@@ -34,7 +34,7 @@
             <i data-lucide="globe" class="w-4 h-4"></i>
           </div>
           <h1 class="text-base font-extrabold tracking-tight">Info Hub</h1>
-          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.4</span>
+          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.5</span>
         </div>
 
         <!-- 搜尋框 -->
@@ -333,15 +333,93 @@
       { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit / 康方生物', ticker: 'SMMT / 9926.HK', summary: 'HARMONi-3 三期頭對頭[[+擊敗 Keytruda]]（HR 0.70、mPFS 10.4 vs 6.4 月）。', analysis: '打破中國數據難以複製疑慮，確立 PD-1/VEGF 雙抗基石地位；惟需留意嚴重不良事件略高。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] }
     ];
 
-    // 縮短過長的頻道名稱，保持原連結可連
-    function shortenSourceLabel(label) {
+    // 常用券商與機構簡稱對照（超過 10 個英文字母或 6 個中文字時自動轉簡稱）
+    const BROKER_ABBR_RULES = [
+      [/morgan\s*stanley|摩根士丹利/i, 'MS'],
+      [/goldman\s*sachs|高盛/i, 'GS'],
+      [/j\.?\s*p\.?\s*morgan|jpmorgan|摩根大通|小摩/i, 'JPM'],
+      [/bank\s*of\s*america|bofa|美銀|美國銀行/i, 'BofA'],
+      [/citigroup|citi\s*research|花旗/i, 'Citi'],
+      [/credit\s*suisse|瑞信/i, 'CS'],
+      [/deutsche\s*bank|德意志/i, 'DB'],
+      [/ubs|瑞銀/i, 'UBS'],
+      [/hsbc|滙豐|匯豐/i, 'HSBC'],
+      [/barclays|巴克萊/i, 'Barclays'],
+      [/jefferies|傑富瑞/i, 'Jefferies'],
+      [/macquarie|麥格理/i, 'Macquarie'],
+      [/nomura|野村/i, 'Nomura'],
+      [/daiwa|大和/i, 'Daiwa'],
+      [/bernstein|伯恩斯坦/i, 'Bernstein'],
+      [/clsa|里昂/i, 'CLSA'],
+      [/bnp\s*paribas|法國巴黎/i, 'BNP'],
+      [/mizuho|瑞穗/i, 'Mizuho'],
+      [/piper\s*sandler/i, 'Piper'],
+      [/needham/i, 'Needham'],
+      [/oppenheimer/i, 'Oppenheimer'.slice(0, 10)],
+      [/guggenheim/i, 'Guggenheim'],
+      [/stifel/i, 'Stifel'],
+      [/wedbush/i, 'Wedbush'],
+      [/leerink/i, 'Leerink'],
+      [/evercore/i, 'Evercore'],
+      [/cowen|td\s*cowen/i, 'TD Cowen'],
+      [/凱基(證券|投顧|期貨)?/i, '凱基'],
+      [/元大(證券|投顧|期貨)?/i, '元大'],
+      [/富邦(證券|投顧|期貨)?/i, '富邦'],
+      [/永豐(金)?(證券|投顧|期貨)?/i, '永豐'],
+      [/群益(證券|投顧|期貨)?/i, '群益'],
+      [/統一(證券|投顧|期貨)?/i, '統一'],
+      [/國泰(證期|證券|投顧)?/i, '國泰'],
+      [/中信(證券|投顧)?/i, '中信'],
+      [/玉山(證券|投顧)?/i, '玉山'],
+      [/台新(證券|投顧)?/i, '台新'],
+      [/兆豐(證券|投顧)?/i, '兆豐'],
+      [/第一金(證券|投顧)?/i, '第一金'],
+      [/元富(證券|投顧)?/i, '元富'],
+      [/華南(永昌)?(證券|投顧)?/i, '華南'],
+      [/宏遠(證券|投顧)?/i, '宏遠'],
+      [/康和(證券|投顧)?/i, '康和'],
+      [/國票(證券|投顧)?/i, '國票'],
+      [/合庫(證券|投顧)?/i, '合庫']
+    ];
+
+    function shortenBrokerLabel(label) {
+      let s = String(label || '').trim();
+      if (!s || /^drive\s*報告$/i.test(s)) return 'Drive報告';
+      for (const [re, abbr] of BROKER_ABBR_RULES) {
+        if (re.test(s)) return abbr;
+      }
+      const hasCJK = /[一-鿿]/.test(s);
+      if (hasCJK) {
+        s = s.replace(/(證券|投顧|投信|期貨|研究部|金控|銀行|資本|管理顧問)$/g, '').trim() || s;
+        const cjkCount = (s.match(/[一-鿿]/g) || []).length;
+        return cjkCount > 6 ? s.slice(0, 6) : s;
+      }
+      const letterCount = (s.match(/[A-Za-z]/g) || []).length;
+      if (letterCount > 10) {
+        const words = s.split(/[\s_-]+/).filter(Boolean);
+        if (words.length >= 2) {
+          const initials = words.map(w => w[0].toUpperCase()).join('');
+          if (initials.length >= 2 && initials.length <= 6) return initials;
+        }
+        return s.slice(0, 10);
+      }
+      return s;
+    }
+
+    // 縮短過長的頻道名稱或 Google Drive 券商名稱，保持原連結可連
+    function shortenSourceLabel(label, url) {
       const s = String(label || '').trim();
+      if (url && /drive\.google\.com|docs\.google\.com/i.test(url)) {
+        return shortenBrokerLabel(s);
+      }
       if (!s) return '原文';
       if (/Technology_News_Updates/i.test(s)) return 'TechNews';
       if (/Science_News_Facts_Updates_daily/i.test(s)) return 'SciNews';
       if (/biopharm_T/i.test(s)) return 'BioPharm';
       if (/worldnews/i.test(s)) return 'WorldNews';
       if (/stockbot/i.test(s)) return 'StockBot';
+      if (/venture_tg/i.test(s)) return 'Venture';
+      if (/startupsi/i.test(s)) return 'Startups';
       return s.replace(/^Telegram\s*@?/i, '').slice(0, 14);
     }
 
@@ -600,7 +678,7 @@
     }
     function renderLinksCell(links, btnCls) {
       if (!links || !links.length) return '<span class="text-[11px] text-slate-400">—</span>';
-      return `<div class="flex flex-wrap gap-1">${links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-semibold transition ${btnCls}">↗ ${esc(shortenSourceLabel(l.label))}</a>`).join('')}</div>`;
+      return `<div class="flex flex-wrap gap-1">${links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-semibold transition ${btnCls}">↗ ${esc(shortenSourceLabel(l.label, l.url))}</a>`).join('')}</div>`;
     }
 
     function renderTable(items, btnCls, q, forceCountrySubgroup) {
@@ -791,7 +869,7 @@
                               ${b.ticker && b.ticker !== '—' ? renderClickableTokens(b.ticker, true, q) : ''}
                               <span class="text-slate-800">${renderRich(b.text, q)}</span>
                             </div>
-                            ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded-md border border-sky-300 bg-sky-50 hover:bg-sky-600 hover:text-white text-xs font-semibold text-sky-700 shrink-0 transition">↗ ${esc(shortenSourceLabel(b.source))}</a>` : ''}
+                            ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded-md border border-sky-300 bg-sky-50 hover:bg-sky-600 hover:text-white text-xs font-semibold text-sky-700 shrink-0 transition">↗ ${esc(shortenSourceLabel(b.source, b.url))}</a>` : ''}
                           </div>`;
                       }).join('')}
                     </div>
