@@ -907,6 +907,42 @@
     "date": "2026-12-07",
     "items": [
       {
+        "id": "gd-1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO-1",
+        "date": "2026-12-07",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "CN",
+        "importance": 4,
+        "title": "中信証券",
+        "ticker": "6030.HK",
+        "summary": "中信証券前三季營收達665.9億元人民幣，受惠降費與融資放寬政策，其A股排隊IPO案件居同業第一，展現強大 [[+承銷優勢]] 與多元業務發展。",
+        "analysis": "受惠中國強化穩市與資本市場改革，自營投資與經紀業務獲利展望獲得改善，建議於18至19區間逢低布局，並設定10%至15%停利點。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO-0",
+        "date": "2026-12-07",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "CN",
+        "importance": 4,
+        "title": "香港交易所",
+        "ticker": "0388.HK",
+        "summary": "中國國常會釋出穩市訊號，配合融資保證金調降至 [[+80%]] 並推出多項費用減免，帶動中港股市成交動能回溫，香港交易所前三季營收達245.7億港元創同期新高。",
+        "analysis": "隨穩市政策落地與港股IPO市場持續強勁，排隊待審企業眾多，可望延續上市需求並推升交易熱度，建議於355至360區間逢低買進。",
+        "links": [
+          {
+            "label": "Drive報告",
+            "url": "https://drive.google.com/file/d/1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1TKNlVZc0MHviXWWBI5dCM5HtMslmw99u-0",
         "date": "2026-12-07",
         "industry": "科技硬體、AI 與衛星",
