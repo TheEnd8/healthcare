@@ -904,8 +904,356 @@
     ]
   },
   {
+    "date": "2026-12-09",
+    "items": [
+      {
+        "id": "upd-reg-2026-12-09-Bioresearch_Monitoring_I",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Bioresearch Monitoring Information System (BMIS)",
+        "ticker": "—",
+        "summary": "🔹 Bioresearch Monitoring Information System (BMIS)",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/bioresearch-monitoring-information-system-bmis"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Facilitating_Collaborati",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Facilitating Collaboration Across CDER",
+        "ticker": "—",
+        "summary": "🔹 Facilitating Collaboration Across CDER",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/about-fda/cder-center-clinical-trial-innovation-c3ti/facilitating-collaboration-across-cder"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-C3TI_Compass_(Knowledge_",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "C3TI Compass (Knowledge Repository)",
+        "ticker": "—",
+        "summary": "🔹 C3TI Compass (Knowledge Repository)",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/about-fda/cder-center-clinical-trial-innovation-c3ti/c3ti-compass-knowledge-repository"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Biosimilar_Product_Infor",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Biosimilar Product Information",
+        "ticker": "—",
+        "summary": "🔹 Biosimilar Product Information",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/biosimilars/biosimilar-product-information"
+          }
+        ]
+      }
+    ],
+    "briefs": []
+  },
+  {
     "date": "2026-12-08",
     "items": [
+      {
+        "id": "upd-reg-2026-12-08-KP_Innovations,_LLC_dba_",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "KP Innovations, LLC dba DrWell - 736491 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 KP Innovations, LLC dba DrWell - 736491 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Effecty_LLC_dba_Effecty_",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Effecty LLC dba Effecty - 736492 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Effecty LLC dba Effecty - 736492 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/effecty-llc-dba-effecty-736492-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Ellie_Health,_Inc._dba_E",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Ellie Health, Inc. dba EllieMD - 736493 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Ellie Health, Inc. dba EllieMD - 736493 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ellie-health-inc-dba-elliemd-736493-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-FormBlends_-_736494_-_11",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "FormBlends - 736494 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 FormBlends - 736494 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/formblends-736494-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Wellmedr_LLC_dba_Wellmed",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Wellmedr LLC dba Wellmedr. - 736523 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Wellmedr LLC dba Wellmedr. - 736523 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Script_Solutions_II_LLC_",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Script Solutions II LLC dba Team Wellcore - 736522 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Script Solutions II LLC dba Team Wellcore - 736522 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-ii-llc-dba-team-wellcore-736522-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Tablet_LLC_dba_Tablet_-_",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Tablet LLC dba Tablet - 736515 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Tablet LLC dba Tablet - 736515 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Zyp_Med_-_736524_-_11/24",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Zyp Med - 736524 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Zyp Med - 736524 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zyp-med-736524-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Concierge_Services_PC_db",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Concierge Services PC dba The Remedy Realm - 736516 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Concierge Services PC dba The Remedy Realm - 736516 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/concierge-services-pc-dba-remedy-realm-736516-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-CDER_Manual_of_Policies_",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "CDER Manual of Policies & Procedures | MAPP",
+        "ticker": "—",
+        "summary": "🔹 CDER Manual of Policies & Procedures | MAPP",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-manual-policies-procedures-mapp"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Playtex_Manufacturing,_I",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Playtex Manufacturing, Inc. - 738508 - 12/01/2026",
+        "ticker": "—",
+        "summary": "🔹 Playtex Manufacturing, Inc. - 738508 - 12/01/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/playtex-manufacturing-inc-738508-12012026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Lan_Luo,_M.D.,_FACC_-_74",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Lan Luo, M.D., FACC - 742529 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 Lan Luo, M.D., FACC - 742529 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/lan-luo-md-facc-742529-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-SamaritanMD_-_736513_-_1",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "SamaritanMD - 736513 - 11/24/2026",
+        "ticker": "—",
+        "summary": "🔹 SamaritanMD - 736513 - 11/24/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-FDA_Rare_Disease_Innovat",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "FDA Rare Disease Innovation Hub",
+        "ticker": "—",
+        "summary": "🔹 FDA Rare Disease Innovation Hub",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/fda-rare-disease-innovation-hub"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-08-Generic_Drug_Facilities,",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Generic Drug Facilities, Sites and Organization Lists",
+        "ticker": "—",
+        "summary": "🔹 Generic Drug Facilities, Sites and Organization Lists",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists"
+          }
+        ]
+      },
       {
         "id": "tg-biopharm_T_110391-5",
         "date": "2026-12-08",
@@ -10595,732 +10943,6 @@
           {
             "label": "GlobeNewswire",
             "url": "https://www.google.com/url?q=https://www.manilatimes.net/2026/11/17/tmt-newswire/globenewswire/european-commission-approves-revolution-medicines-rasonque-daraxonrasib-the-first-broad-ras-targeted-medicine-in-metastatic-pancreatic-cancer/2471319&amp;source=gmail&amp;ust=1795029904909000&amp;sa=E"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "updatedAt": "2026-11-17 16:30",
-    "items": [
-      {
-        "id": "2026-11-17-0-462",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Shenzhen Benliju Biotech 警告信",
-        "ticker": "FDA",
-        "summary": "FDA 公布向深圳 Benliju Biotech 發出警告信（320-27-21），指出其藥品紀錄查核存在重大違規。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "FDA Warning Letters",
-            "url": "https://www.google.com/url?q=https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/shenzhen-benliju-biotech-co-ltd-738522-11062026&amp;source=gmail&amp;ust=1795341643982000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-1-386",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6847&amp;source=gmail&amp;ust=1795289782419000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-2-852",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Supernus IR",
-            "url": "https://www.google.com/url?q=https://ir.supernus.com/news-releases/news-release-details/supernus-and-indivior-complete-merger-creating-diversified-cns&amp;source=gmail&amp;ust=1795289782419000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-3-395",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6847&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-4-500",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Supernus IR",
-            "url": "https://www.google.com/url?q=https://ir.supernus.com/news-releases/news-release-details/supernus-and-indivior-complete-merger-creating-diversified-cns&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-5-949",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6847&amp;source=gmail&amp;ust=1795203946311000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-6-462",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Supernus IR",
-            "url": "https://www.google.com/url?q=https://ir.supernus.com/news-releases/news-release-details/supernus-and-indivior-complete-merger-creating-diversified-cns&amp;source=gmail&amp;ust=1795203946311000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-7-596",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Supernus IR",
-            "url": "https://www.google.com/url?q=https://ir.supernus.com/news-releases/news-release-details/supernus-and-indivior-complete-merger-creating-diversified-cns&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-8-12",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6785&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-9-62",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6847&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-10-646",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Roche",
-        "ticker": "RHHBY",
-        "summary": "啟動 NLRP3 抑制劑治療阿茲海默症之 Phase 2 TARBELA-AD 臨床試驗。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "NeurologyLive",
-            "url": "https://www.google.com/url?q=https://www.neurologylive.com/view/roche-launches-phase-2-tarbela-ad-trial-nlrp3-inhibitor-alzheimer-disease&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-11-512",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件（註：與 Supernus 合併後於 2026/11/03 改以 SUPN 掛牌）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Supernus IR",
-            "url": "https://www.google.com/url?q=https://ir.supernus.com/news-releases/news-release-details/supernus-and-indivior-complete-merger-creating-diversified-cns&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-12-365",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6785&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-13-368",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6847&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-14-130",
-        "date": "2026/11/17–18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜2026/2027 流感疫苗株建議",
-        "ticker": "EMA",
-        "summary": "EMA 更新 2026/2027 季節性流感疫苗組成建議，首次納入 mRNA 疫苗並修訂附錄 I 試劑規範。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CASRAI",
-            "url": "https://www.google.com/url?q=https://casrai.org/news/ema-2026-2027-seasonal-flu-vaccine-composition&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-15-373",
-        "date": "2026/11/17 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "修正早報結算價為 1,280.00 元（當沖 2,046 張）；持續參與 Jefferies 倫敦醫療會議。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "凱基證券",
-            "url": "https://www.google.com/url?q=https://superpy.kgieworld.com.tw/kgipythonapi/stockInfo/securities?stockCode%3D6446&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-16-25",
-        "date": "2026/11/17 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "本週持穩無重大新增事件（2026/11/11 已完成 2.25 億元現增）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6847&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-17-644",
-        "date": "2026/11/17 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6785&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-18-263",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "本週持穩無重大新增事件（2026/11/13 已發布 Q3 財報）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "WallStreetZen",
-            "url": "https://www.google.com/url?q=https://www.wallstreetzen.com/how-to-buy-blossomhill-therapeutics-stock&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-19-616",
-        "date": "2026/11/17 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Tickeron",
-            "url": "https://www.google.com/url?q=https://tickeron.com/compare/IMTX-vs-INDV/&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-20-40",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Igalmi（Teva）",
-        "ticker": "FDA",
-        "summary": "Teva 收購僅 3 週即獲 FDA 核准 Igalmi 居家使用（at-home use）適應症擴展。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "FiercePharma",
-            "url": "https://www.google.com/url?q=https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026-h2&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-21-386",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "出席 Jefferies 倫敦醫療會議（2026/11/16–11/19）；2026/11/16 獲兆豐（目標價 1,780 元）與國票（目標價 2,090 元）正向報告。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "玩股網報價",
-            "url": "https://www.google.com/url?q=https://www.wantgoo.com/stock/6446/technical-chart&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-22-315",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "普瑞博",
-        "ticker": "6847.TW",
-        "summary": "2026/11/11 完成新台幣 2.25 億元現金增資，推進新一代 Inflow 採血過濾系統專利與 FDA 突破性醫材（Breakthrough Device）申請。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "旺得富新聞",
-            "url": "https://www.google.com/url?q=https://wantrich.chinatimes.com/news/20261111900111-420101&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-23-231",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "2026/11/13 公布 Q3 2026 財報：淨損 2,400 萬美元，帳上現金 2.249 億美元可支應至 2028 年 Q2，BH-30643 關鍵二期 SOLARA-2 預計 2027 Q1 給藥。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "StockTitan 財報",
-            "url": "https://www.google.com/url?q=https://www.stocktitan.net/news/BLSM/blossom-hill-therapeutics-reports-third-quarter-2026-financial-06tf0h7p7ucy.html&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-24-184",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "鉅亨網報價",
-            "url": "https://www.google.com/url?q=https://www.cnyes.com/twstock/6785&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-25-223",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Indivior",
-        "ticker": "INDV",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Tickeron 報價",
-            "url": "https://www.google.com/url?q=https://tickeron.com/compare/IMTX-vs-INDV/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-26-843",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Summit Therapeutics",
-        "ticker": "SMMT",
-        "summary": "受 2026/11/15 FDA 針對 ivonescimab BLA 因缺乏完整總生存期（OS）數據發出完全回覆函（CRL）餘波影響，股價續挫。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Morningstar 盤中",
-            "url": "https://www.google.com/url?q=https://www.morningstar.com/markets/movers&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-27-596",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Eli Lilly (LLY) / Rhythm",
-        "ticker": "LLY",
-        "summary": "市場傳出禮來（LLY）對罕病代謝藥廠 Rhythm Pharmaceuticals（RYTM）提出每股 150 美元含 CVR 之收購報價。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Seeking Alpha",
-            "url": "https://www.google.com/url?q=https://seekingalpha.com/news/4673783-rythm-pharmaceuticals-gains-on-report-eli-lilly-made-150-share-offer-with-cvr&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-28-436",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Cytokinetics",
-        "ticker": "CYTK",
-        "summary": "MYQORZO 商業化動能升溫，蓄勢迎接 2027 年非阻塞性肥厚型心肌病（nHCM）適應症擴張。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TradingView / Quartr",
-            "url": "https://www.google.com/url?q=https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4665315:0-cytk-myqorzo-launch-momentum-builds-ahead-of-potential-nhcm-expansion/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-29-285",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Alnylam",
-        "ticker": "ALNY",
-        "summary": "Piper Sandler 於 2026/11/17 重申買進評等，目標價維持 410 美元。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Google Finance",
-            "url": "https://www.google.com/url?q=https://www.google.com/finance/quote/ALNY:NASDAQ&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-30-131",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Madrigal",
-        "ticker": "MDGL",
-        "summary": "出席 Jefferies Global Healthcare Conference 2026 發表營運簡報。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "MarketBeat",
-            "url": "https://www.google.com/url?q=https://www.marketbeat.com/stocks/NASDAQ/MDGL/news/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-31-230",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Thermo Fisher",
-        "ticker": "TMO",
-        "summary": "跟隨美股醫療工具與 CDMO 板塊小幅回檔整理。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TechGraph",
-            "url": "https://www.google.com/url?q=https://techgraph.co/stock-market/quote/tmo/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-32-861",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Lembaz (adrabetadex) (Mandos / Beren)",
-        "ticker": "FDA",
-        "summary": "正式核准用於治療嬰兒型尼曼匹克症 C 型（I-NPC），為首款證實能延長 I-NPC 患者壽命的藥物。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "FDA 新聞稿",
-            "url": "https://www.google.com/url?q=https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-33-207",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Neladalkib",
-        "ticker": "FDA",
-        "summary": "授予加速核准（Accelerated Approval），用於先前曾接受治療的局部晚期或轉移性 ALK+ 非小細胞肺癌（NSCLC）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "FDA 腫瘤核准",
-            "url": "https://www.google.com/url?q=https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-34-172",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Roche 口服 SERD",
-        "ticker": "RHHBY",
-        "summary": "核准羅氏（Roche）口服 SERD 用於晚期乳癌，正式切入口服 SERD 治療市場。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Endpoints News",
-            "url": "https://www.google.com/url?q=https://endpoints.news/roche-enters-the-serd-market-with-fda-approval-in-late-stage-breast-cancer/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-35-143",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Cosentyx (secukinumab) (Novartis)",
-        "ticker": "FDA",
-        "summary": "核准 150 mg 用於風濕性多肌痛症（PMR），成為首款且唯一獲 FDA 核准治療 PMR 的抗 IL-17 生物製劑。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Novartis 新聞稿",
-            "url": "https://www.google.com/url?q=https://www.novartis.com/news/media-releases/novartis-cosentyx-becomes-first-and-only-fda-approved-anti-il-17-biologic-people-polymyalgia-rheumatica-pmr&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-36-347",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Selinexor + Ruxolitinib",
-        "ticker": "FDA",
-        "summary": "受理補充新藥申請（sNDA），用於治療骨髓纖維化（Myelofibrosis）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "OncLive",
-            "url": "https://www.google.com/url?q=https://www.onclive.com/view/fda-accepts-snda-for-selinexor-plus-ruxolitinib-in-myelofibrosis&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-37-563",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜RASONQUE (daraxonrasib) (Revolution Medicines)",
-        "ticker": "EMA",
-        "summary": "歐盟執委會（EC）正式核准，為首款獲批用於轉移性胰臟癌的廣譜 RAS 標靶藥物。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "GlobeNewswire",
-            "url": "https://www.google.com/url?q=https://www.manilatimes.net/2026/11/17/tmt-newswire/globenewswire/european-commission-approves-revolution-medicines-rasonque-daraxonrasib-the-first-broad-ras-targeted-medicine-in-metastatic-pancreatic-cancer/2471319&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-38-141",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NMPA｜Ivonescimab + 化療 (康方生物 Akeso)",
-        "ticker": "9926.HK",
-        "summary": "NMPA 受理其 sNDA 並納入優先審評，用於一線治療膽道癌（Biliary Tract Cancer）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PR Newswire",
-            "url": "https://www.google.com/url?q=https://www.manilatimes.net/2026/11/17/tmt-newswire/pr-newswire/akeso-announces-nmpa-acceptance-of-snda-for-ivonescimab-in-combination-with-chemotherapy-for-first-line-biliary-tract-cancer/2471578&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-17-39-934",
-        "date": "2026/11/17",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "PMDA｜伴隨式診斷 (CDx) 與新藥核准清單",
-        "ticker": "PMDA",
-        "summary": "PMDA 更新獲准用於篩選適用病患之伴隨式診斷（CDx）醫材及新藥核准清單。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PMDA 英文官網",
-            "url": "https://www.google.com/url?q=https://www.pmda.go.jp/english/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
           }
         ]
       }
