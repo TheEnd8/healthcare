@@ -904,6 +904,249 @@
     ]
   },
   {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "id": "tg-biopharm_T_110388-5",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Monte Rosa Therapeutics",
+        "ticker": "GLUE",
+        "summary": "🔹 MRT-8102 治療痛風正式[[+啟動二期收案]]。",
+        "analysis": "持續推進分子膠降解劑管線，擴大免疫與發炎疾病布局。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110388"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110388-4",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Harrow",
+        "ticker": "HROW",
+        "summary": "🔹 TRIESENCE 治療術後眼發炎已[[+完成患者收案]]。",
+        "analysis": "預計 2027 上半年公布頂線數據，商業化時程穩步推進。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110388"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110388-3",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Iovance Biotherapeutics",
+        "ticker": "IOVA",
+        "summary": "🔺 lifileucel 治療轉移性肉瘤 SARATOGA 試驗[[+完成首例投藥]]。",
+        "analysis": "早期試驗已證實高緩解率，若軟組織肉瘤持續推進將擴大適應症。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110388"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110388-2",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "BlossomHill Therapeutics",
+        "ticker": "BLSM",
+        "summary": "🔺 BH-30643 於 C797S 陽性肺癌族群展現[[+45%客觀緩解率]]。",
+        "analysis": "克服抗藥性突變展現高度潛力，將推進 SOLARA-2 二期試驗。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110388"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110388-1",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Eupraxia Pharmaceuticals",
+        "ticker": "EPRX",
+        "summary": "🔺 EP-104GI 治療嗜酸性食道炎在 120mg 組別[[+主要終點達標]]。",
+        "analysis": "24週療效顯著，確立中長期劑量開發潛力。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110388"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110388-0",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Tonix Pharmaceuticals",
+        "ticker": "TNXP",
+        "summary": "🔺 TNX-4800 治療萊姆病規劃於 2027Q1 進行[[+二期試驗]]。",
+        "analysis": "一期展現良好安全性與藥代動力學，後續進入二期臨床驗證。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110388"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110387-4",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Opus Genetics Inc.",
+        "ticker": "IRD",
+        "summary": "🔺 一/二期低劑量試驗顯示 [[+100%視覺改善]]，支持後續臨床開發。",
+        "analysis": "基因療法在罕見眼科疾病展現高度潛力，首季將迎來頂線數據。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110387"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110387-3",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Harmony Biosciences Holdings Inc.",
+        "ticker": "HRMY",
+        "summary": "🔺 三期延伸試驗達長期 [[+57%發作下降]]，預計 2027 上半年公布完整數據。",
+        "analysis": "罕見癲癇適應症展現持久療效，朝 2028 年新藥上市許可申請穩步邁進。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110387"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110387-2",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Zai Lab Limited",
+        "ticker": "ZLAB",
+        "summary": "🔺 獲得 [[+突破性療法]] 認定，小細胞肺癌新藥三期試驗持續推進。",
+        "analysis": "具備高度未滿足的醫療需求，預計 2027 年將有更多臨床數據釋出。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110387"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110387-1",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Verastem Inc.",
+        "ticker": "VSTM",
+        "summary": "🔺 一/二期單藥治療數據顯示 [[+46%緩解率]]，展現良好抗癌潛力。",
+        "analysis": "針對 KRAS G12D 突變展現出色的臨床活性，開發進展順利。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110387"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110387-0",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Bright Minds Biosciences Inc.",
+        "ticker": "DRUG",
+        "summary": "🔹 二期試驗長期追蹤顯示發作顯著減少，但遭 [[-FDA暫停]] 兒童入組。",
+        "analysis": "長期療效數據亮眼，惟需解決毒理學疑慮以解除臨床限制。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110387"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110386-0",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Cogent Biosciences",
+        "ticker": "COGT",
+        "summary": "🔻 FDA 要求新增 REMS 計畫因應肝毒性風險， PDUFA 審查日期面臨延長，衍生[[-審查時程延期]]疑慮。",
+        "analysis": "儘管三期試驗主要終點達標且療效顯著，但肝酶升高導致的停藥率與監管要求將對上市時程及未來商業化推廣造成潛在干擾。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110386"
+          }
+        ]
+      }
+    ],
+    "briefs": [
+      {
+        "id": "br-Technology_News_Updates_56302-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "V",
+        "text": "駭客利用 AI 發動低成本網路攻擊，竊取大量支付卡及 CVV，引發市場對 [[-資安漏洞]] 的高度關注。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56302"
+      },
+      {
+        "id": "br-Technology_News_Updates_56301-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示導入 [[-人工智慧]] 反而讓科技員工面臨更多工作量與職場壓力。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56301"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "items": [
       {
@@ -10070,84 +10313,6 @@
           {
             "label": "PMDA 英文官網",
             "url": "https://www.google.com/url?q=https://www.pmda.go.jp/english/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "updatedAt": "2026-11-16 16:30",
-    "items": [
-      {
-        "id": "2026-11-16-0-118",
-        "date": "2026/11/16",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NMPA｜醫療器械臨床試驗方案前置諮詢服務（2026 年第 40 號）",
-        "ticker": "NMPA",
-        "summary": "NMPA 公告全面開展醫療器械臨床試驗方案前置諮詢服務，加速醫材創新審查。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "NMPA 官網",
-            "url": "https://www.google.com/url?q=https://www.nmpa.gov.cn/xxgk/ggtg/index.html&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-16-1-701",
-        "date": "2026/11/16",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "武田藥品 Takeda",
-        "ticker": "4502.T / TAK",
-        "summary": "ADC 候選藥物 arcotatug tavatecan（TAK-921 / 信達 IBI343）獲日本厚勞省授予先驅審查認定（SAKIGAKE）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Takeda 新聞稿",
-            "url": "https://www.google.com/url?q=https://www.takeda.com/jp/newsroom/local-newsreleases/2026/takeda-arcotatug-tavatecan-sakigake-designation-en/&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-16-2-131",
-        "date": "2026/11/16",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Vertex",
-        "ticker": "VRTX",
-        "summary": "推進 IgAN 上市準備工作並公布 2027 年腎臟病、疼痛與先天性腎上腺增生症（CAH）密集催化劑行事曆。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TradingView / Quartr",
-            "url": "https://www.google.com/url?q=https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4637193:0-vrtx-igan-launch-readiness-and-a-packed-2027-kidney-pain-and-cah-catalyst-calendar/&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-16-3-460",
-        "date": "2026/11/16",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜Zybrivo (sintilimab) (信達生物 Innovent)",
-        "ticker": "EMA",
-        "summary": "EMA 人用藥品委員會（CHMP）給予正面推薦意見，建議核准一線治療非鱗狀非小細胞肺癌（nsqNSCLC）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "BioSpace",
-            "url": "https://www.google.com/url?q=https://www.biospace.com/press-releases/innovent-announces-positive-chmp-opinion-recommending-zybrivo-sintilimab-for-first-line-treatment-of-non-squamous-non-small-cell-lung-cancer&amp;source=gmail&amp;ust=1795029904908000&amp;sa=E"
           }
         ]
       }
