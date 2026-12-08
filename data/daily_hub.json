@@ -907,6 +907,96 @@
     "date": "2026-12-08",
     "items": [
       {
+        "id": "gd-1Midc1jiUrvLcNXnGl_nss6Lq9CSptH9B-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Asia Vital Components (3017.TW)",
+        "ticker": "3017.TW",
+        "summary": "雙鴻公布11月營收達24.1億元，月增9%、年增39%，主要受惠 [[+Vera Rubin]] 初始鋪貨與ASIC專案轉向液冷推升單機價值，帶動QTD達成率超前。",
+        "analysis": "散熱大廠受惠AI伺服器水冷滲透率提升，Vera Rubin與多項ASIC專案將延續動能至2027年，基本面維持強勁。",
+        "links": [
+          {
+            "label": "Citi",
+            "url": "https://drive.google.com/file/d/1Midc1jiUrvLcNXnGl_nss6Lq9CSptH9B/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1lX78d_o8UMnDhZtPSG9iABQ5pybxhBOj-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "兆利高力熱處理業務強勁成長",
+        "ticker": "8996.TW",
+        "summary": "11月營收達新台幣17.7億元，年增159%、月增16%，主要由SOFC與液冷業務推動。4Q26營收預估季增29%，且BPHE業務切入CSP之CDU供應鏈並開始出貨，整體營運超越預期。",
+        "analysis": "高力受惠於AI基礎設施帶動的[[+液冷需求]]與SOFC業務擴產，雙引擎動能明確，預估2025至2028年EPS複合成長率達107%，具備產業溢價空間。",
+        "links": [
+          {
+            "label": "Citi",
+            "url": "https://drive.google.com/file/d/1lX78d_o8UMnDhZtPSG9iABQ5pybxhBOj/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-11JUkJj0sGLfUGZWTKdoXVoKvrhzCpE6P-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Auras (3324.TWO): Asia Tech Tour 2026: Solid growth from liquid cooling going into 2027",
+        "ticker": "3324.TW",
+        "summary": "高盛訪視奇鋐管理層，預期伺服器營收佔比將於2027年達到[[+90%]]，受惠於新一代GPU與ASIC伺服器需求強勁，2027年營收成長上看70%以上。",
+        "analysis": "奇鋐在液冷散熱技術持續擴展產品組合至CDU與分歧管，並積極擴充泰國產能，ASIC客戶有望成為2028年主要成長引擎，維持買進評等，目標價1,353元。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/11JUkJj0sGLfUGZWTKdoXVoKvrhzCpE6P/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1iT-sq4zlptrtkgWtT7fjpqInbzqfvPWq-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "志聖 (2467.TW) 管理層拜訪報告：受惠 CoWoS 先進封裝與 AI 載板需求",
+        "ticker": "2467.TW",
+        "summary": "拜訪志聖管理層指出，受惠於晶圓代工與封測廠在 [[+CoWoS]] 與先進封裝的資本支出擴張，10M26 營收年增 84% 至 9 十億新台幣，先進封裝設備交期已延長至 13 個月，訂單能見度延續至 2028 年。",
+        "analysis": "志聖深耕先進封裝與載板設備，隨 IC 封裝尺寸放大與規格升級，設備單價（ASP）與毛利率持續優化，半導體設備營收占比預期在 2027 年突破 50%，成長動能強勁。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1iT-sq4zlptrtkgWtT7fjpqInbzqfvPWq/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1um6myXGE-eCDE3d0cRP7Pn4OwvlEC4BY-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "漢唐 6196.TW 拜訪紀要：廠務工程與化學品供應系統強勁擴張",
+        "ticker": "6196.TW",
+        "summary": "高盛拜訪漢唐管理層，受惠晶圓代工廠、OSAT、記憶體與資料中心擴產，[[+需求前景]]正向，客戶多元化與高技術門檻提升議價能力。",
+        "analysis": "漢唐在化學與氣體供應系統具技術領先地位，受惠AI基礎設施與先進封裝擴產趨勢，結構性毛利率擴張可期。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1um6myXGE-eCDE3d0cRP7Pn4OwvlEC4BY/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1IA6gbiJcKUKVcAdGMb0DwJ1euAj6JEty-0",
         "date": "2026-12-08",
         "industry": "科技硬體、AI 與衛星",
