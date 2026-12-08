@@ -907,6 +907,24 @@
     "date": "2026-12-08",
     "items": [
       {
+        "id": "gd-15v1Tq9RwWV_7OTCJ7GJjDmCjKf1T83aM-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Chroma ATE (2360.TW)",
+        "ticker": "2360.TW",
+        "summary": "致茂公佈11月營收53.36億元，年增109%但月減15%，前兩月表現超越第四季共識預期。母公司營收年增119%至39.98億元，月減主要受測試設備月度出貨波動影響。近期股價因AI基礎建設疑慮與輝達出貨審查修正，預期不確定性消除後將迎來[[+復甦]]。",
+        "analysis": "致茂超過60%營收與AI相關，在電源測試、SLT與光子學等領域具備主導市占率。預估2027E/2028E本益比分別為16倍與13倍，低於歷史平均，花旗重申買進評等，目標價維持2,900元。",
+        "links": [
+          {
+            "label": "Citi",
+            "url": "https://drive.google.com/file/d/15v1Tq9RwWV_7OTCJ7GJjDmCjKf1T83aM/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1p1dHoPNO91ofZhw_6DHjnIvw5jlDxDBE-0",
         "date": "2026-12-08",
         "industry": "科技硬體、AI 與衛星",
