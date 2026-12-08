@@ -907,6 +907,42 @@
     "date": "2026-12-08",
     "items": [
       {
+        "id": "gd-1p1dHoPNO91ofZhw_6DHjnIvw5jlDxDBE-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "GUC (3443.TW): Leading-edge nodes ramp up to drive turnkey business; Nov revenues up 119% YoY; Buy",
+        "ticker": "3443.TW",
+        "summary": "創意11月營收達新台幣86億元，月增2%、年增119%，受惠於先進製程平台持續擴張。量產服務佔營收87%，NRE佔12%。高盛預估第4季營收將季增36%達256億元，並上修2026至2028年[[+營收預估]]1%至10%。",
+        "analysis": "受惠客戶強勁訂單動能及先進製程與先進封裝優勢，創意成長動能延續。高盛維持買進評等，將12個月目標價上調至8,550元，評價基礎基於2Q27E-1Q28E本益比44倍。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1p1dHoPNO91ofZhw_6DHjnIvw5jlDxDBE/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1n91wS_8xbpz-ZgghPpWU3LOr4DRAefZm-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "LandMark Optoelectronics Corp.",
+        "ticker": "3081.TW",
+        "summary": "高盛舉辦法說會指出，受惠傳輸速度超過200G推動，管理層看好[[+矽光子]]與NPO/CPO需求強勁，規劃2027與2028年產能年增150%。",
+        "analysis": "受惠AI資料中心對高速傳輸與低功耗需求，矽光子與NPO技術演進將帶動光通訊供應鏈高度成長，給予買進評等。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1n91wS_8xbpz-ZgghPpWU3LOr4DRAefZm/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1B772uW5fqe9k_T0D3Pva9PstCJ-rQpOG-0",
         "date": "2026-12-08",
         "industry": "科技硬體、AI 與衛星",
