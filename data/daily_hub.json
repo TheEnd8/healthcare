@@ -1701,6 +1701,46 @@
     ],
     "briefs": [
       {
+        "id": "br-tech_4186-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "開發者利用 AI 成功將舊款小米手機改造為高齡專用機，展現 [[+人工智慧]] 在軟體重構上的應用潛力。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4186"
+      },
+      {
+        "id": "br-venture_6661-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "隨著加密市場反彈與法律疑慮解除，輝達股價回神，帶動 [[+AI晶片需求]] 信心。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6661"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56877-0",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家開發出以標靶奈米膠囊輸送雌激素至膀胱細胞的新技術，有效增強細胞對抗泌尿道感染細菌的防禦能力，具備高度 [[+醫療創新]] 潛力。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56877"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56873-0",
+        "date": "2026-12-08",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "長期研究顯示日常食品化學物與永久化學物會使心血管與糖尿病風險增加，引發市場對食品安全與公衛成本的 [[-負向]] 隱憂。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56873"
+      },
+      {
         "id": "br-Technology_News_Updates_56302-0",
         "date": "2026-12-08",
         "industry": "科技硬體、AI 與衛星",
@@ -2033,6 +2073,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-stockbot_9242-0",
+        "date": "2026-12-07",
+        "industry": "總體經濟與美台股",
+        "country": "JP",
+        "ticker": "—",
+        "text": "日圓匯率逼近 [[-161]] 關卡，市場高度關注日本央行升息動向與干預風險，恐牽動全球風險資產表現。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9242"
+      },
       {
         "id": "br-07_supreme-8112-202611-financial-report_-0",
         "date": "2026-12-07",
