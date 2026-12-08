@@ -21,7 +21,7 @@
     .swipe-right { transform: translateX(16px); opacity: 0.5; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+<body class="min-h-screen flex flex-col bg-slate-100 text-slate-900">
 
   <!-- 精簡頂部控制列 -->
   <header id="appHeader" class="sticky top-0 z-40 shadow-sm border-b transition-colors">
@@ -34,7 +34,7 @@
             <i data-lucide="globe" class="w-4 h-4"></i>
           </div>
           <h1 class="text-base font-extrabold tracking-tight">Info Hub</h1>
-          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.5</span>
+          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.6</span>
         </div>
 
         <!-- 搜尋框 -->
@@ -130,12 +130,13 @@
       <button id="btnResetFilters" type="button" class="px-2 py-0.5 rounded bg-amber-200/80 hover:bg-amber-300 text-amber-950 font-bold shrink-0 cursor-pointer">清除篩選</button>
     </div>
 
-    <!-- 市場快訊（同日期、同類別整合，字體與深度區一致，支援每頁筆數／分頁／逐步展開收合） -->
+    <!-- 市場快訊（支援「卡」同日期跨產業橫向網格 與「表」同日期同產業條列折疊，與頂部表／卡連動） -->
     <section id="briefsSection" class="hidden rounded-2xl border-2 border-slate-300 bg-white overflow-hidden shadow-sm">
       <div id="briefsHeader" class="px-4 py-2.5 bg-slate-800 text-white flex items-center justify-between gap-2 flex-wrap cursor-pointer select-none">
         <div class="flex items-center gap-2">
           <span class="text-sm sm:text-base font-extrabold">⚡ 市場快訊</span>
           <span id="briefsCountBadge" class="px-2 py-0.5 rounded-full bg-white/20 text-xs font-bold">0 則</span>
+          <span id="briefsModeTag" class="px-2 py-0.5 rounded-md bg-sky-500/30 border border-sky-400/40 text-sky-200 text-[11px] font-bold">條列模式</span>
         </div>
         <div class="flex items-center gap-2">
           <select id="briefsPageSizeSelect" aria-label="每頁顯示筆數" class="px-2 py-0.5 rounded-md bg-slate-700 border border-slate-500 text-white text-xs font-semibold focus:outline-none cursor-pointer">
@@ -321,10 +322,10 @@
     const INDUSTRY_ORDER = ['生醫產業', '總體經濟與美台股', '科技硬體、AI 與衛星', '消費、零售與傳產'];
     const BIO_SUB_ORDER = ['公司動態', '藥監機關', '重大政策'];
     const INDUSTRY_META = {
-      '生醫產業': { icon: '🧬', banner: 'bg-emerald-700', dot: 'bg-emerald-500', btn: 'bg-emerald-50 text-emerald-700 border-emerald-300 hover:bg-emerald-600 hover:text-white' },
-      '總體經濟與美台股': { icon: '📈', banner: 'bg-indigo-700', dot: 'bg-indigo-500', btn: 'bg-indigo-50 text-indigo-700 border-indigo-300 hover:bg-indigo-600 hover:text-white' },
-      '科技硬體、AI 與衛星': { icon: '🚀', banner: 'bg-sky-700', dot: 'bg-sky-500', btn: 'bg-sky-50 text-sky-700 border-sky-300 hover:bg-sky-600 hover:text-white' },
-      '消費、零售與傳產': { icon: '🛒', banner: 'bg-amber-700', dot: 'bg-amber-500', btn: 'bg-amber-50 text-amber-800 border-amber-300 hover:bg-amber-600 hover:text-white' }
+      '生醫產業': { icon: '🧬', banner: 'bg-emerald-700', badge: 'bg-emerald-700 text-white', dot: 'bg-emerald-500', btn: 'bg-emerald-50 text-emerald-700 border-emerald-300 hover:bg-emerald-600 hover:text-white' },
+      '總體經濟與美台股': { icon: '📈', banner: 'bg-indigo-700', badge: 'bg-indigo-700 text-white', dot: 'bg-indigo-500', btn: 'bg-indigo-50 text-indigo-700 border-indigo-300 hover:bg-indigo-600 hover:text-white' },
+      '科技硬體、AI 與衛星': { icon: '🚀', banner: 'bg-sky-700', badge: 'bg-sky-700 text-white', dot: 'bg-sky-500', btn: 'bg-sky-50 text-sky-700 border-sky-300 hover:bg-sky-600 hover:text-white' },
+      '消費、零售與傳產': { icon: '🛒', banner: 'bg-amber-700', badge: 'bg-amber-700 text-white', dot: 'bg-amber-500', btn: 'bg-amber-50 text-amber-800 border-amber-300 hover:bg-amber-600 hover:text-white' }
     };
 
     const DEFAULT_ITEMS = [
@@ -333,7 +334,7 @@
       { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit / 康方生物', ticker: 'SMMT / 9926.HK', summary: 'HARMONi-3 三期頭對頭[[+擊敗 Keytruda]]（HR 0.70、mPFS 10.4 vs 6.4 月）。', analysis: '打破中國數據難以複製疑慮，確立 PD-1/VEGF 雙抗基石地位；惟需留意嚴重不良事件略高。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] }
     ];
 
-    // 常用券商與機構簡稱對照（超過 10 個英文字母或 6 個中文字時自動轉簡稱）
+    // 常用券商與機構簡稱對照（Google Drive 連結超過 10 個英文字母或 6 個中文字時自動轉簡稱）
     const BROKER_ABBR_RULES = [
       [/morgan\s*stanley|摩根士丹利/i, 'MS'],
       [/goldman\s*sachs|高盛/i, 'GS'],
@@ -355,7 +356,7 @@
       [/mizuho|瑞穗/i, 'Mizuho'],
       [/piper\s*sandler/i, 'Piper'],
       [/needham/i, 'Needham'],
-      [/oppenheimer/i, 'Oppenheimer'.slice(0, 10)],
+      [/oppenheimer/i, 'Oppenheime'],
       [/guggenheim/i, 'Guggenheim'],
       [/stifel/i, 'Stifel'],
       [/wedbush/i, 'Wedbush'],
@@ -388,10 +389,10 @@
       for (const [re, abbr] of BROKER_ABBR_RULES) {
         if (re.test(s)) return abbr;
       }
-      const hasCJK = /[一-鿿]/.test(s);
+      const hasCJK = /[\u4e00-\u9fff]/.test(s);
       if (hasCJK) {
         s = s.replace(/(證券|投顧|投信|期貨|研究部|金控|銀行|資本|管理顧問)$/g, '').trim() || s;
-        const cjkCount = (s.match(/[一-鿿]/g) || []).length;
+        const cjkCount = (s.match(/[\u4e00-\u9fff]/g) || []).length;
         return cjkCount > 6 ? s.slice(0, 6) : s;
       }
       const letterCount = (s.match(/[A-Za-z]/g) || []).length;
@@ -548,7 +549,7 @@
     }
     function toggleWL(sym) {
       const clean = String(sym || '').split('/')[0].trim();
-      if (!clean) return;
+      if (!clean || clean === '—') return;
       const idx = state.watchlist.findIndex(w => w.toLowerCase() === clean.toLowerCase());
       if (idx !== -1) state.watchlist.splice(idx, 1); else state.watchlist.push(clean);
       render();
@@ -610,6 +611,7 @@
       $('themeSelect').value = state.theme;
       $('watchlistCountBadge').textContent = state.watchlist.length;
       $('briefsPageSizeSelect').value = String(state.briefsPageSize ?? 10);
+      $('briefsModeTag').textContent = isTable ? '條列模式' : '卡片模式';
     }
 
     function getAllDatesSorted() {
@@ -625,7 +627,6 @@
       const sorted = rawList.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
       sorted.forEach(item => {
         const keyTicker = String(item.ticker || '').replace(/\.(TW|TWO|HK|US)$/i, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
-        const itemUrls = (item.links || []).map(l => l.url).filter(Boolean);
         let target = out.find(ex => {
           if (ex.industry !== item.industry || (ex.bioType || '') !== (item.bioType || '')) return false;
           const sameTicker = Boolean(keyTicker && keyTicker.length >= 3 && ex._keyTicker === keyTicker);
@@ -783,7 +784,7 @@
       return `<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">${items.map((r, i) => renderSingleCard(r, i, btnCls, q, false)).join('')}</div>`;
     }
 
-    // 市場快訊：同日期整合、同類別整合、字體與深度區一致、每頁筆數選擇＋分頁＋逐步展開收合
+    // 市場快訊：卡片模式（同日期跨產業統一網格橫向填滿換列）與條列模式（同日期→同產業折疊）雙模式連動
     function renderBriefsSection(selectedDateSet, q) {
       const filtered = state.briefs.filter(b => {
         const d = normDate(b.date);
@@ -791,7 +792,7 @@
         if (state.activeIndustry !== 'all' && b.industry !== state.activeIndustry) return false;
         if (state.countryFilter !== 'all' && b.country !== state.countryFilter) return false;
         if (state.watchlistOnly && !isWL(`${b.ticker || ''} ${b.text || ''}`)) return false;
-        if (q && !`${b.industry} ${b.ticker || ''} ${b.text || ''}`.toLowerCase().includes(q)) return false;
+        if (q && !`${b.industry} ${b.ticker || ''} ${b.text || ''} ${b.source || ''}`.toLowerCase().includes(q)) return false;
         return true;
       }).sort((a, b) => {
         const dCmp = String(b.date).localeCompare(String(a.date));
@@ -840,43 +841,89 @@
           const ib = INDUSTRY_ORDER.indexOf(b[0]);
           return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
         });
+        const dayTotal = Array.from(indMap.values()).reduce((acc, arr) => acc + arr.length, 0);
 
-        bodyHtml += `
-          <div class="border-b-2 border-slate-300 last:border-b-0">
-            <div class="px-4 py-1.5 bg-slate-200/90 border-b border-slate-300 flex items-center justify-between">
-              <span class="font-mono text-xs sm:text-sm font-extrabold text-slate-800">📅 ${dateStr}（${shortDate(dateStr)}）</span>
-              <span class="text-xs font-semibold text-slate-600">${Array.from(indMap.values()).reduce((acc, arr) => acc + arr.length, 0)} 則快訊</span>
-            </div>
-            <div class="p-3 space-y-3">
-              ${sortedInds.map(([ind, list]) => {
-                const meta = INDUSTRY_META[ind] || INDUSTRY_META['總體經濟與美台股'];
-                const gKey = `${dateStr}__${ind}`;
-                const isCollapsed = Boolean(state.collapsedBriefGroups[gKey]);
-                return `
-                  <div class="rounded-xl border-2 border-slate-300 bg-white overflow-hidden shadow-2xs">
-                    <button type="button" data-brief-group="${esc(gKey)}" class="brief-group-toggle w-full px-3.5 py-2 bg-slate-100 hover:bg-slate-200/80 border-b border-slate-300 flex items-center justify-between text-left cursor-pointer transition">
-                      <span class="text-xs sm:text-sm font-extrabold text-slate-800">${meta.icon} ${esc(ind)}（${list.length}）</span>
-                      <span class="text-xs font-bold text-slate-600">${isCollapsed ? '▸ 展開' : '▾ 收合'}</span>
-                    </button>
-                    <div class="${isCollapsed ? 'hidden' : ''} divide-y divide-slate-300 text-xs sm:text-sm">
-                      ${list.map((b, idx) => {
-                        const cm = COUNTRY_MAP[b.country] || COUNTRY_MAP.GL;
-                        const rowBg = idx % 2 === 1 ? 'bg-slate-100/90' : 'bg-white';
-                        return `
-                          <div class="${rowBg} px-3.5 py-2.5 flex items-start justify-between gap-3 hover:bg-sky-50/50 transition-colors">
-                            <div class="flex items-start gap-2 flex-wrap leading-relaxed flex-1">
-                              <span class="shrink-0 mt-0.5">${cm.flag}</span>
-                              ${b.ticker && b.ticker !== '—' ? renderClickableTokens(b.ticker, true, q) : ''}
-                              <span class="text-slate-800">${renderRich(b.text, q)}</span>
-                            </div>
-                            ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded-md border border-sky-300 bg-sky-50 hover:bg-sky-600 hover:text-white text-xs font-semibold text-sky-700 shrink-0 transition">↗ ${esc(shortenSourceLabel(b.source, b.url))}</a>` : ''}
-                          </div>`;
-                      }).join('')}
-                    </div>
-                  </div>`;
-              }).join('')}
-            </div>
-          </div>`;
+        if (state.viewMode === 'card') {
+          // 卡片模式：同日期不同產業排在同一列，橫向填滿（3欄/2欄）後自然換列
+          const dayFlatList = sortedInds.flatMap(([, list]) => list);
+          bodyHtml += `
+            <div class="border-b-2 border-slate-300 last:border-b-0">
+              <div class="px-4 py-1.5 bg-slate-200/90 border-b border-slate-300 flex items-center justify-between">
+                <span class="font-mono text-xs sm:text-sm font-extrabold text-slate-800">📅 ${dateStr}（${shortDate(dateStr)}）</span>
+                <span class="text-xs font-semibold text-slate-600">${dayTotal} 則快訊</span>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3 p-3 bg-slate-50/70">
+                ${dayFlatList.map((b, idx) => {
+                  const meta = INDUSTRY_META[b.industry] || INDUSTRY_META['總體經濟與美台股'];
+                  const cm = COUNTRY_MAP[b.country] || COUNTRY_MAP.GL;
+                  const wl = isWL(`${b.ticker || ''} ${b.text || ''}`);
+                  const cardBg = wl
+                    ? 'bg-amber-50/80 border-amber-300'
+                    : (idx % 2 === 1 ? 'bg-slate-100/90 border-slate-300' : 'bg-white border-slate-300');
+                  const hasTicker = b.ticker && b.ticker !== '—';
+                  return `
+                    <div class="rounded-xl border-2 p-3.5 space-y-2.5 shadow-sm flex flex-col justify-between ${cardBg}">
+                      <div class="space-y-2">
+                        <div class="flex items-start justify-between gap-2">
+                          <div class="flex items-center gap-1.5 flex-wrap">
+                            <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold ${meta.badge}">${meta.icon} ${esc(b.industry)}</span>
+                            <span class="text-[11px] text-slate-600 font-semibold">${cm.flag} ${cm.label}</span>
+                            ${hasTicker ? renderClickableTokens(b.ticker, true, q) : ''}
+                          </div>
+                          ${hasTicker ? `<button type="button" data-wl="${esc(b.ticker)}" title="切換關注" class="wl-star text-sm leading-none shrink-0 cursor-pointer ${wl ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">${wl ? '★' : '☆'}</button>` : ''}
+                        </div>
+                        <div class="text-xs sm:text-sm text-slate-800 leading-relaxed">${renderRich(b.text, q)}</div>
+                      </div>
+                      <div class="pt-2 border-t border-slate-300/80 flex items-center justify-between gap-2">
+                        <span class="font-mono text-[11px] text-slate-500 font-semibold">${shortDate(b.date)}</span>
+                        ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-semibold transition ${meta.btn}">↗ ${esc(shortenSourceLabel(b.source, b.url))}</a>` : ''}
+                      </div>
+                    </div>`;
+                }).join('')}
+              </div>
+            </div>`;
+        } else {
+          // 條列模式：同日期 → 同產業分類折疊
+          bodyHtml += `
+            <div class="border-b-2 border-slate-300 last:border-b-0">
+              <div class="px-4 py-1.5 bg-slate-200/90 border-b border-slate-300 flex items-center justify-between">
+                <span class="font-mono text-xs sm:text-sm font-extrabold text-slate-800">📅 ${dateStr}（${shortDate(dateStr)}）</span>
+                <span class="text-xs font-semibold text-slate-600">${dayTotal} 則快訊</span>
+              </div>
+              <div class="p-3 space-y-3">
+                ${sortedInds.map(([ind, list]) => {
+                  const meta = INDUSTRY_META[ind] || INDUSTRY_META['總體經濟與美台股'];
+                  const gKey = `${dateStr}__${ind}`;
+                  const isCollapsed = Boolean(state.collapsedBriefGroups[gKey]);
+                  return `
+                    <div class="rounded-xl border-2 border-slate-300 bg-white overflow-hidden shadow-2xs">
+                      <button type="button" data-brief-group="${esc(gKey)}" class="brief-group-toggle w-full px-3.5 py-2 bg-slate-100 hover:bg-slate-200/80 border-b border-slate-300 flex items-center justify-between text-left cursor-pointer transition">
+                        <span class="text-xs sm:text-sm font-extrabold text-slate-800">${meta.icon} ${esc(ind)}（${list.length}）</span>
+                        <span class="text-xs font-bold text-slate-600">${isCollapsed ? '▸ 展開' : '▾ 收合'}</span>
+                      </button>
+                      <div class="${isCollapsed ? 'hidden' : ''} divide-y divide-slate-300 text-xs sm:text-sm">
+                        ${list.map((b, idx) => {
+                          const cm = COUNTRY_MAP[b.country] || COUNTRY_MAP.GL;
+                          const wl = isWL(`${b.ticker || ''} ${b.text || ''}`);
+                          const rowBg = wl ? 'bg-amber-50/80' : (idx % 2 === 1 ? 'bg-slate-100/90' : 'bg-white');
+                          const hasTicker = b.ticker && b.ticker !== '—';
+                          return `
+                            <div class="${rowBg} px-3.5 py-2.5 flex items-start justify-between gap-3 hover:bg-sky-50/50 transition-colors">
+                              <div class="flex items-start gap-2 flex-wrap leading-relaxed flex-1">
+                                ${hasTicker ? `<button type="button" data-wl="${esc(b.ticker)}" class="wl-star text-sm leading-none mt-0.5 cursor-pointer ${wl ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">${wl ? '★' : '☆'}</button>` : ''}
+                                <span class="shrink-0 mt-0.5">${cm.flag}</span>
+                                ${hasTicker ? renderClickableTokens(b.ticker, true, q) : ''}
+                                <span class="text-slate-800">${renderRich(b.text, q)}</span>
+                              </div>
+                              ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded-md border text-xs font-semibold shrink-0 transition ${meta.btn}">↗ ${esc(shortenSourceLabel(b.source, b.url))}</a>` : ''}
+                            </div>`;
+                        }).join('')}
+                      </div>
+                    </div>`;
+                }).join('')}
+              </div>
+            </div>`;
+        }
       }
       $('briefsBody').innerHTML = bodyHtml;
 
@@ -1035,6 +1082,23 @@
           ★ ${esc(w)}
           <button type="button" data-wl-remove="${esc(w)}" class="wl-remove-btn text-amber-700 hover:text-rose-600 font-bold cursor-pointer">×</button>
         </span>`).join('');
+    }
+
+    function copyTextSafe(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return ok;
+      } catch (_) {
+        return false;
+      }
     }
 
     async function pushWatchlistToGitHub() {
@@ -1250,7 +1314,11 @@
     $('btnClearAllWatchlist').addEventListener('click', () => { state.watchlist = []; state.watchlistOnly = false; renderWatchlistModalChips(); render(); });
     $('btnCopySyncUrl').addEventListener('click', () => {
       const url = `${window.location.origin}${window.location.pathname}?wl=${encodeURIComponent(state.watchlist.join(','))}&theme=${encodeURIComponent(state.theme)}`;
-      navigator.clipboard.writeText(url).then(() => { $('syncUrlMsg').textContent = '✅ 已複製'; });
+      if (copyTextSafe(url)) {
+        $('syncUrlMsg').textContent = '✅ 已複製';
+      } else {
+        $('syncUrlMsg').textContent = '❌ 複製失敗';
+      }
     });
     $('btnPushWatchlistGH').addEventListener('click', pushWatchlistToGitHub);
     $('btnPullWatchlistGH').addEventListener('click', () => pullWatchlistFromGitHub(false));
