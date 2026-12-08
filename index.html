@@ -34,7 +34,7 @@
             <i data-lucide="globe" class="w-4 h-4"></i>
           </div>
           <h1 class="text-base font-extrabold tracking-tight">Info Hub</h1>
-          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.6</span>
+          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.7</span>
         </div>
 
         <!-- 搜尋框 -->
@@ -318,6 +318,14 @@
       { id: 'GL', label: '全球', flag: '🌐', order: 6 }
     ];
     const COUNTRY_MAP = Object.fromEntries(COUNTRY_META.map(c => [c.id, c]));
+    const COUNTRY_BADGE = {
+      TW: 'bg-emerald-700 text-white',
+      US: 'bg-blue-700 text-white',
+      EU: 'bg-indigo-700 text-white',
+      CN: 'bg-rose-700 text-white',
+      JP: 'bg-amber-700 text-white',
+      GL: 'bg-slate-700 text-white'
+    };
 
     const INDUSTRY_ORDER = ['生醫產業', '總體經濟與美台股', '科技硬體、AI 與衛星', '消費、零售與傳產'];
     const BIO_SUB_ORDER = ['公司動態', '藥監機關', '重大政策'];
@@ -784,6 +792,38 @@
       return `<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5">${items.map((r, i) => renderSingleCard(r, i, btnCls, q, false)).join('')}</div>`;
     }
 
+    // 藥監機關專用卡片：比照市場快訊模式，不同國家卡片排在同一列橫向填滿後換列
+    function renderRegCards(items, btnCls, q) {
+      const sorted = items.slice().sort((a, b) => (COUNTRY_MAP[a.country]?.order ?? 99) - (COUNTRY_MAP[b.country]?.order ?? 99));
+      return `<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">${sorted.map((r, idx) => {
+        const cm = COUNTRY_MAP[r.country] || COUNTRY_MAP.GL;
+        const badgeCls = COUNTRY_BADGE[r.country] || COUNTRY_BADGE.GL;
+        const cardBg = r._isWL ? 'bg-amber-50/80 border-amber-300' : (idx % 2 === 1 ? 'bg-slate-100/90 border-slate-300' : 'bg-white border-slate-300');
+        const hasTicker = r.ticker && r.ticker !== '—';
+        const analysisHtml = renderAnalysisCell(r, q);
+        return `
+          <div class="rounded-xl border-2 p-3.5 space-y-2.5 shadow-sm flex flex-col justify-between ${cardBg}">
+            <div class="space-y-2">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold ${badgeCls}">${cm.flag} ${cm.label}</span>
+                  ${hasTicker ? renderClickableTokens(r.ticker, true, q) : ''}
+                  ${r._updates.length > 1 ? `<span class="px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[10px] font-bold">整合 ${r._updates.length} 則</span>` : ''}
+                </div>
+                <button type="button" data-wl="${esc(r.ticker || r.title)}" class="wl-star text-sm leading-none shrink-0 cursor-pointer ${r._isWL ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">${r._isWL ? '★' : '☆'}</button>
+              </div>
+              <div class="font-bold text-slate-900 text-sm leading-snug">${renderClickableTokens(r.title, false, q)}</div>
+              <div class="text-xs sm:text-sm text-slate-800 leading-relaxed">${renderSummaryCell(r, q)}</div>
+              ${analysisHtml ? `<div class="p-2.5 rounded-lg bg-white/85 border border-slate-300 text-xs sm:text-sm text-slate-800 leading-relaxed"><span class="font-bold text-slate-900">短評：</span>${analysisHtml}</div>` : ''}
+            </div>
+            <div class="pt-2 border-t border-slate-300/80 flex items-center justify-between gap-2">
+              <span class="font-mono text-[11px] text-slate-500 font-semibold">${shortDate(r.date)}</span>
+              <div>${renderLinksCell(r.links, btnCls)}</div>
+            </div>
+          </div>`;
+      }).join('')}</div>`;
+    }
+
     // 市場快訊：卡片模式（同日期跨產業統一網格橫向填滿換列）與條列模式（同日期→同產業折疊）雙模式連動
     function renderBriefsSection(selectedDateSet, q) {
       const filtered = state.briefs.filter(b => {
@@ -1019,15 +1059,22 @@
             BIO_SUB_ORDER.forEach(sub => {
               const subList = list.filter(x => (x.bioType || '公司動態') === sub);
               if (!subList.length) return;
-              const needCountrySub = (sub === '藥監機關' || sub === '重大政策');
-              const subBadge = sub === '公司動態' ? 'bg-sky-600' : (sub === '藥監機關' ? 'bg-violet-600' : 'bg-amber-600');
+              const isReg = sub === '藥監機關';
+              const needCountrySub = (isReg || sub === '重大政策');
+              const subBadge = sub === '公司動態' ? 'bg-sky-600' : (isReg ? 'bg-violet-600' : 'bg-amber-600');
+              const subNote = isReg
+                ? (state.viewMode === 'card' ? ' · 跨國卡片並列' : ' · 依國家別分組')
+                : (needCountrySub ? ' · 依國家別分組' : '');
+              const bodyView = state.viewMode === 'table'
+                ? renderTable(subList, meta.btn, q, needCountrySub)
+                : (isReg ? renderRegCards(subList, meta.btn, q) : renderCards(subList, meta.btn, q, needCountrySub));
               subHtml += `
                 <div class="space-y-2">
                   <div class="flex items-center gap-2">
                     <span class="px-2 py-0.5 rounded-md text-xs font-bold text-white ${subBadge}">${sub}</span>
-                    <span class="text-xs font-semibold text-slate-600">${subList.length} 則${needCountrySub ? ' · 依國家別分組' : ''}</span>
+                    <span class="text-xs font-semibold text-slate-600">${subList.length} 則${subNote}</span>
                   </div>
-                  ${state.viewMode === 'table' ? renderTable(subList, meta.btn, q, needCountrySub) : renderCards(subList, meta.btn, q, needCountrySub)}
+                  ${bodyView}
                 </div>`;
             });
             html += `
