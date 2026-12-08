@@ -907,6 +907,96 @@
     "date": "2026-12-08",
     "items": [
       {
+        "id": "gd-1IA6gbiJcKUKVcAdGMb0DwJ1euAj6JEty-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "Mitac (3706.TW)",
+        "ticker": "3706.TW",
+        "summary": "高盛發布神達研究報告，看好其多類別AI機櫃需求強勁，美國廠產能將於2027與2028年分別擴增 [[+50%]]，並維持買進評等與目標價105.48元。",
+        "analysis": "神達受惠於美國廠產能擴充、強大研發能力與AMD AI伺服器需求，機櫃級與液冷技術布局完整，營運動能強勁。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1IA6gbiJcKUKVcAdGMb0DwJ1euAj6JEty/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1C-OjiCO5guPkDXN0rcfumYyRiUPgNjFq-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "南亞科 (2408.TW)",
+        "ticker": "2408.TW",
+        "summary": "南亞科11月營收月增2%至新台幣47.3億元，受惠DRAM平均售價上揚及匯率利好。公司預期4Q26與1Q27營收將分別季增8%與19%，並持續擴充DRAM產能與推動DDR5/LPDDR5產品組合升級。維持評等[[+中立]]。",
+        "analysis": "儘管消費性電子定價偏低微幅下修獲利預估，但在DRAM平均售價持穩及AI與DDR5升級趨勢帶動下，整體營運展望維持正向，目標價設定於398元。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1C-OjiCO5guPkDXN0rcfumYyRiUPgNjFq/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1hA0qdoNSVWkchNTT-aJZz1NE32QYzLtZ-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 4,
+        "title": "TFT-LCD Panel Price Outlook for Dec-26",
+        "ticker": "2409.TW",
+        "summary": "🔺 預期12月份主流電視與IT面板價格皆維持持平MoM，4Q26電視面板出貨量預期季減高個位數百分比，IT與筆電面板出貨量預期分別季減約10%與25%，面板廠 [[-產能利用率]] 預期在4Q26將降至低80%水準。",
+        "analysis": "受需求淡季及品牌廠庫存控制影響，面板廠議價能力減弱，雖供應端紀律提供價格下檔支撐，但台廠評價面臨AI題材降溫後的修正壓力。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1hA0qdoNSVWkchNTT-aJZz1NE32QYzLtZ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1UYowpb8K2afzhZqQC41Glyc2UgrC0_5E-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "智邦 11 月營收年增 107% 優於預期",
+        "ticker": "2345.TW",
+        "summary": "智邦公布11月合併營收達新台幣465.99億元，月增4%、年增107%，累計前11月營收穩健成長。第四季營收超越市場預期，主要受惠於資料中心需求強勁與新舊客戶訂單放量，展現 [[+強勁成長動能]]。",
+        "analysis": "智邦11月營收超越預期，且第四季受惠零組件寄售模式帶動毛利率改善。展望2027年，網路交換器升級與自研AI加速器需求將持續推動營運成長，維持買進評等與目標價2,250元。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1UYowpb8K2afzhZqQC41Glyc2UgrC0_5E/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1phvZHvjlFgHfjya0HaB2XHTBZdoKBEI3-0",
+        "date": "2026-12-08",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "研華 Advantech",
+        "ticker": "2395.TW",
+        "summary": "研華公布11月營收達116.94億元創歷史新高，年增98%、月增3%，北美與台灣地區表現強勁，帶動 [[+四季營收]] 表現優於預期。",
+        "analysis": "受惠於邊緣AI發展與物聯網市場擴張，研華訂單出貨比維持高檔，摩根士丹利維持增加持股評等，目標價720元。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1phvZHvjlFgHfjya0HaB2XHTBZdoKBEI3/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1jRHvc5W48Ys3SawUT9p4O7_hNM3yGIad-0",
         "date": "2026-12-08",
         "industry": "科技硬體、AI 與衛星",
