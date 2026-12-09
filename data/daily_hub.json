@@ -907,6 +907,96 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1Pi--Dd2unPd4fhL3ifJN-5gyFjoiotwE-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "Asian Semis October WSTS & Outlook",
+        "ticker": "2330.TW",
+        "summary": "十月份全球半導體營收年增[[+144%]]，邏輯晶片營收年增41%，記憶體營收暴增423%。AI運算需求強勁帶動先進製程產能持續滿載，記憶體ASP受惠結構性供應緊俏而大幅走揚。",
+        "analysis": "半導體正處於50年來最長上升週期，AI伺服器強勁需求排擠傳統消費性電子，各大廠資本支出上修且價格調漲順利，產業能見度極高。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1Pi--Dd2unPd4fhL3ifJN-5gyFjoiotwE/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1h_fL4WDxkROHxD7ACJNtqMddKG_DnOpe-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Marvell Technology Inc",
+        "ticker": "MRVL.US",
+        "summary": "🔺 公司長期模型已預期 [[+2028年]] AI支出將顯著放緩，且超過80%增長動能來自客製化設計、互聯、交換器及ASIC等多元驅動因素。",
+        "analysis": "儘管市場擔憂AI支出放緩，Marvell憑藉多元的ASIC與交換器產品線確保強勁成長，前景穩健。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1h_fL4WDxkROHxD7ACJNtqMddKG_DnOpe/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1tKOIba98intv9Hpb90gKDM7VUfTDQ4nf-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Post-Quantum Cryptography (PQC) 產業影響分析",
+        "ticker": "—",
+        "summary": "🔺 AI發展加速後量子密碼加密需求，推升硬體與軟體升級週期延續至[[+2027至2028年]]，約20至25%園區網路設備面臨汰換需求。",
+        "analysis": "資安威脅加劇迫使企業進行網路架構升級，帶動網通設備內容價值與ASP提升，Cisco與F5等供應商具備相對優勢。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1tKOIba98intv9Hpb90gKDM7VUfTDQ4nf/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1ImtX0ebTzr2Q6JqjXWJc3lPfJFuBryCv-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "CN",
+        "importance": 4,
+        "title": "RoboSense Technology (2498.HK)",
+        "ticker": "2498.HK",
+        "summary": "摩根大通發布速速通報指出，儘管第三季毛利率面臨成本與定價壓力，但受惠於出貨動能強勁及自有SPAD-SoC方案導入，預期第四季毛利率將回升至24%以上，並[[+實現調整後獲利轉正]]。公司預估2025至2028年營收複合成長率達33%。",
+        "analysis": "速速點評：光達滲透率提升與機器人應用持續提供結構性順風，空間相機業務亦獲海外大廠青睞，長線成長動能無虞。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1ImtX0ebTzr2Q6JqjXWJc3lPfJFuBryCv/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1_baIFnjGdxc7YbLFkrawgOvt97eKG4L6-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "鴻海精密",
+        "ticker": "2317.TW",
+        "summary": "鴻海公布11月營收達1.26兆元，年增49%、月減3%，主要受消費性電子高基期影響，但雲端網路營收因 [[+GB300]] 出貨改善而顯著月增。",
+        "analysis": "受惠於強勁的AI伺服器出貨與傳統旺季支撐，第四季營運展望維持正向，2027年在主要客戶市佔率擴大下，成長動能無虞。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1_baIFnjGdxc7YbLFkrawgOvt97eKG4L6/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-11-67MelopaedRQHmthd1eJaggG1BHe-b-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
