@@ -907,6 +907,42 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1FN6ev8-LGKv8rIGxcSQUanQHcpETI2D3-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "頎邦",
+        "ticker": "6147.TW",
+        "summary": "🔺 頎邦受惠光通訊升級至200G需採用金凸塊，今年矽光業務佔營收近6%，明年可望[[+倍數成長]]，並順利切入韓系客戶驅動IC轉單。",
+        "analysis": "矽光子技術與高階封裝需求強勁，加上市佔率擴大與產品組合優化，中長期成長動能明確，維持增加持股評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1FN6ev8-LGKv8rIGxcSQUanQHcpETI2D3/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1aevsIa-L_iTmW-dhZoyPjjsNmN1Lis3B-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "新日興",
+        "ticker": "3376.TW",
+        "summary": "🔺 前三季EPS年減68%至0.39元，主因NB需求疲弱及研發支出較高；摺疊手機軸承維持主供角色，採研發成本回認與銷貨分潤模式，航太與[[+AI伺服器]]新業務將成中長期動能。",
+        "analysis": "短期受消費性產品營收較弱與摺疊手機認列方式轉變影響，獲利表現疲弱；中長期聚焦2027年航太與AI等新業務放量及新機台到貨貢獻。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1aevsIa-L_iTmW-dhZoyPjjsNmN1Lis3B/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1wteeTkM4FMCyOZoMweVNxbosstqsIg5U-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
