@@ -34,7 +34,7 @@
             <i data-lucide="globe" class="w-4 h-4"></i>
           </div>
           <h1 class="text-base font-extrabold tracking-tight">Info Hub</h1>
-          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.7</span>
+          <span id="verBadge" class="px-1.5 py-0.5 rounded text-[10px] font-bold">v6.8</span>
         </div>
 
         <!-- 搜尋框 -->
@@ -48,6 +48,11 @@
 
         <!-- 右側精簡控制項 -->
         <div class="flex items-center gap-1.5 shrink-0 flex-wrap">
+          <button id="btnOpenSourcesModal" type="button" title="管理追蹤的 Telegram 頻道與網站 RSS" class="hdr-btn inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-xs font-semibold cursor-pointer transition">
+            <i data-lucide="rss" class="w-3.5 h-3.5 text-sky-500"></i>
+            <span class="hidden sm:inline">追蹤來源</span>
+            <span>(<span id="sourcesCountBadge">8</span>)</span>
+          </button>
           <button id="btnOpenUniverseModal" type="button" title="每週離峰名單自動更新排程" class="hdr-btn inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-xs font-semibold cursor-pointer transition">
             <i data-lucide="database" class="w-3.5 h-3.5"></i>
             <span class="hidden md:inline">名單排程</span>
@@ -230,6 +235,103 @@
     </div>
   </div>
 
+  <!-- 追蹤來源管理 Modal（Telegram 頻道與網站 RSS，同步至 data/sources.json） -->
+  <div id="sourcesModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden text-slate-900 flex flex-col max-h-[90vh]">
+      <div class="bg-slate-900 text-white px-5 py-3.5 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2">
+          <i data-lucide="rss" class="w-4 h-4 text-sky-400"></i>
+          <h3 class="text-sm font-bold">追蹤來源管理（Telegram 頻道 / 網站 RSS）</h3>
+        </div>
+        <button id="btnCloseSourcesModal" type="button" class="p-1 rounded-lg hover:bg-white/15 cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+
+      <!-- 分頁列 -->
+      <div class="px-4 pt-3 pb-2 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-2 flex-wrap shrink-0">
+        <div class="flex items-center gap-1.5">
+          <button id="tabSrcChannels" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition">✈️ Telegram 頻道 (<span id="srcChCount">0</span>)</button>
+          <button id="tabSrcRss" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition">🌐 追蹤網站 RSS (<span id="srcRssCount">0</span>)</button>
+        </div>
+        <button id="btnResetDefaultSources" type="button" class="text-[11px] font-semibold text-slate-500 hover:text-rose-600 cursor-pointer">還原預設清單</button>
+      </div>
+
+      <!-- 可捲動主體 -->
+      <div class="p-4 space-y-4 overflow-y-auto flex-1 text-xs text-slate-700">
+        <!-- 新增 / 編輯表單 -->
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span id="srcFormTitle" class="font-bold text-slate-900 text-xs">➕ 新增 Telegram 頻道</span>
+            <button id="btnCancelSrcEdit" type="button" class="hidden text-[11px] font-semibold text-slate-500 hover:text-slate-800 cursor-pointer">取消編輯</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div>
+              <label id="lblSrcIdOrUrl" class="block text-[11px] font-semibold text-slate-600 mb-0.5">頻道代號（@xxx 或 t.me 網址）</label>
+              <input id="srcIdOrUrlInput" type="text" placeholder="例如 biopharm_T 或 @venture_tg" class="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">顯示簡稱（網頁連結顯示用）</label>
+              <input id="srcShortNameInput" type="text" placeholder="例如 BioPharm 或 科技新報" class="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">預設產業分類</label>
+              <select id="srcIndustrySelect" class="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
+                <option value="生醫產業">🧬 生醫產業</option>
+                <option value="總體經濟與美台股">📈 總體經濟與美台股</option>
+                <option value="科技硬體、AI 與衛星">🚀 科技硬體、AI 與衛星</option>
+                <option value="消費、零售與傳產">🛒 消費、零售與傳產</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">解析模式</label>
+              <select id="srcModeSelect" class="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
+                <option value="macro_filtered">市場快訊（篩選核心財經／科技）</option>
+                <option value="biotech_multimodal">生技多模態（含附圖解析 → 深度追蹤）</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">預設 Hashtag</label>
+              <input id="srcDefaultTagInput" type="text" placeholder="例如 #科技產業" class="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold text-slate-600 mb-0.5">備註標籤（選填）</label>
+              <input id="srcLabelInput" type="text" placeholder="例如 創投快訊" class="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <span id="srcFormMsg" class="text-[11px] font-semibold text-rose-600"></span>
+            <button id="btnSaveSrcItem" type="button" class="px-3.5 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold cursor-pointer transition">加入清單</button>
+          </div>
+        </div>
+
+        <!-- 現有清單 -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-slate-800">目前追蹤清單（修改後請點擊下方「儲存至雲端」生效）</span>
+            <span id="srcDirtyBadge" class="hidden px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold">有未儲存變更</span>
+          </div>
+          <div id="srcListContainer" class="space-y-2"></div>
+        </div>
+
+        <hr class="border-slate-200" />
+
+        <!-- GitHub 雲端同步區塊 -->
+        <div class="space-y-2 bg-indigo-50/70 p-3.5 rounded-xl border border-indigo-200">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span class="font-bold text-indigo-950">GitHub 雲端同步（寫入 data/sources.json）</span>
+            <span class="text-[11px] text-indigo-700">與關注股共用本機 Token</span>
+          </div>
+          <input id="srcGhTokenInput" type="password" placeholder="貼上 GitHub Fine-Grained Token（需 Contents: Read and write 權限）" class="w-full px-2.5 py-1.5 border border-indigo-200 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <div class="flex items-center gap-2 flex-wrap">
+            <button id="btnPushSourcesGH" type="button" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-bold cursor-pointer transition">儲存至雲端</button>
+            <button id="btnPullSourcesGH" type="button" class="px-3 py-1.5 rounded-lg bg-white hover:bg-indigo-100 text-indigo-700 border border-indigo-300 font-semibold cursor-pointer transition">從雲端載入</button>
+            <button id="btnCopySourcesJson" type="button" class="px-3 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold cursor-pointer transition">複製 JSON</button>
+            <span id="srcGhStatus" class="font-semibold text-indigo-800"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
     const STORAGE_KEY = 'info_hub_v6_prefs';
     const GH_TOKEN_KEY = 'unified_info_hub_gh_token';
@@ -342,6 +444,25 @@
       { id: 'def-3', date: '2026-11-30', industry: '生醫產業', bioType: '公司動態', country: 'US', importance: 5, title: 'Summit / 康方生物', ticker: 'SMMT / 9926.HK', summary: 'HARMONi-3 三期頭對頭[[+擊敗 Keytruda]]（HR 0.70、mPFS 10.4 vs 6.4 月）。', analysis: '打破中國數據難以複製疑慮，確立 PD-1/VEGF 雙抗基石地位；惟需留意嚴重不良事件略高。', links: [{ label: '優分析', url: 'https://uanalyze.com.tw/articles/3415862041' }] }
     ];
 
+    const DEFAULT_SOURCES = {
+      channels: [
+        { id: 'biopharm_T',                       shortName: 'BioPharm',  label: '生技快訊',   mode: 'biotech_multimodal', defaultTag: '#生技醫療', defaultIndustry: '生醫產業',           enabled: true },
+        { id: 'worldnews',                        shortName: 'WorldNews', label: '總經快訊',   mode: 'macro_filtered',     defaultTag: '#總體經濟', defaultIndustry: '總體經濟與美台股',   enabled: true },
+        { id: 'Technology_News_Updates',          shortName: 'TechNews',  label: '科技供應鏈', mode: 'macro_filtered',     defaultTag: '#科技產業', defaultIndustry: '科技硬體、AI 與衛星', enabled: true },
+        { id: 'Science_News_Facts_Updates_daily', shortName: 'SciNews',   label: '前沿科學',   mode: 'macro_filtered',     defaultTag: '#科學技術', defaultIndustry: '科技硬體、AI 與衛星', enabled: true },
+        { id: 'stockbot',                         shortName: 'StockBot',  label: '市場快訊',   mode: 'macro_filtered',     defaultTag: '#金融市場', defaultIndustry: '總體經濟與美台股',   enabled: true },
+        { id: 'venture_tg',                       shortName: 'Venture',   label: '創投快訊',   mode: 'macro_filtered',     defaultTag: '#創投募資', defaultIndustry: '科技硬體、AI 與衛星', enabled: true },
+        { id: 'startupsi',                        shortName: 'Startups',  label: '新創快訊',   mode: 'macro_filtered',     defaultTag: '#新創動態', defaultIndustry: '科技硬體、AI 與衛星', enabled: true }
+      ],
+      rssFeeds: [
+        { id: 'technews_tw', shortName: '科技新報', label: '科技新報', url: 'https://technews.tw/feed/', mode: 'macro_filtered', defaultTag: '#科技產業', defaultIndustry: '科技硬體、AI 與衛星', enabled: true }
+      ]
+    };
+
+    function cloneDefaultSources() {
+      return JSON.parse(JSON.stringify(DEFAULT_SOURCES));
+    }
+
     // 常用券商與機構簡稱對照（Google Drive 連結超過 10 個英文字母或 6 個中文字時自動轉簡稱）
     const BROKER_ABBR_RULES = [
       [/morgan\s*stanley|摩根士丹利/i, 'MS'],
@@ -422,6 +543,13 @@
         return shortenBrokerLabel(s);
       }
       if (!s) return '原文';
+      if (typeof state !== 'undefined' && state.sources) {
+        const cleanId = s.replace(/^@/, '').toLowerCase();
+        const ch = (state.sources.channels || []).find(c => c.id.toLowerCase() === cleanId || (c.shortName && c.shortName.toLowerCase() === cleanId));
+        if (ch && ch.shortName) return ch.shortName;
+        const rf = (state.sources.rssFeeds || []).find(r => r.id.toLowerCase() === cleanId || (r.shortName && r.shortName.toLowerCase() === cleanId));
+        if (rf && rf.shortName) return rf.shortName;
+      }
       if (/Technology_News_Updates/i.test(s)) return 'TechNews';
       if (/Science_News_Facts_Updates_daily/i.test(s)) return 'SciNews';
       if (/biopharm_T/i.test(s)) return 'BioPharm';
@@ -486,7 +614,11 @@
       briefs: [],
       searchQuery: '',
       briefsPage: 1,
-      collapsedBriefGroups: {}
+      collapsedBriefGroups: {},
+      sources: cloneDefaultSources(),
+      sourcesTab: 'channels',
+      editingSourceIdx: -1,
+      sourcesDirty: false
     });
 
     const $ = id => document.getElementById(id);
@@ -618,6 +750,9 @@
       $('btnWatchlistOnly').className = `hdr-btn inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border text-xs font-semibold cursor-pointer transition ${state.watchlistOnly ? 'bg-amber-400 border-amber-500 text-slate-950' : t.btn}`;
       $('themeSelect').value = state.theme;
       $('watchlistCountBadge').textContent = state.watchlist.length;
+      const activeSrcCount = (state.sources.channels || []).filter(c => c.enabled !== false).length
+        + (state.sources.rssFeeds || []).filter(r => r.enabled !== false).length;
+      if ($('sourcesCountBadge')) $('sourcesCountBadge').textContent = activeSrcCount;
       $('briefsPageSizeSelect').value = String(state.briefsPageSize ?? 10);
       $('briefsModeTag').textContent = isTable ? '條列模式' : '卡片模式';
     }
@@ -1131,6 +1266,222 @@
         </span>`).join('');
     }
 
+    /* ==================== 追蹤來源管理介面邏輯 ==================== */
+
+    function resetSourceForm() {
+      state.editingSourceIdx = -1;
+      const isCh = state.sourcesTab === 'channels';
+      $('srcFormTitle').textContent = isCh ? '➕ 新增 Telegram 頻道' : '➕ 新增追蹤網站 RSS';
+      $('lblSrcIdOrUrl').textContent = isCh ? '頻道代號（@xxx 或 t.me 網址）' : '網站 RSS 網址（https://...）';
+      $('srcIdOrUrlInput').placeholder = isCh ? '例如 biopharm_T 或 @venture_tg' : '例如 https://technews.tw/feed/';
+      $('srcShortNameInput').placeholder = isCh ? '例如 BioPharm 或 Venture' : '例如 科技新報';
+      $('srcIdOrUrlInput').value = '';
+      $('srcShortNameInput').value = '';
+      $('srcLabelInput').value = '';
+      $('srcDefaultTagInput').value = isCh ? '#市場快訊' : '#科技產業';
+      $('srcIndustrySelect').value = '科技硬體、AI 與衛星';
+      $('srcModeSelect').value = 'macro_filtered';
+      $('btnSaveSrcItem').textContent = '加入清單';
+      $('btnCancelSrcEdit').classList.add('hidden');
+      $('srcFormMsg').textContent = '';
+    }
+
+    function renderSourcesModal() {
+      const chList = state.sources.channels || [];
+      const rssList = state.sources.rssFeeds || [];
+      $('srcChCount').textContent = chList.length;
+      $('srcRssCount').textContent = rssList.length;
+      $('srcDirtyBadge').classList.toggle('hidden', !state.sourcesDirty);
+
+      const isCh = state.sourcesTab === 'channels';
+      $('tabSrcChannels').className = `px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${isCh ? 'bg-slate-900 text-white' : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-100'}`;
+      $('tabSrcRss').className = `px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer transition ${!isCh ? 'bg-slate-900 text-white' : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-100'}`;
+
+      const list = isCh ? chList : rssList;
+      if (!list.length) {
+        $('srcListContainer').innerHTML = `<div class="p-5 text-center text-slate-400 bg-slate-50 rounded-xl border border-dashed border-slate-300">目前尚無任何${isCh ? ' Telegram 頻道' : '追蹤網站 RSS'}。</div>`;
+        return;
+      }
+
+      $('srcListContainer').innerHTML = list.map((item, idx) => {
+        const enabled = item.enabled !== false;
+        const isEditing = state.editingSourceIdx === idx;
+        const modeText = item.mode === 'biotech_multimodal' ? '🧬 生技多模態' : '⚡ 市場快訊';
+        const targetDisplay = isCh ? `@${item.id}` : item.url;
+        const targetHref = isCh ? `https://t.me/${item.id}` : item.url;
+        return `
+          <div class="p-3 rounded-xl border ${isEditing ? 'border-sky-500 bg-sky-50/50' : (enabled ? 'border-slate-200 bg-white' : 'border-slate-200 bg-slate-100/70 opacity-65')} flex items-start justify-between gap-2.5">
+            <div class="min-w-0 flex-1 space-y-1">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="font-bold text-slate-900">${esc(item.shortName || item.id)}</span>
+                <span class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-200 text-[10px] font-semibold text-slate-700">${modeText}</span>
+                <span class="px-1.5 py-0.5 rounded bg-sky-50 border border-sky-200 text-[10px] font-semibold text-sky-800">${esc(item.defaultIndustry || '總體經濟與美台股')}</span>
+                ${item.defaultTag ? `<span class="text-[11px] font-semibold text-indigo-600">${esc(item.defaultTag)}</span>` : ''}
+                ${!enabled ? `<span class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 text-[10px] font-bold">已暫停</span>` : ''}
+              </div>
+              <div class="text-[11px] text-slate-500 truncate">
+                <a href="${esc(targetHref)}" target="_blank" rel="noopener noreferrer" class="hover:text-sky-700 hover:underline font-mono">${esc(targetDisplay)}</a>
+                ${item.label ? `<span class="ml-1.5 text-slate-400">· ${esc(item.label)}</span>` : ''}
+              </div>
+            </div>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" data-src-action="toggle" data-src-idx="${idx}" title="${enabled ? '暫停追蹤' : '恢復追蹤'}" class="src-item-btn px-2 py-1 rounded-lg border text-[11px] font-semibold cursor-pointer ${enabled ? 'bg-emerald-50 border-emerald-300 text-emerald-700 hover:bg-emerald-100' : 'bg-white border-slate-300 text-slate-600 hover:bg-slate-100'}">${enabled ? '啟用中' : '已暫停'}</button>
+              <button type="button" data-src-action="edit" data-src-idx="${idx}" class="src-item-btn px-2 py-1 rounded-lg border border-slate-300 bg-white hover:bg-sky-50 text-slate-700 text-[11px] font-semibold cursor-pointer">編輯</button>
+              <button type="button" data-src-action="delete" data-src-idx="${idx}" class="src-item-btn px-2 py-1 rounded-lg border border-rose-200 bg-rose-50 hover:bg-rose-600 hover:text-white text-rose-700 text-[11px] font-semibold cursor-pointer">刪除</button>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function saveSourceFromForm() {
+      const isCh = state.sourcesTab === 'channels';
+      const rawInput = $('srcIdOrUrlInput').value.trim();
+      const shortName = $('srcShortNameInput').value.trim();
+      const label = $('srcLabelInput').value.trim();
+      const industry = $('srcIndustrySelect').value;
+      const mode = $('srcModeSelect').value;
+      let defaultTag = $('srcDefaultTagInput').value.trim().replace(/[^A-Za-z0-9_\u4e00-\u9fff]/g, '');
+      if (defaultTag) defaultTag = '#' + defaultTag;
+
+      if (!rawInput) {
+        $('srcFormMsg').textContent = isCh ? '請輸入 Telegram 頻道代號' : '請輸入網站 RSS 網址';
+        return;
+      }
+
+      const list = isCh ? state.sources.channels : state.sources.rssFeeds;
+      let entry;
+
+      if (isCh) {
+        const cleanId = rawInput
+          .replace(/^https?:\/\/(t\.me|telegram\.me)\/(s\/)?/i, '')
+          .replace(/^@+/, '')
+          .split(/[/?#]/)[0]
+          .trim();
+        if (!cleanId || !/^[A-Za-z0-9_]{3,}$/.test(cleanId)) {
+          $('srcFormMsg').textContent = '頻道代號格式不正確（僅限英數與底線）';
+          return;
+        }
+        const dupIdx = list.findIndex((c, i) => i !== state.editingSourceIdx && c.id.toLowerCase() === cleanId.toLowerCase());
+        if (dupIdx !== -1) {
+          $('srcFormMsg').textContent = `頻道 @${cleanId} 已存在於清單中`;
+          return;
+        }
+        entry = {
+          id: cleanId,
+          shortName: shortName || cleanId.slice(0, 12),
+          label: label || shortName || cleanId,
+          mode,
+          defaultTag: defaultTag || '#市場快訊',
+          defaultIndustry: industry,
+          enabled: state.editingSourceIdx >= 0 ? (list[state.editingSourceIdx].enabled !== false) : true
+        };
+      } else {
+        if (!/^https?:\/\//i.test(rawInput)) {
+          $('srcFormMsg').textContent = '請輸入完整網址（需以 https:// 或 http:// 開頭）';
+          return;
+        }
+        const dupIdx = list.findIndex((r, i) => i !== state.editingSourceIdx && r.url.toLowerCase() === rawInput.toLowerCase());
+        if (dupIdx !== -1) {
+          $('srcFormMsg').textContent = '此 RSS 網址已存在於清單中';
+          return;
+        }
+        let derivedId = '';
+        try {
+          const u = new URL(rawInput);
+          derivedId = u.hostname.replace(/^www\./, '').replace(/[^A-Za-z0-9]+/g, '_');
+        } catch (_) {
+          derivedId = 'rss_' + Date.now();
+        }
+        entry = {
+          id: state.editingSourceIdx >= 0 ? list[state.editingSourceIdx].id : derivedId,
+          shortName: shortName || derivedId.slice(0, 12),
+          label: label || shortName || derivedId,
+          url: rawInput,
+          mode,
+          defaultTag: defaultTag || '#市場快訊',
+          defaultIndustry: industry,
+          enabled: state.editingSourceIdx >= 0 ? (list[state.editingSourceIdx].enabled !== false) : true
+        };
+      }
+
+      if (state.editingSourceIdx >= 0) {
+        list[state.editingSourceIdx] = entry;
+      } else {
+        list.push(entry);
+      }
+
+      state.sourcesDirty = true;
+      resetSourceForm();
+      renderSourcesModal();
+      applyTheme();
+    }
+
+    async function pushSourcesToGitHub() {
+      const token = $('srcGhTokenInput').value.trim();
+      if (!token) { $('srcGhStatus').textContent = '請先輸入 GitHub Token'; return; }
+      localStorage.setItem(GH_TOKEN_KEY, token);
+      $('srcGhStatus').textContent = '上傳中...';
+      try {
+        const apiUrl = 'https://api.github.com/repos/theend8/healthcare/contents/data/sources.json';
+        const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
+        let sha = null;
+        const getRes = await fetch(apiUrl + '?ref=main', { headers });
+        if (getRes.ok) sha = (await getRes.json()).sha;
+
+        const payloadObj = {
+          updatedAt: new Date().toISOString(),
+          channels: state.sources.channels || [],
+          rssFeeds: state.sources.rssFeeds || []
+        };
+        const body = {
+          message: 'chore: update tracked sources via Info Hub UI',
+          branch: 'main',
+          content: btoa(unescape(encodeURIComponent(JSON.stringify(payloadObj, null, 2))))
+        };
+        if (sha) body.sha = sha;
+
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers: Object.assign({ 'Content-Type': 'application/json' }, headers),
+          body: JSON.stringify(body)
+        });
+
+        if (putRes.ok) {
+          state.sourcesDirty = false;
+          renderSourcesModal();
+          $('srcGhStatus').textContent = '✅ 已同步至 data/sources.json（下次排程自動生效）';
+        } else {
+          $('srcGhStatus').textContent = `❌ 上傳失敗 (${putRes.status})`;
+        }
+      } catch (_) {
+        $('srcGhStatus').textContent = '❌ 連線失敗';
+      }
+    }
+
+    async function pullSourcesFromGitHub(silent = false) {
+      if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+      try {
+        const res = await fetch('./data/sources.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) {
+          if (!silent) $('srcGhStatus').textContent = '雲端尚無設定檔，目前顯示預設清單';
+          return;
+        }
+        const data = await res.json();
+        if (Array.isArray(data.channels) || Array.isArray(data.rssFeeds)) {
+          state.sources = {
+            channels: Array.isArray(data.channels) ? data.channels : cloneDefaultSources().channels,
+            rssFeeds: Array.isArray(data.rssFeeds) ? data.rssFeeds : cloneDefaultSources().rssFeeds
+          };
+          state.sourcesDirty = false;
+          applyTheme();
+          if (!$('sourcesModal').classList.contains('hidden')) renderSourcesModal();
+          if (!silent) $('srcGhStatus').textContent = `✅ 已載入 ${state.sources.channels.length} 個頻道、${state.sources.rssFeeds.length} 個網站`;
+        }
+      } catch (_) {
+        if (!silent) $('srcGhStatus').textContent = '❌ 讀取失敗';
+      }
+    }
+
     function copyTextSafe(text) {
       try {
         const ta = document.createElement('textarea');
@@ -1250,6 +1601,7 @@
 
       const params = new URLSearchParams(window.location.search);
       if (!params.has('wl')) await pullWatchlistFromGitHub(true);
+      await pullSourcesFromGitHub(true);
       render();
     }
 
@@ -1373,6 +1725,73 @@
     $('btnOpenUniverseModal').addEventListener('click', () => { $('universeModal').classList.remove('hidden'); if (window.lucide) lucide.createIcons(); });
     $('btnCloseUniverseModal').addEventListener('click', () => $('universeModal').classList.add('hidden'));
     $('universeModal').addEventListener('click', e => { if (e.target === $('universeModal')) $('universeModal').classList.add('hidden'); });
+
+    // 追蹤來源管理 Modal 事件綁定
+    $('btnOpenSourcesModal').addEventListener('click', () => {
+      $('srcGhTokenInput').value = localStorage.getItem(GH_TOKEN_KEY) || '';
+      $('srcGhStatus').textContent = '';
+      resetSourceForm();
+      renderSourcesModal();
+      $('sourcesModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    });
+    $('btnCloseSourcesModal').addEventListener('click', () => $('sourcesModal').classList.add('hidden'));
+    $('sourcesModal').addEventListener('click', e => { if (e.target === $('sourcesModal')) $('sourcesModal').classList.add('hidden'); });
+    $('tabSrcChannels').addEventListener('click', () => { state.sourcesTab = 'channels'; resetSourceForm(); renderSourcesModal(); });
+    $('tabSrcRss').addEventListener('click', () => { state.sourcesTab = 'rss'; resetSourceForm(); renderSourcesModal(); });
+    $('btnSaveSrcItem').addEventListener('click', saveSourceFromForm);
+    $('btnCancelSrcEdit').addEventListener('click', () => { resetSourceForm(); renderSourcesModal(); });
+    $('btnResetDefaultSources').addEventListener('click', () => {
+      state.sources = cloneDefaultSources();
+      state.sourcesDirty = true;
+      resetSourceForm();
+      renderSourcesModal();
+      applyTheme();
+      $('srcGhStatus').textContent = '已還原預設清單，請點「儲存至雲端」套用';
+    });
+    $('srcListContainer').addEventListener('click', e => {
+      const btn = e.target.closest('.src-item-btn');
+      if (!btn) return;
+      const idx = Number(btn.dataset.srcIdx);
+      const action = btn.dataset.srcAction;
+      const isCh = state.sourcesTab === 'channels';
+      const list = isCh ? state.sources.channels : state.sources.rssFeeds;
+      const item = list[idx];
+      if (!item) return;
+
+      if (action === 'toggle') {
+        item.enabled = item.enabled === false ? true : false;
+        state.sourcesDirty = true;
+        renderSourcesModal();
+        applyTheme();
+      } else if (action === 'edit') {
+        state.editingSourceIdx = idx;
+        $('srcFormTitle').textContent = isCh ? `✏️ 編輯頻道：@${item.id}` : `✏️ 編輯網站：${item.shortName}`;
+        $('srcIdOrUrlInput').value = isCh ? item.id : (item.url || '');
+        $('srcShortNameInput').value = item.shortName || '';
+        $('srcLabelInput').value = item.label || '';
+        $('srcIndustrySelect').value = INDUSTRY_ORDER.includes(item.defaultIndustry) ? item.defaultIndustry : '科技硬體、AI 與衛星';
+        $('srcModeSelect').value = item.mode === 'biotech_multimodal' ? 'biotech_multimodal' : 'macro_filtered';
+        $('srcDefaultTagInput').value = item.defaultTag || '';
+        $('btnSaveSrcItem').textContent = '更新項目';
+        $('btnCancelSrcEdit').classList.remove('hidden');
+        $('srcFormMsg').textContent = '';
+        renderSourcesModal();
+      } else if (action === 'delete') {
+        list.splice(idx, 1);
+        if (state.editingSourceIdx === idx) resetSourceForm();
+        else if (state.editingSourceIdx > idx) state.editingSourceIdx--;
+        state.sourcesDirty = true;
+        renderSourcesModal();
+        applyTheme();
+      }
+    });
+    $('btnPushSourcesGH').addEventListener('click', pushSourcesToGitHub);
+    $('btnPullSourcesGH').addEventListener('click', () => pullSourcesFromGitHub(false));
+    $('btnCopySourcesJson').addEventListener('click', () => {
+      const jsonStr = JSON.stringify({ updatedAt: new Date().toISOString(), channels: state.sources.channels, rssFeeds: state.sources.rssFeeds }, null, 2);
+      $('srcGhStatus').textContent = copyTextSafe(jsonStr) ? '✅ 已複製 JSON' : '❌ 複製失敗';
+    });
 
     let touchX = 0, touchY = 0, ignoreSwipe = false;
     $('unifiedMain').addEventListener('touchstart', e => {
