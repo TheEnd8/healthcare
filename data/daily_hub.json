@@ -907,6 +907,24 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1XdOd5EPhTlb39OQpRCV2ryhOf0gCEFtH-0",
+        "date": "2026-12-09",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Lululemon",
+        "ticker": "LULU.O",
+        "summary": "3QFY26營收年減9%至23.4億美元，北美市場受拖累顯著衰退，庫存天數攀升至166天遠超歷史均值，[[-展望低迷]]使4QFY26營收減幅預期擴大至14-17%。",
+        "analysis": "北美需求疲軟及庫存去化壓力將使營利率壓力延續至FY27，儘管中國市場維持雙位數增長但難抵整體逆風，凱基將目標價下調至101.9美元並維持持有評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1XdOd5EPhTlb39OQpRCV2ryhOf0gCEFtH/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1KH2fLtLc3U9CE3S8HsElNuHg2Pcx96Kw-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
