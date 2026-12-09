@@ -907,6 +907,24 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1XhEZzvc_qpFuBCItQah39MKAcgj9kzAT-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "Astera Labs Inc",
+        "ticker": "ALAB.US",
+        "summary": "摩根大通發布Astera Labs研報，指出其PCIe與UALink架構維持不變，Scorpio-X交換方案順利出貨並預期今年底達到[[+10億美元]]年化營收規模，同時積極擴展光學與Orion機架式架構產品線。",
+        "analysis": "Astera Labs在次世代GPU/XPU平台的連接與交換方案具備技術領先地位，多項新產品線推進順利，長期成長動能強勁，維持正向樂觀看法。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1XhEZzvc_qpFuBCItQah39MKAcgj9kzAT/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1nSKJhKyoRZ0QS3zEeYSOBMSI5beiIkeZ-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
