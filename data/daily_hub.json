@@ -907,6 +907,96 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1nSKJhKyoRZ0QS3zEeYSOBMSI5beiIkeZ-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "Applied Materials",
+        "ticker": "AMAT.US",
+        "summary": "管理層會議指出[[+長期需求強勁]]，領先半導體需求至CY30將持續超越供給，能見度超過8季，且非AI支出因工業與車用動能改善而回溫。",
+        "analysis": "應用材料受惠於先進邏輯、DRAM與先進封裝的結構性轉型，設備支出與市佔優勢明顯，維持正向評等。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1nSKJhKyoRZ0QS3zEeYSOBMSI5beiIkeZ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1uU6D9PmYcoyx1gNNUjjh1ajKxToUUOf1-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "India EMS Export Growth Momentum",
+        "ticker": "—",
+        "summary": "印度EMS廠2QFY27出口動能延續，Syrma出口營收年增達[[+95%]]並上調全年目標，Dixon則獲得Motorola與Transsion訂單挹注。",
+        "analysis": "全球供應鏈持續重組，印度電子製造商受惠於成本優勢與客戶需求分散，出口成為中長期成長新引擎。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1uU6D9PmYcoyx1gNNUjjh1ajKxToUUOf1/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1Cj7KTzX8-whNGG9Rol1QL5qfH8aY6N_E-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "南亞塑膠 (Nan Ya Plastics Corp)",
+        "ticker": "1303.TW",
+        "summary": "南亞11月電子材料營收達234億元創歷史新高，主要由產品組合優化與價格上漲驅動，預期4Q26營收季增將超過20%，並看好[[+AI電子材料]]比重持續攀升。",
+        "analysis": "受惠於高階AI與ASIC應用需求強勁，產品組合轉佳帶動毛利率持續向上，JPM給予增加持股評等，目標價415元。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1Cj7KTzX8-whNGG9Rol1QL5qfH8aY6N_E/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1S0cu0p-nCZpba3INTl0R20FhOZwcg9jW-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Entegris (ENTG)",
+        "ticker": "ENTG",
+        "summary": "🔺摩根大通首次涵蓋Entegris給予中立評等，目標價【155美元】，看好其在先進邏輯與記憶體製程的 [[+污染控制]] 與材料市佔優勢。",
+        "analysis": "受惠AI與先進製程資本支出強勁，2026與2027年獲利高速成長，惟目前評價已反映多數利多，建議待拉回再行佈局。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1S0cu0p-nCZpba3INTl0R20FhOZwcg9jW/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-10rr8DZsCm5LoH2ekDfOWTl4ZMZN9ykw1-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "CN",
+        "importance": 4,
+        "title": "速腾聚创",
+        "ticker": "2498.HK",
+        "summary": "摩根大通發布速腾聚创研報，受激光雷達出貨量強勁與自研晶片上量帶動，預期[[+4季度]]將實現盈利，2025至2028年收入年複合增長率達33%，2028年調整後淨利潤預計為2.68億元人民幣。",
+        "analysis": "受惠於ADAS激光雷達滲透率提升與機器人應用增長，公司盈利能力逐步改善，空間相機商業化亦提供潛在股價催化劑，維持增持評級。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/10rr8DZsCm5LoH2ekDfOWTl4ZMZN9ykw1/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1Pi--Dd2unPd4fhL3ifJN-5gyFjoiotwE-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
