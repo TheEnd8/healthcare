@@ -907,6 +907,24 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-11-67MelopaedRQHmthd1eJaggG1BHe-b-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "企業AI治理白皮書：實現AI的規模化落地與長期競爭優勢",
+        "ticker": "—",
+        "summary": "勤業眾信與台灣人工智慧學校聯合發布白皮書，指出企業推動AI轉型必須建立結合策略釐清、組織推動、風險管理與人才發展的系統化架構，並透過[[+AI治理]]確保技術創新與合規之平衡。",
+        "analysis": "隨著生成式AI普及，企業價值逐漸由技術導入轉向長期治理能力。本報告提供完整的董事會監督實務與生命週期風險框架，有助於企業降低法遵與資安衝擊，加速商業價值落地。",
+        "links": [
+          {
+            "label": "勤業眾信",
+            "url": "https://drive.google.com/file/d/11-67MelopaedRQHmthd1eJaggG1BHe-b/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1CtCII5DetoQxOH3hev3Kq0RMxOsn-fYw-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
