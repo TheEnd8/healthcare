@@ -907,6 +907,24 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1fWdiXrXgfG6hIUj1nZVlSxp012muYcvk-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "國巨",
+        "ticker": "2327.TW",
+        "summary": "🔺 國巨第四季營收與毛利率受惠[[+產品組合優化]]、產能利用率提升及漲價效應而微幅季增，庫存水位持續下降且低於過往平均。",
+        "analysis": "受惠日韓廠轉產外溢訂單與AI需求帶動，高階規格升級推升產品組合，2027年展望正向，評價仍具吸引力。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1fWdiXrXgfG6hIUj1nZVlSxp012muYcvk/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1AREDLpiiJu-DzCdNXS13CTEjcHTBjjuQ-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
