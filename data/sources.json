@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:48:32.355Z",
+  "updatedAt": "2026-12-09T08:43:42.049Z",
   "channels": [
     {
       "id": "biopharm_T",
@@ -82,6 +82,16 @@
       "label": "#FiercePhama",
       "url": "https://fiercepharma.com/",
       "mode": "biotech_multimodal",
+      "defaultTag": "#生醫產業",
+      "defaultIndustry": "生醫產業",
+      "enabled": true
+    },
+    {
+      "id": "taiwan_healthcare_org",
+      "shortName": "生策會",
+      "label": "生策會",
+      "url": "https://www.taiwan-healthcare.org/zh/news-list",
+      "mode": "macro_filtered",
       "defaultTag": "#生醫產業",
       "defaultIndustry": "生醫產業",
       "enabled": true
