@@ -907,6 +907,24 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1wteeTkM4FMCyOZoMweVNxbosstqsIg5U-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "拓凱",
+        "ticker": "4536.TW",
+        "summary": "拓凱預期 [[+4Q26營收顯著年增]]，全年挑戰歷史次高；2027年以航空、安全帽與電子元件為主要成長動能，越南座椅產線已量產。",
+        "analysis": "公司航空業務受惠波音與空巴交機改善，產線放量將推升營運動能，惟毛利率仍須觀察成本轉嫁與匯率變化。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1wteeTkM4FMCyOZoMweVNxbosstqsIg5U/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1CvunI7Ja_yI21Pc6fdmyqPv5ok1oGBWn-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
