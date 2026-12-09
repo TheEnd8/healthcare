@@ -1,0 +1,90 @@
+{
+  "updatedAt": "2026-12-09T07:48:32.355Z",
+  "channels": [
+    {
+      "id": "biopharm_T",
+      "shortName": "BioPharm",
+      "label": "生技快訊",
+      "mode": "biotech_multimodal",
+      "defaultTag": "#生技醫療",
+      "defaultIndustry": "生醫產業",
+      "enabled": true
+    },
+    {
+      "id": "worldnews",
+      "shortName": "WorldNews",
+      "label": "總經快訊",
+      "mode": "macro_filtered",
+      "defaultTag": "#總體經濟",
+      "defaultIndustry": "總體經濟與美台股",
+      "enabled": true
+    },
+    {
+      "id": "Technology_News_Updates",
+      "shortName": "TechNews",
+      "label": "科技供應鏈",
+      "mode": "macro_filtered",
+      "defaultTag": "#科技產業",
+      "defaultIndustry": "科技硬體、AI 與衛星",
+      "enabled": true
+    },
+    {
+      "id": "Science_News_Facts_Updates_daily",
+      "shortName": "SciNews",
+      "label": "前沿科學",
+      "mode": "macro_filtered",
+      "defaultTag": "#科學技術",
+      "defaultIndustry": "科技硬體、AI 與衛星",
+      "enabled": true
+    },
+    {
+      "id": "stockbot",
+      "shortName": "StockBot",
+      "label": "市場快訊",
+      "mode": "macro_filtered",
+      "defaultTag": "#金融市場",
+      "defaultIndustry": "總體經濟與美台股",
+      "enabled": true
+    },
+    {
+      "id": "venture_tg",
+      "shortName": "Venture",
+      "label": "創投快訊",
+      "mode": "macro_filtered",
+      "defaultTag": "#創投募資",
+      "defaultIndustry": "科技硬體、AI 與衛星",
+      "enabled": true
+    },
+    {
+      "id": "startupsi",
+      "shortName": "Startups",
+      "label": "新創快訊",
+      "mode": "macro_filtered",
+      "defaultTag": "#新創動態",
+      "defaultIndustry": "科技硬體、AI 與衛星",
+      "enabled": true
+    }
+  ],
+  "rssFeeds": [
+    {
+      "id": "technews_tw",
+      "shortName": "科技新報",
+      "label": "科技新報",
+      "url": "https://technews.tw/feed/",
+      "mode": "macro_filtered",
+      "defaultTag": "#科技產業",
+      "defaultIndustry": "科技硬體、AI 與衛星",
+      "enabled": true
+    },
+    {
+      "id": "fiercepharma_com",
+      "shortName": "fiercepharma",
+      "label": "#FiercePhama",
+      "url": "https://fiercepharma.com/",
+      "mode": "biotech_multimodal",
+      "defaultTag": "#生醫產業",
+      "defaultIndustry": "生醫產業",
+      "enabled": true
+    }
+  ]
+}
