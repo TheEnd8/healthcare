@@ -907,6 +907,24 @@
     "date": "2026-12-09",
     "items": [
       {
+        "id": "gd-1AREDLpiiJu-DzCdNXS13CTEjcHTBjjuQ-0",
+        "date": "2026-12-09",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "台光電",
+        "ticker": "2383.TW",
+        "summary": "🔺 台光電4Q26漲價效益顯現，季營收預估季增【15-20%】，毛利率達38-39.5%。美國市場訂單未減反增，受惠同業狀況轉單。2027年產能大增54%，全年營收預期超越30%。",
+        "analysis": "高階CCL供不應求，長約LTA總量超越未來四年擴產。透過切入Google TPU載板與次世代材料，驅動長期成長動能，維持增加持股評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1AREDLpiiJu-DzCdNXS13CTEjcHTBjjuQ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1OxtsGUONFHOEbx5OuiQHh2G-p-aYcG_Z-0",
         "date": "2026-12-09",
         "industry": "科技硬體、AI 與衛星",
