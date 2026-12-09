@@ -904,8 +904,338 @@
     ]
   },
   {
+    "date": "2026-12-10",
+    "items": [
+      {
+        "id": "upd-reg-2026-12-10-2027_Compounding_Quality",
+        "date": "2026-12-10",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "2027 Compounding Quality Center of Excellence Annual Conference - 03/11/2027",
+        "ticker": "—",
+        "summary": "🔹 2027 Compounding Quality Center of Excellence Annual Conference - 03/11/2027",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/news-events-human-drugs/2027-compounding-quality-center-excellence-annual-conference-03112027"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-10-Opioid_Analgesic_Risk_Ev",
+        "date": "2026-12-10",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Opioid Analgesic Risk Evaluation and Mitigation Strategy (REMS)",
+        "ticker": "—",
+        "summary": "🔹 Opioid Analgesic Risk Evaluation and Mitigation Strategy (REMS)",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/opioid-analgesic-risk-evaluation-and-mitigation-strategy-rems"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-10-About_the_Quantitative_M",
+        "date": "2026-12-10",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "About the Quantitative Medicine Center of Excellence (QM CoE)",
+        "ticker": "—",
+        "summary": "🔹 About the Quantitative Medicine Center of Excellence (QM CoE)",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/about-fda/cder-quantitative-medicine-center-excellence-qm-coe/about-quantitative-medicine-center-excellence-qm-coe"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-10-CDER_Quantitative_Medici",
+        "date": "2026-12-10",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "CDER Quantitative Medicine Center of Excellence (QM CoE)",
+        "ticker": "—",
+        "summary": "🔹 CDER Quantitative Medicine Center of Excellence (QM CoE)",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/cder-quantitative-medicine-center-excellence-qm-coe"
+          }
+        ]
+      }
+    ],
+    "briefs": []
+  },
+  {
     "date": "2026-12-09",
     "items": [
+      {
+        "id": "upd-reg-2026-12-09-Maypharm_-_718717_-_11/0",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Maypharm - 718717 - 11/03/2025",
+        "ticker": "—",
+        "summary": "🔹 Maypharm - 718717 - 11/03/2025",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/maypharm-718717-11032025"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-CelestaPro_-_718613_-_11",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "CelestaPro - 718613 - 11/03/2025",
+        "ticker": "—",
+        "summary": "🔹 CelestaPro - 718613 - 11/03/2025",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Konrad_Rejdak,_MD,_PhD_-",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Konrad Rejdak, MD, PhD - 671405 - 05/01/2025",
+        "ticker": "—",
+        "summary": "🔹 Konrad Rejdak, MD, PhD - 671405 - 05/01/2025",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/konrad-rejdak-md-phd-671405-05012025"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Apitoria_Pharma_Private_",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Apitoria Pharma Private Limited Unit 1 - 618091 - 11/13/2025",
+        "ticker": "—",
+        "summary": "🔹 Apitoria Pharma Private Limited Unit 1 - 618091 - 11/13/2025",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/apitoria-pharma-private-limited-unit-1-618091-11132025"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Zydus_Lifesciences_Limit",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Zydus Lifesciences Limited - 685224 - 12/09/2025",
+        "ticker": "—",
+        "summary": "🔹 Zydus Lifesciences Limited - 685224 - 12/09/2025",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-685224-12092025"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Walgreen_Company_-_66215",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Walgreen Company - 662158 - 12/19/2025",
+        "ticker": "—",
+        "summary": "🔹 Walgreen Company - 662158 - 12/19/2025",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/walgreen-company-662158-12192025"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Eurosirel_S.P.A_-_690733",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Eurosirel S.P.A - 690733 - 01/26/2026",
+        "ticker": "—",
+        "summary": "🔹 Eurosirel S.P.A - 690733 - 01/26/2026",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/eurosirel-spa-690733-01262026"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Study_Data_Standards_Res",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Study Data Standards Resources",
+        "ticker": "—",
+        "summary": "🔹 Study Data Standards Resources",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/industry/fda-data-standards-advisory-board/study-data-standards-resources"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-PDUFA_VI_Information_Tec",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "PDUFA VI Information Technology Goals and Progress",
+        "ticker": "—",
+        "summary": "🔹 PDUFA VI Information Technology Goals and Progress",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-vi-information-technology-goals-and-progress"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-GDUFA_Type_II_API_DMF_Pa",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "GDUFA Type II API DMF Payment Receipts Report",
+        "ticker": "—",
+        "summary": "🔹 GDUFA Type II API DMF Payment Receipts Report",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/industry/fda-user-fee-programs/gdufa-type-ii-api-dmf-payment-receipts-report"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-FDA_Drug_Competition_Act",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "FDA Drug Competition Action Plan | Closing loopholes that allow brand-name drug companies to “game” FDA rules in ways that delay the generic competition Congress intended",
+        "ticker": "—",
+        "summary": "🔹 FDA Drug Competition Action Plan | Closing loopholes that allow brand-name drug companies to “game” FDA rules in ways that delay the generic competition Congress intended",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/fda-drug-competition-action-plan-closing-loopholes-allow-brand-name-drug-companies-game-fda-rules"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Generic_Drug_Facilities,",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Generic Drug Facilities, Sites and Organization Lists",
+        "ticker": "—",
+        "summary": "🔹 Generic Drug Facilities, Sites and Organization Lists",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Drugs@FDA_Data_Files",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Drugs@FDA Data Files",
+        "ticker": "—",
+        "summary": "🔹 Drugs@FDA Data Files",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
+          }
+        ]
+      },
+      {
+        "id": "upd-reg-2026-12-09-Compounding_Quality_Cent",
+        "date": "2026-12-09",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "US",
+        "importance": 3,
+        "title": "Compounding Quality Center of Excellence | Annual Conference",
+        "ticker": "—",
+        "summary": "🔹 Compounding Quality Center of Excellence | Annual Conference",
+        "analysis": "FDA 官方最新公告。",
+        "links": [
+          {
+            "label": "FDA",
+            "url": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference"
+          }
+        ]
+      },
       {
         "id": "gd-1mmAwIQXCkvs3-y9szC-kOAeKD8oQi0KW-0",
         "date": "2026-12-09",
@@ -11442,642 +11772,6 @@
           {
             "label": "SEC 8-K",
             "url": "https://www.google.com/url?q=https://www.quantisnow.com/insight/summit-therapeutics-inc-filed-sec-form-8-k-other-events-financial-6798150&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "updatedAt": "2026-11-18 16:30",
-    "items": [
-      {
-        "id": "2026-11-18-0-178",
-        "date": "2026/11/18 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Takeda",
-        "ticker": "4502.T / TAK",
-        "summary": "同步推進東南亞裕利醫藥通路結盟與日本 SAKIGAKE ADC 開發。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Takeda IR",
-            "url": "https://www.google.com/url?q=https://www.takeda.com/investors/stock-information/&amp;source=gmail&amp;ust=1795477663964000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-1-913",
-        "date": "2026/11/18 彙整",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "保瑞 (6472.TW) / 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "法人評估保瑞 CDMO 新簽約 4.37 億美元創高（3Q 單季年化 EPS 19.16 元）；藥華藥前三季 EPS 18.43 元創高，回檔後本益比大幅收斂。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "永豐金證券",
-            "url": "https://www.google.com/url?q=https://www.sinotrade.com.tw/richclub/hotstock/%25E8%2597%25A5%25E8%258F%25AF%25E8%2597%25A5-%25E4%25BF%259D%25E7%2591%259E%25E7%258D%25B2%25E5%2588%25A9%25E5%2589%25B5%25E9%25AB%2598%25E5%258D%25BB%25E9%2580%25A3%25E5%2585%25A9%25E6%2597%25A5%25E8%25B5%25B0%25E4%25BD%258E-%25E5%258F%25B0%25E8%2582%25A1%25E6%2580%25A5%25E6%25AE%25BA%25E5%25BE%258C-%25E7%2594%259F%25E6%258A%2580%25E8%2582%25A1%25E6%2598%25AF%25E9%258C%25AF%25E6%25AE%25BA%25E9%2582%2584%25E6%2598%25AF%25E9%2587%258D%25E6%2596%25B0%25E8%25A9%2595%25E5%2583%25B9--%25E7%2594%25A2%25E6%25A5%25AD%25E7%2586%25B1%25E8%25A9%25B1-6afd384153ac4f25b806a2c5&amp;source=gmail&amp;ust=1795341643982000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-2-538",
-        "date": "2026/11/18 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CNN 報價",
-            "url": "https://www.google.com/url?q=https://www.cnn.com/markets/stocks/BLSM&amp;source=gmail&amp;ust=1795289782419000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-3-324",
-        "date": "2026/11/18 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CNN 報價",
-            "url": "https://www.google.com/url?q=https://www.cnn.com/markets/stocks/BLSM&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-4-871",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Novartis",
-        "ticker": "NVS",
-        "summary": "再度蟬聯 2026 Access to Medicine Index（藥品可近性指數）全球同業第 1 名。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Novartis 新聞稿",
-            "url": "https://www.google.com/url?q=https://www.novartis.com/news/media-releases/novartis-ranks-first-place-2026-access-medicine-index&amp;source=gmail&amp;ust=1795244619861000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-5-902",
-        "date": "2026/11/18 參考",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CNN 報價",
-            "url": "https://www.google.com/url?q=https://www.cnn.com/markets/stocks/BLSM&amp;source=gmail&amp;ust=1795203946311000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-6-777",
-        "date": "2026/11/18 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "2026/11/19 揭露旗下新藥 BESREMi 向巴西衛生部衛生監督局（ANVISA）申請新增適應症，拓展拉美市場。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "富聯網",
-            "url": "https://www.google.com/url?q=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN%3D2447341002%26PU%3D1002&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-7-990",
-        "date": "2026/11/18 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "本週持穩無重大新增事件。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CNN 報價",
-            "url": "https://www.google.com/url?q=https://www.cnn.com/markets/stocks/BLSM&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-8-969",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "瑩碩生技",
-        "ticker": "6677.TW",
-        "summary": "法說會表示受惠藥物傳輸平台成果，2027 年起迎取證潮，目標 2030 年前新增逾 85 張藥證並拚海外授權。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "經濟日報",
-            "url": "https://www.google.com/url?q=https://money.udn.com/money/story/5612/9886969&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-9-879",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Thermo Fisher",
-        "ticker": "TMO",
-        "summary": "推出用於腺病毒疫苗生產之 VaxEvo 培養基，強化生物製程工具組合。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "BioSpectrum Asia",
-            "url": "https://www.google.com/url?q=https://www.biospectrumasia.com/news/25/28706/takeda-and-zuellig-pharma-partner-to-expand-medicine-access-across-southeast-asia.html&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-10-171",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Infilbray (venglustat)（Sanofi）",
-        "ticker": "FDA",
-        "summary": "正式獲 FDA 核准口服錠劑用於治療高雪氏症（Gaucher Disease）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Drugs.com",
-            "url": "https://www.google.com/url?q=https://www.drugs.com/history/infilbray.html&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-11-712",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜HCB301 (IND 170769)（漢康-KY）",
-        "ticker": "FDA",
-        "summary": "FDA 對其三特異性融合蛋白 IND 實施全面臨床擱置（Full Clinical Hold）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Genet 觀點",
-            "url": "https://www.google.com/url?q=https://www.genetinfo.com/investment/company-news/item/99408.html&amp;source=gmail&amp;ust=1795160017918000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-12-192",
-        "date": "2026/11/18 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "2026/11/18 晚間發布 BESREMi 相關重訊；三大法人近 5 日合計買超 1,420 張（外資 +449、投信 +827）。｜｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "玩股網",
-            "url": "https://www.google.com/url?q=https://www.wantgoo.com/stock/6446/technical-chart&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-13-516",
-        "date": "2026/11/18 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill",
-        "ticker": "BLSM",
-        "summary": "2026/11/18 強彈逾 10%；Tickeron 彙整 5 家分析師共識目標價 $35（區間 $30–$40）。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CNN 報價",
-            "url": "https://www.google.com/url?q=https://www.cnn.com/markets/stocks/BLSM&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-14-553",
-        "date": "2026/11/18 盤中",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Summit Therapeutics",
-        "ticker": "SMMT",
-        "summary": "2026/11/18 申報 SEC 8-K 宣布於 2026 Q4 啟動全球三期 HARMONi-10 試驗（對比 durvalumab 用於 III 期不可切除 NSCLC），抵銷 Bernstein 降評壓力逆勢反彈。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "SEC 8-K",
-            "url": "https://www.google.com/url?q=https://www.quantisnow.com/insight/summit-therapeutics-inc-filed-sec-form-8-k-other-events-financial-6798150&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-15-463",
-        "date": "2026/11/18 盤中",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Alnylam",
-        "ticker": "ALNY",
-        "summary": "FactSet 24 位分析師將目標價中位數自 $280 下修 4.64% 至 $267；Quartr 摘要指出 AMVUTTRA 滲透率與 2027 年健保給付變化為近期焦點。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CMoney",
-            "url": "https://www.google.com/url?q=https://cmnews.com.tw/article/cmoneyairesearcher-bc23f445-e387-11f1-9b05-ad2752cf9230&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-16-666",
-        "date": "2026/11/18 盤中",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Madrigal",
-        "ticker": "MDGL",
-        "summary": "技術面轉弱且 Kaplan Fox 律所於 2026/11/18 宣布針對 11/3 股價下跌展開證券法調查。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Forecastock",
-            "url": "https://www.google.com/url?q=https://www.forecastock.tw/article/cmoneyairesearcher-0db5d435-e384-11f1-8ae9-fede989c7dcc&amp;source=gmail&amp;ust=1795117740579000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-17-939",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Regeneron",
-        "ticker": "REGN",
-        "summary": "合作夥伴 CytomX 宣布達成 500 萬美元臨床前里程碑金，推進腫瘤微環境條件激活雙抗（PROBODY + Veloci-Bi）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Pluang",
-            "url": "https://www.google.com/url?q=https://pluang.com/en/news-feed/pencapaian-milestone-cytomx-therapeutics-kolaborasi-regeneron-bispecifics&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-18-557",
-        "date": "2026/11/18 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Eli Lilly",
-        "ticker": "LLY",
-        "summary": "正規盤收 $1,410.01，盤後回測 $1,400.11；Mounjaro 與 Zepbound 持續支撐營收動能。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Public.com",
-            "url": "https://www.google.com/url?q=https://public.com/stocks/lly/after-hours&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-19-890",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Thermo Fisher",
-        "ticker": "TMO",
-        "summary": "隨醫療工具與生命科學服務板塊小幅反彈。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Google Finance",
-            "url": "https://www.google.com/url?q=https://www.google.com/finance/quote/DHR:NYSE&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-20-423",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Viking Therapeutics",
-        "ticker": "VKTX",
-        "summary": "執行長 Brian Lian 出席 Jefferies 全球醫療會議 2026 說明代謝管線開發進度。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Seeking Alpha",
-            "url": "https://www.google.com/url?q=https://seekingalpha.com/article/4969655-viking-therapeutics-inc-vktx-presents-at-jefferies-global-healthcare-conference-2026&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-21-556",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜Pertuzumab 生物相似藥（Biocon）",
-        "ticker": "EMA",
-        "summary": "正式獲得歐盟上市許可，成為 EMA「新精簡臨床途徑（Tailored Clinical Approach）」下首款獲批之生物相似藥。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "EQS News",
-            "url": "https://www.google.com/url?q=https://www.eqs-news.com/news/corporate/biocons-pertuzumab-receives-marketing-authorization-in-eu-first-biosimilar-authorized-under-emas-new-tailored-clinical-approach/39dfb42d-a1d9-497f-b452-f1f5c9ade482_en&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-22-159",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜FDA 人事與年末 PDUFA 潮",
-        "ticker": "FDA",
-        "summary": "白宮撤回 Overton 的 FDA 提名（）；另 11/30 至年底前 FDA 將迎來密集 PDUFA 目標審查日（）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Fierce Biotech",
-            "url": "https://www.google.com/url?q=https://www.fiercebiotech.com/&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-23-57",
-        "date": "2026/11/18–19",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NMPA｜無新藥證增量公告",
-        "ticker": "NMPA",
-        "summary": "近 12 小時亞太三大藥監無新增藥證/醫材證核准（維持 2026/11/18 晚報所列進度）。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PMDA",
-            "url": "https://www.google.com/url?q=https://www.pmda.go.jp/english/0006.html&amp;source=gmail&amp;ust=1795117740580000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-24-574",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "鹽野義製藥",
-        "ticker": "4507.T",
-        "summary": "2026/11/18 宣布完成收購 IntraBio Inc.，將已獲美 FDA 核准之罕病藥物 AQNEURSA（levacetylleucine，用於 NPC 與 A-T）納入全球罕病產品線。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Shionogi 新聞稿",
-            "url": "https://www.google.com/url?q=https://www.shionogi.com/global/en/news/2026/11/e20261118_1.html&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-26-337",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Eli Lilly (LLY) / Novo Nordisk",
-        "ticker": "LLY",
-        "summary": "2026/11/18 禮來口服 GLP-1 新藥 FOUNDAYO 繼諾和諾德 Wegovy 口服劑型後正式登陸澳洲市場，口服減重雙雄澳洲交鋒。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PharmaDispatch",
-            "url": "https://www.google.com/url?q=https://pharmadispatch.com/news/lillys-foundayo-joins-novo-nordisks-wegovy-pill-as-oral-glp-1s-reach-australia&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-27-927",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "CSL Limited",
-        "ticker": "CSL.AX",
-        "summary": "2026/11/18 公告依 11.5 億澳幣庫藏股計畫，於 11/17 買回 42,434 股（最高買回價 AUD 212.0625）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Kalkine Media",
-            "url": "https://www.google.com/url?q=https://kalkine.com.au/news/announcements/csl-limited-buys-back-42434-shares-on-17-november-2026-under-115-billion-program&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-28-202",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Pebrilzo 420 mg（Biocon）",
-        "ticker": "FDA",
-        "summary": "獲美國 FDA 核准用於乳癌治療（先前於 2026/09 已獲 EMA CHMP 正面意見）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "MultiBagg",
-            "url": "https://www.google.com/url?q=https://www.multibagg.ai/market-pulse/articles/biocon-fda-pebrilzo-approval-cmwljfg9e003g32p1mtqnarvs&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-29-113",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "TFDA｜促進處方藥可近性試辦方案",
-        "ticker": "TFDA",
-        "summary": "食藥署於 2026/11/18 公告 116 年度「促進處方藥可近性試辦方案」（MOHW116-FDA-D-113-000433），強化處方藥供應韌性。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TFDA 公告",
-            "url": "https://www.google.com/url?q=https://www.fda.gov.tw/TC/tenderContent.aspx?cid%3D399%26id%3D19037&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-30-479",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "全球藥物審查版圖洗牌，亞洲創新藥審評速度領先美歐",
-        "ticker": "—",
-        "summary": "截至 2026 年 11 月，美國 FDA 核准 48 款新藥、EMA 推薦 72 款，而中國 NMPA 在創新藥單日三連批（信諾維、禮來、恆瑞）及優先審評推進下展現極高審查效率，美歐先發優勢正受到亞洲藥監體系的實質挑戰（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Life 生活網",
-            "url": "https://www.google.com/url?q=https://life.tw/article/%25E5%2585%25A8%25E7%2590%2583%25E8%2597%25A5%25E7%2589%25A9%25E5%25AF%25A9%25E6%259F%25A5%25E7%2589%2588%25E5%259C%2596%25E6%25B4%2597%25E7%2589%258C-%25E7%25BE%258E%25E6%25AD%2590%25E5%2585%2588%25E7%2599%25BC%25E5%2584%25AA%25E5%258B%25A2%25E9%25A6%2596%25E5%25BA%25A6%25E9%2581%25AD%25E4%25BA%259E%25E6%25B4%25B2%25E6%2589%2593%25E7%25A0%25B4-3222251&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-31-116",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "罕病併購潮與口服 GLP-1 全球商業化版圖擴張",
-        "ticker": "—",
-        "summary": "繼市場傳出禮來擬溢價收購 RYTM 後，日本鹽野義於 2026/11/18 正式完成收購 IntraBio 拿下罕病資產 AQNEURSA；同時禮來 FOUNDAYO 與諾和諾德 Wegovy 口服劑型同步登陸澳洲，顯示減重雙雄正將戰線從歐美快速複製至亞太市場（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Shionogi",
-            "url": "https://www.google.com/url?q=https://www.shionogi.com/global/en/news/2026/11/e20261118_1.html&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-32-774",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "中國 ADC 管線主導亞洲後期研發，日台藥廠借力跨境授權搶市",
-        "ticker": "—",
-        "summary": "統計顯示截至 2026 年 11 月，亞洲 40 項最先進 ADC 管線中有 33 項來自中國藥企；武田藥品引進信達生物 IBI343（TAK-921）更於本週奪得日本 SAKIGAKE 先驅審查資格，印證「中國研發＋日美歐商業化／加速通道」已成為亞洲 ADC 出海的主流勝出模式（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "DrugNews",
-            "url": "https://www.google.com/url?q=https://drugnews.com.tw/en/asia-adc-leaders.html&amp;source=gmail&amp;ust=1795073031943000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-33-86",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "台美同步收緊 GLP-1 安全性監管與 FDA 腫瘤 OS 門檻",
-        "ticker": "—",
-        "summary": "美國 FDA 對 SMMT ivonescimab 因缺乏完整總生存期（OS）數據發出 CRL，反映監管對高階腫瘤藥跨區域數據之嚴格度不減；台灣 TFDA 則於 2026/11/11 跟進啟動 GLP-1 類藥物視神經病變安全再評估，要求 14 張含 semaglutide 藥證須於 2027/4/30 前完成仿單更新（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Clinical Trial Vanguard",
-            "url": "https://www.google.com/url?q=https://www.clinicaltrialvanguard.com/news/fda-rejects-ivonescimab-bla-over-missing-overall-survival-data/&amp;source=gmail&amp;ust=1795029904909000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-34-31",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "大藥廠併購與罕病／免疫療法突破",
-        "ticker": "—",
-        "summary": "市場傳出禮來（LLY）擬以每股 150 美元加計 CVR 收購 Rhythm Pharmaceuticals（RYTM），突顯大藥廠對罕見遺傳性肥胖與代謝資產的高度溢價意願；同日 FDA 單日核准四項關鍵適應症（I-NPC、ALK+ NSCLC、口服 SERD、PMR），顯示歲末審評動能強勁（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Seeking Alpha",
-            "url": "https://www.google.com/url?q=https://seekingalpha.com/news/4673783-rythm-pharmaceuticals-gains-on-report-eli-lilly-made-150-share-offer-with-cvr&amp;source=gmail&amp;ust=1795029904909000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-18-35-13",
-        "date": "2026/11/18",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "廣譜 RAS 抑制劑邁入商轉與台廠細胞治療推進",
-        "ticker": "—",
-        "summary": "Revolution Medicines 的廣譜 RAS 抑制劑 RASONQUE（daraxonrasib）獲歐盟執委會核准用於轉移性胰臟癌，正式打破過往 RAS 不可成藥壁壘；台灣方面，沛爾生醫 CAR-T 二期反應率達 84% 提前收案準備藥證送件，普瑞博亦透過增資加速高階血液過濾醫材向 FDA 叩關（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "GlobeNewswire",
-            "url": "https://www.google.com/url?q=https://www.manilatimes.net/2026/11/17/tmt-newswire/globenewswire/european-commission-approves-revolution-medicines-rasonque-daraxonrasib-the-first-broad-ras-targeted-medicine-in-metastatic-pancreatic-cancer/2471319&amp;source=gmail&amp;ust=1795029904909000&amp;sa=E"
           }
         ]
       }
