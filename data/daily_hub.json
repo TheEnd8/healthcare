@@ -907,6 +907,96 @@
     "date": "2026-12-10",
     "items": [
       {
+        "id": "gd-1I_C5ETNdd7pwd2pqvpC1Rul16pQ1s6Yi-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "勤誠 (8210.TW)",
+        "ticker": "8210.TW",
+        "summary": "勤誠公布11月營收達新台幣25.19億元，較上月增加9%，較去年同期成長24%。累計第四季營收達73.95億元，達成該機構4Q26預估的65%，表現大致符合預期，惟新產品驗證期延長致使短期情緒偏向 [[-保守]]。",
+        "analysis": "儘管短期新品驗證進度使得股價情緒較為淡靜，但受惠於新一代 AI 伺服器平台推出、客戶市占率擴大及新產品效益發酵，2027年基本面成長動能依舊強勁，維持增持評等與目標價1600元。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1I_C5ETNdd7pwd2pqvpC1Rul16pQ1s6Yi/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1IWOOtwxViyBxHDv8A0yWhW5O8b4r8xZ5-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "Aspeed (5274.TWO)",
+        "ticker": "5274.TW",
+        "summary": "🔺 由於Agentic AI對CPU需求強勁以及周邊應用成長，[[+客戶訂單]]超出原先計畫，2026年產能已完全預訂且能見度延續至2027年。",
+        "analysis": "信驊受惠於AI伺服器與周邊應用擴展，加上AST2700新品上市推升平均售價，高盛維持買進評等，目標價上看22,000元。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1IWOOtwxViyBxHDv8A0yWhW5O8b4r8xZ5/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1gfhRZeRus3LjFt-SvzN0Yzj1_vLqSA-0-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "AVC 3017.TW 與 Fositek 6805.TW 聯合座談會",
+        "ticker": "3017.TW",
+        "summary": "高盛舉辦雙鴻與勤得精密聯合座談會，指出2027年[[+液冷散熱]]技術滲透率將大幅提升，雙鴻預期營收年增率至少達30%並擴增產能50%，勤得精密快接頭產能則將倍增。",
+        "analysis": "受惠AI伺服器GPU與ASIC平台全面導入液冷，雙鴻與勤得精密營運動能強勁，評價水準具支撐，維持買進評等。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1gfhRZeRus3LjFt-SvzN0Yzj1_vLqSA-0/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1onBXtEzE1QHXLGtd-Pha553mtfvndSJz-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "群翊",
+        "ticker": "6187.TW",
+        "summary": "高盛舉辦亞洲科技論壇指出，受惠晶圆代工與封測廠持續擴充 [[+CoWoS]] 產能、CPO 產品線推進及散熱設備升級，預估 2027 及 2028 年營收將分別年增 33% 與 29%。",
+        "analysis": "群翊憑藉強大客製化研發能力與先進封裝設備優勢，在 CoWoS 及 CPO 領域具備早期切入利基，成長動能明確，目標價設定於 1450 元。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1onBXtEzE1QHXLGtd-Pha553mtfvndSJz/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1xPpHoSlDBhLEHGLSvASgWv0Sam8hGP_V-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台達電 11 月營收年增 42%",
+        "ticker": "2308.TW",
+        "summary": "台達電 11 月營收達新台幣 719.59 億元，月減 4%、年增 42%。QTD 營收達 2158.81 億元，達成券商預估的 68%，主要受惠於 [[+AI叢集]] 電力與散熱需求持續攀升。",
+        "analysis": "4Q26 營收符合市場預期。受惠於新 GPU 伺服器放量與前期遞延出貨，預估 1Q27 營收將再度迎來雙位數季增，基本面展望強勁，維持增加持股評等。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1xPpHoSlDBhLEHGLSvASgWv0Sam8hGP_V/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1Nws2BfwDGypdMBXQRkIMaZUCQChxRfOm-0",
         "date": "2026-12-10",
         "industry": "科技硬體、AI 與衛星",
