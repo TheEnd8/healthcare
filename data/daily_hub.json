@@ -907,6 +907,24 @@
     "date": "2026-12-10",
     "items": [
       {
+        "id": "gd-1WMKlaBxjQnI5jmS4foK3gBKZUbkzsvUF-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 5,
+        "title": "NemesIIS 弱點預警通報 CVE-2026-142748 已遭大規模利用",
+        "ticker": "—",
+        "summary": "微軟 IIS 搭配傳統 ASP.NET 爆發代號 NemesIIS 的重大遠端程式碼執行弱點，CVSS 評分達 9.8 [[-極高風險]]，奧義智慧已偵測到遭 AI 載具大規模自動化實際攻擊。",
+        "analysis": "此弱點利用門檻低且不需帳號，攻擊者可藉此取得網站處理程序權限並執行偵察指令，對全球企業資訊安全構成嚴重威脅，應儘速套用官方修補程式。",
+        "links": [
+          {
+            "label": "奧義智慧",
+            "url": "https://drive.google.com/file/d/1WMKlaBxjQnI5jmS4foK3gBKZUbkzsvUF/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1_5fpTumuarFnQE8PUv4rjxkXMifvYJFj-0",
         "date": "2026-12-10",
         "industry": "科技硬體、AI 與衛星",
