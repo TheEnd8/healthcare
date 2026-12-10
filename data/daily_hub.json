@@ -907,6 +907,24 @@
     "date": "2026-12-10",
     "items": [
       {
+        "id": "gd-1z9URTu1cijyg9kd_VFRFtHjhBWDNfoE7-0",
+        "date": "2026-12-10",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "美國12月FOMC觀點",
+        "ticker": "—",
+        "summary": "🔺 美國12月FOMC會議調升聯邦基金利率一碼至【4.00-4.25%】，點陣圖暗示明年恐再升息兩碼，顯示立場 [[+鷹派]]。",
+        "analysis": "聯準會展現對抗通膨決心，預期明年上半年持續升息，下半年隨著經濟與通膨動能放緩方會停止升息。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1z9URTu1cijyg9kd_VFRFtHjhBWDNfoE7/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-12vgdPpxHc-RRJa8sdNsLtNJeT2amPmCg-0",
         "date": "2026-12-10",
         "industry": "科技硬體、AI 與衛星",
