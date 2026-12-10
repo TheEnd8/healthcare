@@ -907,6 +907,60 @@
     "date": "2026-12-10",
     "items": [
       {
+        "id": "gd-12vgdPpxHc-RRJa8sdNsLtNJeT2amPmCg-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "Hon Precision (7769.TW)",
+        "ticker": "7769.TW",
+        "summary": "高盛舉辦亞洲科技論壇指出，受惠AI ASIC、伺服器CPU與大型封裝方案需求，預估2027與2028年營收將分別年增88%與68%。CPO插入式測試分選機已準備量產。公司計畫2027及2028年產能每年擴增[[+50%]]以因應強勁需求。",
+        "analysis": "精測受惠AI晶片複雜度提高與測試時間拉長，加上領先的ATC溫控技術與Mega Tray產品組合升級，中長線競爭優勢穩固，重申買進評等並看好後市成長動能。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/12vgdPpxHc-RRJa8sdNsLtNJeT2amPmCg/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1BDO279lmnNRD7MCl4xKfSKKsYOHiIz8t-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "元太",
+        "ticker": "8069.TW",
+        "summary": "元太公布11月營收為新台幣37.11億元，月減1%、年增62%；第四季累計營收達105.43億元，達成率達71%，表現 [[+優於市場預期]]。",
+        "analysis": "元太基本面穩健且評價處於本益比谷底，隨市場波動加劇，具備防禦型資金青睞優勢，維持中立評等與目標價140元。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1BDO279lmnNRD7MCl4xKfSKKsYOHiIz8t/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1QK-IojoMFH68247JYgI0qqecAo7ZNvq5-0",
+        "date": "2026-12-10",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Lite-On Technology",
+        "ticker": "2301.TW",
+        "summary": "光寶科11月營收達22.005億元創歷史新高，月增10%、年增54%，受惠於資料中心PSU/BBU與光電半導體，第4季營收表現 [[+優於市場預期]]。",
+        "analysis": "受惠AI資本支出循環與電源相關產品需求，雲端與AIoT業務年增顯著，維持中立評等與目標價285元，須關注新客戶拓展與執行進度。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1QK-IojoMFH68247JYgI0qqecAo7ZNvq5/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1I_C5ETNdd7pwd2pqvpC1Rul16pQ1s6Yi-0",
         "date": "2026-12-10",
         "industry": "科技硬體、AI 與衛星",
