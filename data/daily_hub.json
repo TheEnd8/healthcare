@@ -907,6 +907,78 @@
     "date": "2026-12-11",
     "items": [
       {
+        "id": "gd-1UH_SRKOBUtWi7NNrJjIOd7n0MlcT8s4N-0",
+        "date": "2026-12-11",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Inventec (2356.TW)",
+        "ticker": "2356.TW",
+        "summary": "🔺 英業達預期2027年伺服器營收將年增[[+30-40%]]，主要受惠於大型CSP客戶強勁需求，並積極擴產。",
+        "analysis": "伺服器動能強勁且產品組合轉向推論方案，儘管筆電業務持平，整體營運仍具支撐，給予中立評等。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1UH_SRKOBUtWi7NNrJjIOd7n0MlcT8s4N/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-18watBMfyXDISenGtqsw7Cm77H3mViSsV-0",
+        "date": "2026-12-11",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "台積電 (2330.TW)",
+        "ticker": "2330.TW",
+        "summary": "高盛發布台積電研究報告指出，11月營收達5,619億元，年增64%，主要受惠於[[+AI基礎設施]]強勁需求。預期4Q26營收將達1.72兆元，季增15%，並看好N2/N3先進製程產能擴充。",
+        "analysis": "受惠AI/HPC強勁動能，台積電營收與獲利展望持續上修，高盛維持買進評等，目標價設在3,300元，看好其技術領先地位與全球擴產效益。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/18watBMfyXDISenGtqsw7Cm77H3mViSsV/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-15jMdPMMKXkHIE7YWzFxTpLnrtAoIfVLb-0",
+        "date": "2026-12-11",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "NVL72機櫃11月出貨與2027年展望",
+        "ticker": "2317.TW",
+        "summary": "摩根士丹利指出十一月 [[+NVL72]] 機櫃產量達約八千八百台，月增二成一，二七年全年預估產量為九萬零九百台，鴻海市占率將提升至百分之四十三。",
+        "analysis": "AI伺服器機櫃需求維持強勁，下游組裝廠出貨動能符合預期，首選緯創與鴻海。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/15jMdPMMKXkHIE7YWzFxTpLnrtAoIfVLb/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1zqPxneJPx-tKvUWUCgyv_orCrHgPiS48-0",
+        "date": "2026-12-11",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "Broadcom (AVGO US)",
+        "ticker": "AVGO",
+        "summary": "博通公布上季營收達354億美元年增97%，其中AI半導體營收暴增245%至223億美元，表現超越市場預期，並將全年[[+AI營收]]目標上調至1250億美元。",
+        "analysis": "受惠於強勁的客製化XPU需求與網通優勢，博通在AI ASIC市場地位穩固，帶動獲利預期上修，維持買進評等與500美元目標價。",
+        "links": [
+          {
+            "label": "廣發",
+            "url": "https://drive.google.com/file/d/1zqPxneJPx-tKvUWUCgyv_orCrHgPiS48/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-14N9LtcTUESfIyBlm_VuthByvD0YLEDQU-0",
         "date": "2026-12-11",
         "industry": "科技硬體、AI 與衛星",
