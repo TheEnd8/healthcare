@@ -907,6 +907,96 @@
     "date": "2026-12-12",
     "items": [
       {
+        "id": "gd-1_iAcQ2RZr1eW3SxWsPX7zYp2YxvKcZg--0",
+        "date": "2026-12-12",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台灣塑膠工業股份有限公司 AI 推動實務",
+        "ticker": "1301.TW",
+        "summary": "台塑全面推動[[+AI轉型]]成效顯著，截至2026年11月底累計提出626案、已上線411案，實際年效益達【16.6億元】，投資回收期【未滿1年】，展現高度營運優化成果。",
+        "analysis": "台塑由高層帶頭並建立嚴謹的閉環管理與現場查核制度，結合近二十年累積的生產數據與數位化基礎，成功將AI應用落實於降低成本與品質確保，為傳統產業數位轉型樹立典範。",
+        "links": [
+          {
+            "label": "台塑",
+            "url": "https://drive.google.com/file/d/1_iAcQ2RZr1eW3SxWsPX7zYp2YxvKcZg-/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1b67BwibIRRUj2oQSvFQC360s18JU9_K5-0",
+        "date": "2026-12-12",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "宏庭科技：AI 落地致勝關鍵——用得好、看得見、管得住",
+        "ticker": "—",
+        "summary": "🔺 宏庭科技公布[[+2026年前三季累計合併營收達41.51億元]]，創歷年同期新高。針對企業導入AI面臨的成本攀升與風險控管不足，提出以Google Cloud進行名冊、身分、門禁與安檢的全面治理架構。",
+        "analysis": "企業AI應用正從嘗鮮期轉向實際落地與ROI檢視階段。宏庭科技結合20年雲端代理與資安經驗，協助企業解決AI應用斷層與資安治理缺口，深化AI落地服務價值，營運表現持續成長。",
+        "links": [
+          {
+            "label": "宏庭科技",
+            "url": "https://drive.google.com/file/d/1b67BwibIRRUj2oQSvFQC360s18JU9_K5/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1UJTktipNHqOvF_jLFEJKbtREk4UieBOm-0",
+        "date": "2026-12-12",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "從技術到營收，打造高ROI的AI創新",
+        "ticker": "2884.TW",
+        "summary": "玉山銀行將AI從單點工具升級為企業級Agentic系統，GENIE全行滲透率達【33-39%】，智能徵信作業時間降低【90%】，並透過proxy income模型拓展普惠金融，信貸24小時內核貸量增加逾【50%】。",
+        "analysis": "玉山銀行展現金融業AI落地的高ROI實踐，透過明確的工作流拆解、智能防詐系統及精細化的[[+FinOps]]費用管控，成功將技術轉化為實質營運效益與成本撙節。",
+        "links": [
+          {
+            "label": "玉山",
+            "url": "https://drive.google.com/file/d/1UJTktipNHqOvF_jLFEJKbtREk4UieBOm/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1DkokySMOBX_G-AcRigPBl99k41J8oRsT-0",
+        "date": "2026-12-12",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "臺北市政府開源治理與AI影響力策略",
+        "ticker": "—",
+        "summary": "臺北市資訊局局長趙式隆於2026台灣AI影響力論壇發表開源治理經驗。透過「[[+開源優先]]」策略推動數位自主，已累積35個GitHub公開專案，城市儀表板更榮獲2025 IEEE Smart Cities Contest全球第一。",
+        "analysis": "AI 時代寫程式成本大降使程式碼不再是唯一護城河，核心競爭力轉向獨有資料、領域知識與治理能力。公私部門導入開源時應重視授權合規與 SBOM 供應鏈安全管理。",
+        "links": [
+          {
+            "label": "臺北市政府資",
+            "url": "https://drive.google.com/file/d/1DkokySMOBX_G-AcRigPBl99k41J8oRsT/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1nx9uWsGKnv1dze-Vhorg4pt_FBe1SWE1-0",
+        "date": "2026-12-12",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "從個人應用到組織流程再造：AI規模化的資源配置策略",
+        "ticker": "—",
+        "summary": "🔺 人事總處積極推動[[+AI規模化]]應用，透過提供Gemini與Claude等生成式AI工具，使會議紀錄整理與法案整理等重複性工作大幅減負，有效提升公部門工作效率。",
+        "analysis": "公部門導入生成式AI進行流程再造，不僅解決少子化與高齡化帶來的人力短缺議題，更透過資源配置策略與容錯文化，替我國數位政府轉型奠定穩固基礎。",
+        "links": [
+          {
+            "label": "行政院人事行",
+            "url": "https://drive.google.com/file/d/1nx9uWsGKnv1dze-Vhorg4pt_FBe1SWE1/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-17fdskUlnkKUa-kVg4O8lpBHmyQNDJsm0-0",
         "date": "2026-12-12",
         "industry": "消費、零售與傳產",
