@@ -907,6 +907,24 @@
     "date": "2026-12-12",
     "items": [
       {
+        "id": "gd-1SIbwwBXclEwKbEEjlFC0O9VZZMuw_oac-0",
+        "date": "2026-12-12",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "臺灣AI戰略藍圖與經濟新局",
+        "ticker": "—",
+        "summary": "受惠AI革命，臺灣2026年經濟成長率預估達 [[+13.28%]]，人均GDP達46,767美元超越日韓，股市穩居全球前段班，積極推動AI新十大建設以全面轉型升級。",
+        "analysis": "國發會擘劃臺灣AI戰略藍圖，透過算力基磐、主權AI語料庫、百工百業導入AI及新創生態系優化，鞏固全球供應鏈核心地位，推動產業普惠共榮。",
+        "links": [
+          {
+            "label": "國發會",
+            "url": "https://drive.google.com/file/d/1SIbwwBXclEwKbEEjlFC0O9VZZMuw_oac/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1_iAcQ2RZr1eW3SxWsPX7zYp2YxvKcZg--0",
         "date": "2026-12-12",
         "industry": "消費、零售與傳產",
