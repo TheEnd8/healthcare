@@ -908,6 +908,96 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1665354-0",
+        "date": "2026-12-13",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "OpenAI 推出全新 GPT-6.3 Astra 模型，主打可自主運作超過一天，積極搶進 [[+自主AI市場]]。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1665229-0",
+        "date": "2026-12-13",
+        "industry": "生醫產業",
+        "country": "TW",
+        "ticker": "2317",
+        "text": "鴻海積極推進醫療AI模型與智慧醫療佈局，力拼三年內完成系列取證，有助推動[[+醫療AI應用]]落地。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1660212-0",
+        "date": "2026-12-13",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家發現全新腦部抑制食慾胜肽 BRP3，有望為肥胖治療帶來突破，備受市場關注的 [[+生技醫療]] 領域再添新機遇。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/13/a-brinp3-derived-peptide-suppresses-food-ingestion-without-taste-aversion/"
+      },
+      {
+        "id": "br-tech_4203-0",
+        "date": "2026-12-13",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "最新 AI 模型可精準模擬人類手繪步驟生成動漫圖像，展現 [[+生成式AI]] 技術在藝術創作領域的重大突破。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4203"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56955-0",
+        "date": "2026-12-13",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "新款抗菌織物展現卓越降溫與抑菌效果，具備 [[+強勁商用潛力]] 的市場前景。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56955"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56953-0",
+        "date": "2026-12-13",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "臨床研究顯示草藥葛根能有效降低成人過度飲酒，停用後效果仍持續 [[+3個月]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56953"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_56952-0",
+        "date": "2026-12-13",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "天然分子展現等同 [[+Ozempic]] 之減重功效且副作用較低，有望重塑生技醫療市場。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/56952"
+      },
+      {
+        "id": "br-Technology_News_Updates_56406-0",
+        "date": "2026-12-13",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "STX",
+        "text": "希捷 2027 年硬碟供應已全數售罄，持續調漲價格帶動毛利率暴增，反映出強勁的[[+AI數據儲存需求]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56406"
+      },
+      {
+        "id": "br-worldnews_79767-0",
+        "date": "2026-12-13",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "加拿大與印度正式達成全面貿易協議，預期將為全球供應鏈帶來 [[+正向]] 的新契機與經濟成長動能。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79767"
+      },
+      {
         "id": "br-Science_News_Facts_Updates_daily_56949-0",
         "date": "2026-12-13",
         "industry": "生醫產業",
@@ -1432,6 +1522,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-venture_6666-0",
+        "date": "2026-12-12",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "META",
+        "text": "早期創投歷史顯示彼得提爾以 [[+五萬美元]] 投資臉書奠定科技投資傳奇，對創投生態具深遠影響。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6666"
+      },
       {
         "id": "br-tech_4200-0",
         "date": "2026-12-12",
@@ -2095,6 +2195,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-tech_4199-0",
+        "date": "2026-12-11",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GTLB",
+        "text": "GitLab 新版內含遠端 AI 指令，引發 [[-資安漏洞]] 與供應鏈攻擊隱憂。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4199"
+      },
       {
         "id": "br-stockbot_9259-0",
         "date": "2026-12-11",
