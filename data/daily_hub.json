@@ -907,6 +907,24 @@
     "date": "2026-12-14",
     "items": [
       {
+        "id": "gd-1pkb_hV4UfcuPncp2Wzj1lx3YUev708sL-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "高技",
+        "ticker": "5439.TW",
+        "summary": "高技受惠前三季認列匯兌利益，前三季淨利達 12.3 億元，年增 [[+39%]]。然因 AI 伺服器客戶由氣冷直接切換至水冷散熱，致 4Q26 伺服器營收出現暫時性結構調整，庫存與求償正與客戶協商。",
+        "analysis": "4Q26 產品轉換導致稼動率下降至 70% 並影響營收表現，短期面臨逆風；然 2027 年新產品線貢獻顯著，網通與伺服器比重拉高，且低軌衛星認證效益將於明年逐步發酵，營運預期於 2Q27 後回升。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1pkb_hV4UfcuPncp2Wzj1lx3YUev708sL/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1NRxcwP7lN8BLAQJ2E2HAt64Gy03UHAO9-0",
         "date": "2026-12-14",
         "industry": "科技硬體、AI 與衛星",
