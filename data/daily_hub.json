@@ -907,6 +907,24 @@
     "date": "2026-12-14",
     "items": [
       {
+        "id": "gd-1QN68HcHZtSeZSWiQLz3xGZuxDU71vf9I-0",
+        "date": "2026-12-14",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "迪士尼與喜滿客",
+        "ticker": "DIS",
+        "summary": "隨著 GenZ 觀影次數增至 [[+七次]] 成為主力，實體影院體驗難被 AI 取代。迪士尼推出《復仇者聯盟：末日崛起》預售票房亮眼，帶動產業重回成長。",
+        "analysis": "電影院市場規模持續擴張，擁有強大 IP 的迪士尼與連鎖影院喜滿客迎來強檔週期，營運有望迎來強勁復甦。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1QN68HcHZtSeZSWiQLz3xGZuxDU71vf9I/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1WcOi64FP0zoeYSdBCq-a9MB5QMMackk1-0",
         "date": "2026-12-14",
         "industry": "科技硬體、AI 與衛星",
