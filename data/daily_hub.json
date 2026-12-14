@@ -907,6 +907,96 @@
     "date": "2026-12-14",
     "items": [
       {
+        "id": "gd-1FJrXS7JTK9lAmsKXPwRX--yxqr577vmO-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 5,
+        "title": "Global Memory Market",
+        "ticker": "—",
+        "summary": "JPM發布全球記憶體市場報告，預期27年短缺後28年將轉為平衡或微幅過剩，但受惠於長約[[+LTA]]機制與HBM結構性需求，跨週期利潤率將優於過往。預估未來兩年累積TSR殖利率將超過40%，維持產業增持評等。",
+        "analysis": "儘管市場擔心終端需求與價格修正，但在LTA長約保護及HBM強勁需求下，記憶體大廠獲利下檔有撐，評價面具吸引力。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1FJrXS7JTK9lAmsKXPwRX--yxqr577vmO/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-159rZ7w1gV1AQHozk857w2S7zLp5mSj0I-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Apple",
+        "ticker": "AAPL",
+        "summary": "JPM發布Apple產品供需追蹤報告，第14週全球iPhone Duo系列計算交貨天數環比減少7天至[[+11天]]，門市取貨供應持續擴大；Pro系列全球交貨期則進一步溫和回落，低於去年同期水準。",
+        "analysis": "iPhone 18系列在主要市場的交貨天數與門市取貨供應改善，顯示供應鏈產能爬坡順利，庫存與需求維持健康，JPM維持其正向評等與目標價展望。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/159rZ7w1gV1AQHozk857w2S7zLp5mSj0I/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1j_vKzkoONq7bABAghpt3zmrxHcYaDwdV-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "南亞科技 (2408.TW)",
+        "ticker": "2408.TW",
+        "summary": "摩根大通微調南亞科評等架構，維持[[+增加持股]]評等，但將2027年12月目標價由850元下修至450元，主要反映消耗型DRAM價格預期自2H27起下滑，並將評價方法改回股價淨值比（P/B）以反映產業週期性與B2C風險。",
+        "analysis": "儘管2027至2028年盈餘動能面臨下修壓力，南亞科積極拓展伺服器及客製化晶圓貼合DRAM應用，加上預期2028年供需平衡有助於維持70%以上的高營業利益率，中長期股價修復具備支撐。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1j_vKzkoONq7bABAghpt3zmrxHcYaDwdV/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1HAU2qb8skUlUFVTuGsPHYefXSeKNkTsb-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 5,
+        "title": "Global Memory Market",
+        "ticker": "—",
+        "summary": "🔺 預期2028年記憶體供需轉趨平衡或微幅過剩，但受惠於長約機率與HBM結構性需求，整體週期利潤率將顯著高於歷史低谷，預估兩年內可實現累積 [[+40%以上 TSR 收益率]]。",
+        "analysis": "摩根大通維持記憶體產業正面看法，指出儘管2028年面臨價格正常化與內容成長放緩，但長約保障、AI 運算需求及股東回報提升（預估累積自由現金流達1.5兆美元）將提供強大下檔支撐與股價重估動能。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1HAU2qb8skUlUFVTuGsPHYefXSeKNkTsb/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-15wf3zmsDNoeGyhpCEtCB5gakrBB21-pj-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 5,
+        "title": "SK海力士 (SK hynix)",
+        "ticker": "000660.KS",
+        "summary": "摩根大通發布報告指出，儘管下修SK海力士[[+2027至2028年盈餘預估]]，但基於LTA及AI強勁需求支撐，維持增持評等，目標價調整至1,950,000韓元。",
+        "analysis": "受惠於伺服器記憶體與HBM的高營收佔比，SK海力士展現優於同業的獲利能力，且評價轉為以P/B支撐，中長期風險報酬具吸引力。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/15wf3zmsDNoeGyhpCEtCB5gakrBB21-pj/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1J2lWn5WqvlSnJAO_3MZxmRcCTI8rtEvB-0",
         "date": "2026-12-14",
         "industry": "科技硬體、AI 與衛星",
