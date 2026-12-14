@@ -907,6 +907,96 @@
     "date": "2026-12-14",
     "items": [
       {
+        "id": "gd-1J2lWn5WqvlSnJAO_3MZxmRcCTI8rtEvB-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 5,
+        "title": "三星電子 (Samsung Electronics)",
+        "ticker": "005930.KS",
+        "summary": "JPM調降三星電子目標價至[[+300,000韓元]]，維持增加持股評等。受惠於長期合約（LTA）覆蓋率高達70%以及HBM4技術領先，可提供強勁下檔保護，並預期2028年DRAM供需恢復平衡。",
+        "analysis": "儘管記憶體價格動能可能在2027年見頂且短期股東回報較為保守，但透過LTA機制有助於平滑盈餘波動，評價面具備吸引力，建議投資人逢低累積。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1J2lWn5WqvlSnJAO_3MZxmRcCTI8rtEvB/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1uPZVkRUZVePc2Ez8xBe72dUU8_450eHZ-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "CECO Environmental",
+        "ticker": "CECO",
+        "summary": "🔺 受益於[[+強勁電力需求]]與電網基建，訂單能見度高，Thermon併購協同效益加速實現。",
+        "analysis": "JPM維持CECO為2027年首選標的，看好其訂單轉化率與利潤率擴張潛力，評價具吸引力。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1uPZVkRUZVePc2Ez8xBe72dUU8_450eHZ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1h9RuWTZHq1jrsHXxb8WVyCHA_5VkOmg5-0",
+        "date": "2026-12-14",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "US Autos Detroit Tour Takeaways",
+        "ticker": "—",
+        "summary": "摩根大通發布底特律汽車業拜訪紀要，預期[[+2027年]]為過渡期，全球產量持平，成本壓力與自動化轉型為核心。",
+        "analysis": "報告指出短期因通膨與電子零組件競爭影響毛利節奏，但2028-2029年新車與非車用營收將帶動成長。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1h9RuWTZHq1jrsHXxb8WVyCHA_5VkOmg5/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-10jXIaE7AW4RY7Zv0tzJWJCALpPpbxB8e-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "Ciena",
+        "ticker": "CIEN.US",
+        "summary": "🔺 Ciena公布第四季營收達【17.9億美元】年增33%，超越市場預期，主因直接雲端業務強勁增長；惟受非現金庫存呆滯費用影響，毛利率降至41.5%，導致EPS【1.89美元】略低於共識。同時宣佈高達【50億美元】的新庫藏股授權計畫。",
+        "analysis": "儘管短期毛利率雜音影響獲利表現，但公司上修FY27展望並迎來創紀錄訂單，顯示光通訊與DCI需求強勁，調降目標價至【[[+430美元]]】主要係對應同業估值重估，維持長期樂觀看法。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/10jXIaE7AW4RY7Zv0tzJWJCALpPpbxB8e/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1Z2I-IsM67o_LpP5VZJKgBwNrD8VrKBfO-0",
+        "date": "2026-12-14",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Taiwan ODMs Mixed Nov revenue print",
+        "ticker": "—",
+        "summary": "🔺 台廠代工廠11月營收表現分化，大型ODM受美中BIS新規影響輕微，多數正積極轉單至歐美客戶，大型廠如[[+緯創]]出貨動能強勁。",
+        "analysis": "11月營收反映伺服器強勁而PC疲弱的分化現象，美國BIS管制對大型AI伺服器廠影響可控，供應鏈風險分散。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1Z2I-IsM67o_LpP5VZJKgBwNrD8VrKBfO/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1pkb_hV4UfcuPncp2Wzj1lx3YUev708sL-0",
         "date": "2026-12-14",
         "industry": "科技硬體、AI 與衛星",
