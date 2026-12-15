@@ -907,6 +907,78 @@
     "date": "2026-12-15",
     "items": [
       {
+        "id": "gd-19JmXMWfuu3xRJWIrBGjIHjwaJCU3Mtpi-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "GL",
+        "importance": 4,
+        "title": "Global PCs Shipment Estimates and AI Trends",
+        "ticker": "—",
+        "summary": "高盛調整全球PC出貨預估，2026至2027年分別年減【-13%】與【-12%】，但看好[[+AI PC]]滲透率在2026年將迅速攀升至60%，並驅動整體平均售價提升。",
+        "analysis": "儘管傳統PC需求受成本與換機周期平緩影響而下修，但AI PC與高階伺服器的成長動能強勁，有助於供應鏈產品組合優化與平均售價表現。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/19JmXMWfuu3xRJWIrBGjIHjwaJCU3Mtpi/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1eWv3agEk8cqS1JV72W7-gb1pJG7smPnp-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "臻鼎-KY",
+        "ticker": "4958.TW",
+        "summary": "高盛重申臻鼎買進評等，目標價[[+1070元]]。儘管市場憂心光通訊mSAP定價下滑，但供應鏈顯示短期定價無虞，且2027至2028年供不應求，加上中國ABF載板與摺疊機FPC需求強勁，成長動能明確。",
+        "analysis": "臻鼎憑藉領先同業的mSAP良率（93-95%）與技術優勢，在中國ABF及AI伺服器載板市場具備高市佔與毛利率優勢，評價面具吸引力。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1eWv3agEk8cqS1JV72W7-gb1pJG7smPnp/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-13RtuWgLXGjFg228k8ThCnYVxCPwraGjo-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "大中華地區科技硬體月度數據：維持4Q iPhone/iPad產量並公布1Q新預估",
+        "ticker": "—",
+        "summary": "[[+摩根士丹利]]維持4Q26 iPhone產量預估達【7200萬】台（季增33%、年減5%），全年出貨量預估達【2340萬】台，年增3%。同時公布1Q27 iPhone產量預估為【5300萬】台，並維持4Q26 iPad產量為【1030萬】台。",
+        "analysis": "4Q iPhone與iPad產量受舊款機型生產疲弱影響，年同期表現相對保守，但整體全年出貨仍維持微幅成長，供應鏈後續動能需關注1Q27新機備貨與終端需求消化情況。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/13RtuWgLXGjFg228k8ThCnYVxCPwraGjo/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1jAg9HTdY8i41wEzYBUu1PZIdY3Ba_5t4-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "大中華區科技硬體筆電出貨月報",
+        "ticker": "—",
+        "summary": "摩根士丹利發布最新筆電出貨數據，11月四大ODM筆電出貨量為 [[-650萬台]]，較預期低6%，第四季產量預估下修1%至2030萬台，顯示季末拉貨力道有限且需求持續疲弱。",
+        "analysis": "筆電產業需求持續低迷，各家代工廠對2027年前景保持審慎保守，短期內出貨動能面臨年減壓力，產業評等維持中立。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1jAg9HTdY8i41wEzYBUu1PZIdY3Ba_5t4/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1g9MBxxa1gHlM1V58OIX3fLsBtRw9Uf4f-0",
         "date": "2026-12-15",
         "industry": "科技硬體、AI 與衛星",
