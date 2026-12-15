@@ -907,6 +907,24 @@
     "date": "2026-12-15",
     "items": [
       {
+        "id": "gd-1h2LSB8caMoZeNhqFg4Ll-dr-CytEUKHG-0",
+        "date": "2026-12-15",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "金融產業11-12月金控獲利與投資展望",
+        "ticker": "—",
+        "summary": "13家金控11月合併稅後淨利227億元，月減及年減各37%及62%，主要受台股回檔及美債長天期殖利率走升影響 [[-FVTPL]] 投資評價，前11月獲利年增率減緩至23%。",
+        "analysis": "近期金融權值股表現疲弱反映台股回檔與高股息ETF調整，2027F投資偏好維持銀行、壽險、證券、租賃，建議伺機布局除息行情。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1h2LSB8caMoZeNhqFg4Ll-dr-CytEUKHG/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1JxT6vnzw-yoyr-1sz1px75w4JioavjqS-0",
         "date": "2026-12-15",
         "industry": "科技硬體、AI 與衛星",
