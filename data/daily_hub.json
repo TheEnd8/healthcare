@@ -907,6 +907,42 @@
     "date": "2026-12-15",
     "items": [
       {
+        "id": "gd-199wNKqhoG5mAH2Dqiok0gOXJQqU6Du-c-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "美國半導體與設備產業二〇二七年展望",
+        "ticker": "—",
+        "summary": "🔺 儘管市場擔憂AI支出動能，但報告指出多數AI基礎設施訂單已在合約中，預估二〇二七年AI資本支出成長率達[[+64%]]，下檔風險有限。",
+        "analysis": "券商認為市場已過度反應二〇二八年成長放緩疑慮，評價已跌至歷史谷底，看好具備強大多年能見度的網通與客製化晶片族群。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/199wNKqhoG5mAH2Dqiok0gOXJQqU6Du-c/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1__SMiODrqCvgB3yX7kHb4CMQpKpDXfwq-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "MKS Inc (MKSI)",
+        "ticker": "MKSI",
+        "summary": "JPM參加MKSI投資人日後維持增加持股評等，目標價[[+380美元]]。受惠AI驅動晶片微縮、先進封裝及高階PCB需求，預期2031年EPS將達42美元，營收規模挑戰9.5十億美元，毛利率上看53%。",
+        "analysis": "公司從週期性半導體次系統供應商轉型為跨晶圓與封裝的關鍵推動者，憑藉雷射鑽孔、電鍍設備與化學品的一體化優勢，長期成長動能強勁且具備極佳的獲利結構改善潛力。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1__SMiODrqCvgB3yX7kHb4CMQpKpDXfwq/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-19JmXMWfuu3xRJWIrBGjIHjwaJCU3Mtpi-0",
         "date": "2026-12-15",
         "industry": "科技硬體、AI 與衛星",
