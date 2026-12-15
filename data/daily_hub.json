@@ -907,6 +907,24 @@
     "date": "2026-12-15",
     "items": [
       {
+        "id": "gd-1LzZhQynvdx-8rd6eKlr0ZCCc-wXB_v0l-0",
+        "date": "2026-12-15",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "明安",
+        "ticker": "8938.TW",
+        "summary": "🔺 明安目前訂單能見度至【1Q27】，因客戶新品推出週期拉長，1Q-3Q26營收年減3%至103.5億元，獲利因油價成本與高基期年減57%。",
+        "analysis": "2027年受惠客戶新品推出與高爾夫球具需求回溫，營收展望轉佳，但短期內仍需關注成本結構變化對利潤率的壓抑。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1LzZhQynvdx-8rd6eKlr0ZCCc-wXB_v0l/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-199wNKqhoG5mAH2Dqiok0gOXJQqU6Du-c-0",
         "date": "2026-12-15",
         "industry": "科技硬體、AI 與衛星",
