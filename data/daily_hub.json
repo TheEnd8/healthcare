@@ -907,6 +907,42 @@
     "date": "2026-12-15",
     "items": [
       {
+        "id": "gd-1JxT6vnzw-yoyr-1sz1px75w4JioavjqS-0",
+        "date": "2026-12-15",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "晟田",
+        "ticker": "4541.TW",
+        "summary": "🔺 晟田航太與半導體訂單需求強勁，新廠預計【3Q27】量產出貨，總產值可提升 25% 以上，帶動 [[+營運獲利向上跳升]]。",
+        "analysis": "受惠航太客戶 LEAP 引擎需求高能見度與半導體真空泵大客戶 E 社擴大外包，新產能投產後稼動率可望迅速滿載，帶動 2027-28 年獲利連兩年創新高，維持增加持股評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1JxT6vnzw-yoyr-1sz1px75w4JioavjqS/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1zv9vsUwp4lL7LfEQhaZ6AvrCan7Jn7_y-0",
+        "date": "2026-12-15",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "消費類股正重獲市場資金青睞",
+        "ticker": "—",
+        "summary": "🔺 隨著通膨降溫與消費者信心回升至【103.3】新高，低評價消費類股正重新獲得市場資金青睞，支撐[[+2027年消費]]展望。",
+        "analysis": "通膨持續降溫有助改善實質所得，加上年終購物旺季買氣強勁，成衣及低評價消費類股評價有望自歷史低檔提前修復。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1zv9vsUwp4lL7LfEQhaZ6AvrCan7Jn7_y/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1LzZhQynvdx-8rd6eKlr0ZCCc-wXB_v0l-0",
         "date": "2026-12-15",
         "industry": "消費、零售與傳產",
