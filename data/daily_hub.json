@@ -907,6 +907,24 @@
     "date": "2026-12-16",
     "items": [
       {
+        "id": "gd-1jUl9nTPrnfDlHrQqJG5UqmHlRVzEiKZb-0",
+        "date": "2026-12-16",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "電子硬體產業：伺服器新機與太空資料中心商機來襲",
+        "ticker": "—",
+        "summary": "🔺 11月ODM與PCB供應鏈受惠[[+AI伺服器]]需求營收年增強勁，2027年AI伺服器出貨量年增預估達46%，美系硬體廠營收展望正向。",
+        "analysis": "AI算力緊缺推升太空資料中心關注度，SpaceX計畫發射AI衛星，帶動台廠供應鏈如台光電與華通等後續訂單潛力。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1jUl9nTPrnfDlHrQqJG5UqmHlRVzEiKZb/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1fDVltR1odUoFjEkRkVk6ALd19iAz4j6v-0",
         "date": "2026-12-16",
         "industry": "科技硬體、AI 與衛星",
