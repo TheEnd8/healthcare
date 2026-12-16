@@ -1,654 +1,5 @@
 [
   {
-    "date": "阿茲海默症指標 ▲ ",
-    "updatedAt": "阿茲海默症指標 ▲  16:30",
-    "items": [
-      {
-        "id": "阿茲海默症指標 ▲ -0-479",
-        "date": "阿茲海默症指標 ▲ 2026/11/17 數據報喜",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "BIIB / ESALY Biogen / Eisai｜2026/11/17 公布阿茲海默症新藥 lecanemab (Leqembi) 五年長期追蹤數據，證實早期患者認知功能持續改善且安全性穩定。",
-        "ticker": "BIIB / ESALY Biogen / Eisai",
-        "summary": "鞏固抗類澱粉蛋白單抗長期臨床獲益實證，支撐商業滲透率。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "醫療通路指標 ● 2",
-    "updatedAt": "醫療通路指標 ● 2 16:30",
-    "items": [
-      {
-        "id": "醫療通路指標 ● 2-0-314",
-        "date": "醫療通路指標 ● 2026/11/15 研究發布",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "CVS CVS Health｜2026/11/15 發布最新藥物給付研究，指出 GLP-1 減重療法雖具顯著臨床效益，但高昂藥價已成為美國醫療保險與商業支付端面臨的重大負擔挑戰。",
-        "ticker": "CVS CVS Health",
-        "summary": "預示 2027 年美國 PBM 與醫保談判將針對 GLP-1 價格展開新一輪議價角力。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "醫材設備指標 ▲ 2",
-    "updatedAt": "醫材設備指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "醫材設備指標 ▲ 2-0-45",
-        "date": "醫材設備指標 ▲ 2026/11/14 研報看多",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "688212.SS 澳華內鏡｜2026/11/14 財報暨機構追蹤顯示 Q3 毛利率跳升至 67.19%（年增 9.69 個百分點），高階 AQ-400 加速入院；ERCP 手術機器人臨床試驗進入尾聲，預計 2027 Q3 取得 NMPA 註冊證。",
-        "ticker": "688212.SS 澳華內鏡",
-        "summary": "中國醫材招采復甦，國產高階軟鏡與微創手術機器人迎來商業化拐點。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "買盤回流大漲逾 5%",
-    "updatedAt": "買盤回流大漲逾 5% 16:30",
-    "items": [
-      {
-        "id": "買盤回流大漲逾 5%-0-58",
-        "date": "買盤回流大漲逾 5% 重新站回 80 元大關；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6785.TW 昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "細胞療法 CDMO ",
-    "updatedAt": "細胞療法 CDMO  16:30",
-    "items": [
-      {
-        "id": "細胞療法 CDMO -0-979",
-        "date": "細胞療法 CDMO ▲ 2026/11/17 產能擴張",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "AGC Biologics 日本 CDMO 指標｜2026/11/17 宣布日本橫濱全新細胞治療廠區迎來多項臨床前與臨床期細胞療法委託專案進駐，呼應日本再生醫療政策紅利。",
-        "ticker": "AGC Biologics 日本 CDMO 指標",
-        "summary": "亞太區細胞基因療法代工生態圈加速成形。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "神經科學指標 ▲ 2",
-    "updatedAt": "神經科學指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "神經科學指標 ▲ 2-0-983",
-        "date": "神經科學指標 ▲ 2026/11/16 獲批利多",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "BTAI BioXcel｜2026/11/16 美國 FDA 正式核准舌下薄膜劑型 Igalmi (dexmedetomidine) 擴大用於成人思覺失調症及躁鬱症急性躁動之居家自主給藥，為首款獲批居家急性躁動療法。",
-        "ticker": "BTAI BioXcel",
-        "summary": "打破須於醫療院所監測給藥之限制，大幅擴張門診與居家市場滲透率。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "生技腫瘤指標 ▲ 2",
-    "updatedAt": "生技腫瘤指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "生技腫瘤指標 ▲ 2-0-172",
-        "date": "生技腫瘤指標 ▲ 2026/11/17 歐盟獲批",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "RVMD Revolution｜2026/11/16–11/17 歐盟執委會 (EC) 正式核准旗下廣譜 RAS(ON) 抑制劑 RASONQUE (daraxonrasib) 單藥治療轉移性胰腺導管腺癌，無論是否檢出特定 RAS 突變皆適用。",
-        "ticker": "RVMD Revolution",
-        "summary": "繼美國上市首季大賣後成功打入歐洲市場，開啟跨大西洋胰臟癌精準治療時代。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "現增 2.25 億元",
-    "updatedAt": "現增 2.25 億元 16:30",
-    "items": [
-      {
-        "id": "現增 2.25 億元-0-384",
-        "date": "現增 2.25 億元全數到位，注資雙層白血球減除過濾器量產與國際 CDMO 產能擴建；對齊中國 NMPA 於 11/1 正式生效之新版醫材 GMP，在地合規能力具備極高轉單優勢。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "現增 2.25 億元-1-601",
-        "date": "現增 2.25 億元全數到位，注資雙層白血球減除過濾器量產與國際 CDMO 產能擴建；對齊中國 NMPA 於 11/1 正式生效之新版醫材 GMP，在地合規能力具備極高轉單優勢。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "現增 2.25 億元-2-506",
-        "date": "現增 2.25 億元全數到位，注資雙層白血球減除過濾器量產與國際 CDMO 產能擴建；對齊中國 NMPA 於 11/1 正式生效之新版醫材 GMP，在地合規能力具備極高轉單優勢。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "港股生醫指標 ▲ 2",
-    "updatedAt": "港股生醫指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "港股生醫指標 ▲ 2-0-423",
-        "date": "港股生醫指標 ▲ 2026/11/14 醫保落地",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "1801.HK / 2696.HK 信達生物 / 復宏漢霖｜2026/11/14 中國 2026 年版國家醫保目錄正式揭曉：信達生物 7 款產品納入；復宏漢霖漢斯狀與復妥寧納入，實現國內上市全數 8 款產品 100% 醫保覆蓋。",
-        "ticker": "1801.HK / 2696.HK 信達生物 / 復宏漢霖",
-        "summary": "大幅提升創新單抗與減重代謝新藥基層放量動能，緩解集採壓價壓力。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "港股生醫指標 ▲ 2-1-605",
-        "date": "港股生醫指標 ▲ 2026/11/14 醫保落地",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "1801.HK / 2696.HK 信達生物 / 復宏漢霖｜2026/11/14 中國 2026 年版國家醫保目錄正式揭曉：信達生物旗下信爾美、信美悅等 7 款產品納入；復宏漢霖漢斯狀與復妥寧納入，實現國內上市全數 8 款產品 100% 醫保覆蓋。",
-        "ticker": "1801.HK / 2696.HK 信達生物 / 復宏漢霖",
-        "summary": "大幅提升創新單抗與減重代謝新藥基層放量動能，緩解集採壓價壓力。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "港股創新藥指標 ▲ ",
-    "updatedAt": "港股創新藥指標 ▲  16:30",
-    "items": [
-      {
-        "id": "港股創新藥指標 ▲ -0-942",
-        "date": "港股創新藥指標 ▲ 2026/11/16 CHMP 支持",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "1801.HK 信達生物｜2026/11/16 獲歐洲 EMA CHMP 正面意見，建議核准 PD-1 單抗 Zybrivo (sintilimab) 聯合化療一線治療無 EGFR/ALK 突變之非鱗狀非小細胞肺癌 (nsqNSCLC)。",
-        "ticker": "1801.HK 信達生物",
-        "summary": "基於 ORIENT-11 試驗中位總生存期 24.2 個月強勁數據，國產 PD-1 順利叩關歐盟。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "法說會定調前三季獲利",
-    "updatedAt": "法說會定調前三季獲利 16:30",
-    "items": [
-      {
-        "id": "法說會定調前三季獲利-0-714",
-        "date": "法說會定調前三季獲利 76.02 億元年增 113%（EPS 18.43 元已賺贏去年全年），券商報告將目標價調升至 1,520 元；週四買盤大舉湧入大漲 65 元收 1,365 元（盤中最高 1,395 元），資金避風港地位穩固。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，ET 樞紐三期數據讀出在即，2027 雙引擎格局確立。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "法說會定調前三季獲利-1-320",
-        "date": "法說會定調前三季獲利年增 113%（EPS 18.43 元已賺贏去年全年），券商目標價全面上調至 1,520 元；今日買盤強勢攻堅大漲 65 元收 1,365 元（盤中最高 1,395 元），成為台股震盪之際最強生技指標股。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，ET 樞紐三期數據讀出在即，2027 雙引擎格局確立。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "歐美生醫指標 ▲ 2",
-    "updatedAt": "歐美生醫指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "歐美生醫指標 ▲ 2-0-856",
-        "date": "歐美生醫指標 ▲ 2026/11/16 獲批利多",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "AZN AstraZeneca｜2026/11/16 旗下 Alexion 獲美國 FDA 正式核准首款雙結合奈米抗體 C5 抑制劑 KLYGEFA (gefurulimab-gaks) 用於治療成人全身型重症肌無力 (gMG)，採每週一次居家皮下自動注射。",
-        "ticker": "AZN AstraZeneca",
-        "summary": "突破傳統靜脈輸注限制，鞏固補體系統罕見神經疾病領導地位。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "歐美大藥廠指標 ▲ ",
-    "updatedAt": "歐美大藥廠指標 ▲  16:30",
-    "items": [
-      {
-        "id": "歐美大藥廠指標 ▲ -0-852",
-        "date": "歐美大藥廠指標 ▲ 2026/11/17 獲批利多",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NVS Novartis｜2026/11/17 美國 FDA 正式核准 Cosentyx (secukinumab) 150 mg 用於成人風濕性多肌痛症 (PMR)，成為全球首款獲批該適應症之抗 IL-17 生物製劑（在美第 11 項適應症）。",
-        "ticker": "NVS Novartis",
-        "summary": "為長期依賴類固醇之 50 歲以上患者提供精準抗發炎新解，延長重磅單抗生命週期。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "核心追蹤標的行情 減",
-    "updatedAt": "核心追蹤標的行情 減 16:30",
-    "items": [
-      {
-        "id": "核心追蹤標的行情 減-0-720",
-        "date": "核心追蹤標的行情 減重／新藥／CDMO",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "2026/11/25",
-        "ticker": "—",
-        "summary": "11/25 美股收盤：VKTX $31.38 (▲+6.45%)｜NVO $40.97 (▲+1.64%)｜CYTK $60.58 (▲+1.14%)｜SMMT $10.59 (▲+0.86%)｜ALNY $164.73 (▲+0.07%)｜MDGL $429.75 (▼-0.01%)｜REGN $981.87 (▼-0.53%)｜DHR $227.35 (▼-0.76%)｜MRK $140.29 (▼-0.90%)｜JNJ $273.94 (▼-0.91%)｜LLY $1,392.22 (▼-1.29%)｜TMO $685.52 (▼-1.45%)",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "昨日衝上 1,360",
-    "updatedAt": "昨日衝上 1,360 16:30",
-    "items": [
-      {
-        "id": "昨日衝上 1,360-0-246",
-        "date": "昨日衝上 1,360 元波段高點後，今日逢高獲利了結與高檔籌碼換手收 1,280 元；明日（11/11）即將召開法人說明會，市場聚焦 PV 美日續創高處方動能及 ET 蓄水池全球三期與藥證申請時程。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，明日法說會釋出新適應症指引。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "新藥臨床指標 ● 2",
-    "updatedAt": "新藥臨床指標 ● 2 16:30",
-    "items": [
-      {
-        "id": "新藥臨床指標 ● 2-0-630",
-        "date": "新藥臨床指標 ● 2026/11/16 數據讀出",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "IDYA / HELP IDEAYA / Helus｜2026/11/16 IDEAYA 於研發日公布 PRMT5 抑制劑 IDE892 一期劑量遞增數據；Helus Pharma 公布 HLP003 輔助治療重度憂鬱症三期 APPROACH 頂線結果。",
-        "ticker": "IDYA",
-        "summary": "合成致死腫瘤靶點與次世代神經精神療法同步迎來重要臨床檢驗。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "市值 $136.56",
-    "updatedAt": "市值 $136.56 16:30",
-    "items": [
-      {
-        "id": "市值 $136.56-0-862",
-        "date": "市值 $136.56B ● 2026/11/16 會議焦點",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "VRTX Vertex｜2026/11/16 出席瑞銀 (UBS) 全球生醫大會，重點說明 IgA 腎病 (IgAN) 商業化上市準備進度，以及 2027 年腎病、非鴉片止痛與先天性腎上腺增生症 (CAH) 密集催化劑行事曆。",
-        "ticker": "VRTX",
-        "summary": "囊性纖維化以外之腎臟病與疼痛管線進入商業化收割前夕。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "基因療法指標 ▲ 2",
-    "updatedAt": "基因療法指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "基因療法指標 ▲ 2-0-762",
-        "date": "基因療法指標 ▲ 2026/11/14 監管突破",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "RCKT Rocket Pharma｜2026/11/14 宣布針對 Danon 氏病之基因療法 RP-A501 樞紐試驗臨床終點與美國 FDA 達成正式共識 (FDA alignment on endpoints)，大幅降低三期臨床監管不確定性。",
-        "ticker": "RCKT Rocket Pharma",
-        "summary": "罕見遺傳性心肌病基因療法加速推進，驗證心臟基因治療法規可行性。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "印度生技指標 ▲ 2",
-    "updatedAt": "印度生技指標 ▲ 2 16:30",
-    "items": [
-      {
-        "id": "印度生技指標 ▲ 2-0-3",
-        "date": "印度生技指標 ▲ 2026/11/16 獲批利多",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "BIOCON Biocon Biologics｜2026/11/16 宣布旗下 Perjeta 生物相似藥 Pebrilzo (pertuzumab-qcay) 正式獲得美國 FDA 核准，擴大其美國 HER2 陽性乳癌腫瘤生物相似藥產品線至五款。",
-        "ticker": "BIOCON Biocon Biologics",
-        "summary": "加速高價單抗腫瘤療法在美國市場的生物相似藥替代進程。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "低檔獲買盤強勢支撐反",
-    "updatedAt": "低檔獲買盤強勢支撐反 16:30",
-    "items": [
-      {
-        "id": "低檔獲買盤強勢支撐反-0-20",
-        "date": "低檔獲買盤強勢支撐反彈收 76.50 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6785.TW 昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "今日隨大盤震盪收 1",
-    "updatedAt": "今日隨大盤震盪收 1 16:30",
-    "items": [
-      {
-        "id": "今日隨大盤震盪收 1-0-186",
-        "date": "今日隨大盤震盪收 1,270 元（盤中區間 1,255–1,325 元）；11/16–11/19 赴倫敦參加傑富瑞海外法說會，11/16 兆豐與國票證券同步給予 1,780 元及 2,090 元高目標價。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，倫敦機構法說會與 ET 全球藥證佈局推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "今日隨大盤獲利了結賣",
-    "updatedAt": "今日隨大盤獲利了結賣 16:30",
-    "items": [
-      {
-        "id": "今日隨大盤獲利了結賣-0-711",
-        "date": "今日隨大盤獲利了結賣壓回測收 1,295 元；但 11/16 兆豐證券與國票證券同步發布看多報告，目標價分別上看 1,780 元與 2,090 元（預估 EPS 25.93–27.17 元），團隊今日起赴倫敦參加傑富瑞海外法說會（11/16–11/19）。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，倫敦機構法說會與 ET 全球藥證佈局推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "今日買盤回流大漲逾 ",
-    "updatedAt": "今日買盤回流大漲逾  16:30",
-    "items": [
-      {
-        "id": "今日買盤回流大漲逾 -0-739",
-        "date": "今日買盤回流大漲逾 5% 重新站回 80 元大關；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6785.TW 昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "今日買盤全面爆發大漲",
-    "updatedAt": "今日買盤全面爆發大漲 16:30",
-    "items": [
-      {
-        "id": "今日買盤全面爆發大漲-0-837",
-        "date": "今日買盤全面爆發大漲逾 9% 衝上 1,360 元（盤中最高 1,390 元），成為台股唯一站上季線逆勢大漲的千金生技股王；10月營收翻倍、11/11即將召開法說會，市場聚焦PV與ET雙適應症放量與空單軋空行情。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，骨髓纖維化與 ET 三期推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "今日獲低接買盤支撐反",
-    "updatedAt": "今日獲低接買盤支撐反 16:30",
-    "items": [
-      {
-        "id": "今日獲低接買盤支撐反-0-765",
-        "date": "今日獲低接買盤支撐反彈收 76.50 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6785.TW 昱展新藥",
-        "ticker": "6785.TW",
-        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "今日下午 14:30",
-    "updatedAt": "今日下午 14:30 16:30",
-    "items": [
-      {
-        "id": "今日下午 14:30-0-927",
-        "date": "今日下午 14:30 召開第三季實體法說會，股價震盪換手收 1,300 元；前三季累計 EPS 達 18.43 元已賺贏去年全年，經營團隊釋出 Ropeg 在美日處方續創高與原發性血小板增多症 (ET) 蓄水池全球三期申請規劃。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6446.TW 藥華藥",
-        "ticker": "6446.TW",
-        "summary": "美日商業化放量創高，法說會定調 2027 年雙適應症爆發格局。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "中樞神經指標 ● 2",
-    "updatedAt": "中樞神經指標 ● 2 16:30",
-    "items": [
-      {
-        "id": "中樞神經指標 ● 2-0-686",
-        "date": "中樞神經指標 ● 2026/11/16 數據讀出",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "HELP Helus Pharma｜2026/11/16 公布氘代裸蓋菇素 (HLP003) 輔助治療重度憂鬱症 (MDD) 三期 APPROACH 試驗頂線數據，療效顯著達標但伴隨嚴重不良事件 (SAEs) 引發市場關注安全性。",
-        "ticker": "HELP Helus Pharma",
-        "summary": "次世代精神藥物臨床療效獲驗證，安全性管理將成審查核心。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
-    "date": "中國 NMPA 新版",
-    "updatedAt": "中國 NMPA 新版 16:30",
-    "items": [
-      {
-        "id": "中國 NMPA 新版-0-649",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於 70 元整固。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "中國 NMPA 新版-1-996",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於 70 元整固。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "中國 NMPA 新版-2-911",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "中國 NMPA 新版-3-952",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "中國 NMPA 新版-4-93",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "中國 NMPA 新版-5-658",
-        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "6847.TW 普瑞博",
-        "ticker": "6847.TW",
-        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
-        "analysis": "",
-        "links": []
-      }
-    ]
-  },
-  {
     "date": "TMO $701.4",
     "updatedAt": "TMO $701.4 16:30",
     "items": [
@@ -885,6 +236,655 @@
     ]
   },
   {
+    "date": "醫療通路指標 ● 2",
+    "updatedAt": "醫療通路指標 ● 2 16:30",
+    "items": [
+      {
+        "id": "醫療通路指標 ● 2-0-314",
+        "date": "醫療通路指標 ● 2026/11/15 研究發布",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "CVS CVS Health｜2026/11/15 發布最新藥物給付研究，指出 GLP-1 減重療法雖具顯著臨床效益，但高昂藥價已成為美國醫療保險與商業支付端面臨的重大負擔挑戰。",
+        "ticker": "CVS CVS Health",
+        "summary": "預示 2027 年美國 PBM 與醫保談判將針對 GLP-1 價格展開新一輪議價角力。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "醫材設備指標 ▲ 2",
+    "updatedAt": "醫材設備指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "醫材設備指標 ▲ 2-0-45",
+        "date": "醫材設備指標 ▲ 2026/11/14 研報看多",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "688212.SS 澳華內鏡｜2026/11/14 財報暨機構追蹤顯示 Q3 毛利率跳升至 67.19%（年增 9.69 個百分點），高階 AQ-400 加速入院；ERCP 手術機器人臨床試驗進入尾聲，預計 2027 Q3 取得 NMPA 註冊證。",
+        "ticker": "688212.SS 澳華內鏡",
+        "summary": "中國醫材招采復甦，國產高階軟鏡與微創手術機器人迎來商業化拐點。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "歐美生醫指標 ▲ 2",
+    "updatedAt": "歐美生醫指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "歐美生醫指標 ▲ 2-0-856",
+        "date": "歐美生醫指標 ▲ 2026/11/16 獲批利多",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "AZN AstraZeneca｜2026/11/16 旗下 Alexion 獲美國 FDA 正式核准首款雙結合奈米抗體 C5 抑制劑 KLYGEFA (gefurulimab-gaks) 用於治療成人全身型重症肌無力 (gMG)，採每週一次居家皮下自動注射。",
+        "ticker": "AZN AstraZeneca",
+        "summary": "突破傳統靜脈輸注限制，鞏固補體系統罕見神經疾病領導地位。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "歐美大藥廠指標 ▲ ",
+    "updatedAt": "歐美大藥廠指標 ▲  16:30",
+    "items": [
+      {
+        "id": "歐美大藥廠指標 ▲ -0-852",
+        "date": "歐美大藥廠指標 ▲ 2026/11/17 獲批利多",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "NVS Novartis｜2026/11/17 美國 FDA 正式核准 Cosentyx (secukinumab) 150 mg 用於成人風濕性多肌痛症 (PMR)，成為全球首款獲批該適應症之抗 IL-17 生物製劑（在美第 11 項適應症）。",
+        "ticker": "NVS Novartis",
+        "summary": "為長期依賴類固醇之 50 歲以上患者提供精準抗發炎新解，延長重磅單抗生命週期。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "新藥臨床指標 ● 2",
+    "updatedAt": "新藥臨床指標 ● 2 16:30",
+    "items": [
+      {
+        "id": "新藥臨床指標 ● 2-0-630",
+        "date": "新藥臨床指標 ● 2026/11/16 數據讀出",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "IDYA / HELP IDEAYA / Helus｜2026/11/16 IDEAYA 於研發日公布 PRMT5 抑制劑 IDE892 一期劑量遞增數據；Helus Pharma 公布 HLP003 輔助治療重度憂鬱症三期 APPROACH 頂線結果。",
+        "ticker": "IDYA",
+        "summary": "合成致死腫瘤靶點與次世代神經精神療法同步迎來重要臨床檢驗。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "買盤回流大漲逾 5%",
+    "updatedAt": "買盤回流大漲逾 5% 16:30",
+    "items": [
+      {
+        "id": "買盤回流大漲逾 5%-0-58",
+        "date": "買盤回流大漲逾 5% 重新站回 80 元大關；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
+        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "港股創新藥指標 ▲ ",
+    "updatedAt": "港股創新藥指標 ▲  16:30",
+    "items": [
+      {
+        "id": "港股創新藥指標 ▲ -0-942",
+        "date": "港股創新藥指標 ▲ 2026/11/16 CHMP 支持",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "1801.HK 信達生物｜2026/11/16 獲歐洲 EMA CHMP 正面意見，建議核准 PD-1 單抗 Zybrivo (sintilimab) 聯合化療一線治療無 EGFR/ALK 突變之非鱗狀非小細胞肺癌 (nsqNSCLC)。",
+        "ticker": "1801.HK 信達生物",
+        "summary": "基於 ORIENT-11 試驗中位總生存期 24.2 個月強勁數據，國產 PD-1 順利叩關歐盟。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "港股生醫指標 ▲ 2",
+    "updatedAt": "港股生醫指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "港股生醫指標 ▲ 2-0-423",
+        "date": "港股生醫指標 ▲ 2026/11/14 醫保落地",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "1801.HK / 2696.HK 信達生物 / 復宏漢霖｜2026/11/14 中國 2026 年版國家醫保目錄正式揭曉：信達生物 7 款產品納入；復宏漢霖漢斯狀與復妥寧納入，實現國內上市全數 8 款產品 100% 醫保覆蓋。",
+        "ticker": "1801.HK / 2696.HK 信達生物 / 復宏漢霖",
+        "summary": "大幅提升創新單抗與減重代謝新藥基層放量動能，緩解集採壓價壓力。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "港股生醫指標 ▲ 2-1-605",
+        "date": "港股生醫指標 ▲ 2026/11/14 醫保落地",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "1801.HK / 2696.HK 信達生物 / 復宏漢霖｜2026/11/14 中國 2026 年版國家醫保目錄正式揭曉：信達生物旗下信爾美、信美悅等 7 款產品納入；復宏漢霖漢斯狀與復妥寧納入，實現國內上市全數 8 款產品 100% 醫保覆蓋。",
+        "ticker": "1801.HK / 2696.HK 信達生物 / 復宏漢霖",
+        "summary": "大幅提升創新單抗與減重代謝新藥基層放量動能，緩解集採壓價壓力。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "細胞療法 CDMO ",
+    "updatedAt": "細胞療法 CDMO  16:30",
+    "items": [
+      {
+        "id": "細胞療法 CDMO -0-979",
+        "date": "細胞療法 CDMO ▲ 2026/11/17 產能擴張",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "AGC Biologics 日本 CDMO 指標｜2026/11/17 宣布日本橫濱全新細胞治療廠區迎來多項臨床前與臨床期細胞療法委託專案進駐，呼應日本再生醫療政策紅利。",
+        "ticker": "AGC Biologics 日本 CDMO 指標",
+        "summary": "亞太區細胞基因療法代工生態圈加速成形。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "現增 2.25 億元",
+    "updatedAt": "現增 2.25 億元 16:30",
+    "items": [
+      {
+        "id": "現增 2.25 億元-0-384",
+        "date": "現增 2.25 億元全數到位，注資雙層白血球減除過濾器量產與國際 CDMO 產能擴建；對齊中國 NMPA 於 11/1 正式生效之新版醫材 GMP，在地合規能力具備極高轉單優勢。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "現增 2.25 億元-1-601",
+        "date": "現增 2.25 億元全數到位，注資雙層白血球減除過濾器量產與國際 CDMO 產能擴建；對齊中國 NMPA 於 11/1 正式生效之新版醫材 GMP，在地合規能力具備極高轉單優勢。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "現增 2.25 億元-2-506",
+        "date": "現增 2.25 億元全數到位，注資雙層白血球減除過濾器量產與國際 CDMO 產能擴建；對齊中國 NMPA 於 11/1 正式生效之新版醫材 GMP，在地合規能力具備極高轉單優勢。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "現增資金充沛到位，加速全球取證與海外 OEM 產能擴建。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "基因療法指標 ▲ 2",
+    "updatedAt": "基因療法指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "基因療法指標 ▲ 2-0-762",
+        "date": "基因療法指標 ▲ 2026/11/14 監管突破",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "RCKT Rocket Pharma｜2026/11/14 宣布針對 Danon 氏病之基因療法 RP-A501 樞紐試驗臨床終點與美國 FDA 達成正式共識 (FDA alignment on endpoints)，大幅降低三期臨床監管不確定性。",
+        "ticker": "RCKT Rocket Pharma",
+        "summary": "罕見遺傳性心肌病基因療法加速推進，驗證心臟基因治療法規可行性。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "神經科學指標 ▲ 2",
+    "updatedAt": "神經科學指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "神經科學指標 ▲ 2-0-983",
+        "date": "神經科學指標 ▲ 2026/11/16 獲批利多",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "BTAI BioXcel｜2026/11/16 美國 FDA 正式核准舌下薄膜劑型 Igalmi (dexmedetomidine) 擴大用於成人思覺失調症及躁鬱症急性躁動之居家自主給藥，為首款獲批居家急性躁動療法。",
+        "ticker": "BTAI BioXcel",
+        "summary": "打破須於醫療院所監測給藥之限制，大幅擴張門診與居家市場滲透率。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "核心追蹤標的行情 減",
+    "updatedAt": "核心追蹤標的行情 減 16:30",
+    "items": [
+      {
+        "id": "核心追蹤標的行情 減-0-720",
+        "date": "核心追蹤標的行情 減重／新藥／CDMO",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "2026/11/25",
+        "ticker": "—",
+        "summary": "11/25 美股收盤：VKTX $31.38 (▲+6.45%)｜NVO $40.97 (▲+1.64%)｜CYTK $60.58 (▲+1.14%)｜SMMT $10.59 (▲+0.86%)｜ALNY $164.73 (▲+0.07%)｜MDGL $429.75 (▼-0.01%)｜REGN $981.87 (▼-0.53%)｜DHR $227.35 (▼-0.76%)｜MRK $140.29 (▼-0.90%)｜JNJ $273.94 (▼-0.91%)｜LLY $1,392.22 (▼-1.29%)｜TMO $685.52 (▼-1.45%)",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "昨日衝上 1,360",
+    "updatedAt": "昨日衝上 1,360 16:30",
+    "items": [
+      {
+        "id": "昨日衝上 1,360-0-246",
+        "date": "昨日衝上 1,360 元波段高點後，今日逢高獲利了結與高檔籌碼換手收 1,280 元；明日（11/11）即將召開法人說明會，市場聚焦 PV 美日續創高處方動能及 ET 蓄水池全球三期與藥證申請時程。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，明日法說會釋出新適應症指引。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "阿茲海默症指標 ▲ ",
+    "updatedAt": "阿茲海默症指標 ▲  16:30",
+    "items": [
+      {
+        "id": "阿茲海默症指標 ▲ -0-479",
+        "date": "阿茲海默症指標 ▲ 2026/11/17 數據報喜",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "BIIB / ESALY Biogen / Eisai｜2026/11/17 公布阿茲海默症新藥 lecanemab (Leqembi) 五年長期追蹤數據，證實早期患者認知功能持續改善且安全性穩定。",
+        "ticker": "BIIB / ESALY Biogen / Eisai",
+        "summary": "鞏固抗類澱粉蛋白單抗長期臨床獲益實證，支撐商業滲透率。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "法說會定調前三季獲利",
+    "updatedAt": "法說會定調前三季獲利 16:30",
+    "items": [
+      {
+        "id": "法說會定調前三季獲利-0-714",
+        "date": "法說會定調前三季獲利 76.02 億元年增 113%（EPS 18.43 元已賺贏去年全年），券商報告將目標價調升至 1,520 元；週四買盤大舉湧入大漲 65 元收 1,365 元（盤中最高 1,395 元），資金避風港地位穩固。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，ET 樞紐三期數據讀出在即，2027 雙引擎格局確立。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "法說會定調前三季獲利-1-320",
+        "date": "法說會定調前三季獲利年增 113%（EPS 18.43 元已賺贏去年全年），券商目標價全面上調至 1,520 元；今日買盤強勢攻堅大漲 65 元收 1,365 元（盤中最高 1,395 元），成為台股震盪之際最強生技指標股。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，ET 樞紐三期數據讀出在即，2027 雙引擎格局確立。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "低檔獲買盤強勢支撐反",
+    "updatedAt": "低檔獲買盤強勢支撐反 16:30",
+    "items": [
+      {
+        "id": "低檔獲買盤強勢支撐反-0-20",
+        "date": "低檔獲買盤強勢支撐反彈收 76.50 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
+        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "印度生技指標 ▲ 2",
+    "updatedAt": "印度生技指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "印度生技指標 ▲ 2-0-3",
+        "date": "印度生技指標 ▲ 2026/11/16 獲批利多",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "BIOCON Biocon Biologics｜2026/11/16 宣布旗下 Perjeta 生物相似藥 Pebrilzo (pertuzumab-qcay) 正式獲得美國 FDA 核准，擴大其美國 HER2 陽性乳癌腫瘤生物相似藥產品線至五款。",
+        "ticker": "BIOCON Biocon Biologics",
+        "summary": "加速高價單抗腫瘤療法在美國市場的生物相似藥替代進程。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "生技腫瘤指標 ▲ 2",
+    "updatedAt": "生技腫瘤指標 ▲ 2 16:30",
+    "items": [
+      {
+        "id": "生技腫瘤指標 ▲ 2-0-172",
+        "date": "生技腫瘤指標 ▲ 2026/11/17 歐盟獲批",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "RVMD Revolution｜2026/11/16–11/17 歐盟執委會 (EC) 正式核准旗下廣譜 RAS(ON) 抑制劑 RASONQUE (daraxonrasib) 單藥治療轉移性胰腺導管腺癌，無論是否檢出特定 RAS 突變皆適用。",
+        "ticker": "RVMD Revolution",
+        "summary": "繼美國上市首季大賣後成功打入歐洲市場，開啟跨大西洋胰臟癌精準治療時代。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "市值 $136.56",
+    "updatedAt": "市值 $136.56 16:30",
+    "items": [
+      {
+        "id": "市值 $136.56-0-862",
+        "date": "市值 $136.56B ● 2026/11/16 會議焦點",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "VRTX Vertex｜2026/11/16 出席瑞銀 (UBS) 全球生醫大會，重點說明 IgA 腎病 (IgAN) 商業化上市準備進度，以及 2027 年腎病、非鴉片止痛與先天性腎上腺增生症 (CAH) 密集催化劑行事曆。",
+        "ticker": "VRTX",
+        "summary": "囊性纖維化以外之腎臟病與疼痛管線進入商業化收割前夕。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "今日獲低接買盤支撐反",
+    "updatedAt": "今日獲低接買盤支撐反 16:30",
+    "items": [
+      {
+        "id": "今日獲低接買盤支撐反-0-765",
+        "date": "今日獲低接買盤支撐反彈收 76.50 元；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
+        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "今日隨大盤獲利了結賣",
+    "updatedAt": "今日隨大盤獲利了結賣 16:30",
+    "items": [
+      {
+        "id": "今日隨大盤獲利了結賣-0-711",
+        "date": "今日隨大盤獲利了結賣壓回測收 1,295 元；但 11/16 兆豐證券與國票證券同步發布看多報告，目標價分別上看 1,780 元與 2,090 元（預估 EPS 25.93–27.17 元），團隊今日起赴倫敦參加傑富瑞海外法說會（11/16–11/19）。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，倫敦機構法說會與 ET 全球藥證佈局推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "今日隨大盤震盪收 1",
+    "updatedAt": "今日隨大盤震盪收 1 16:30",
+    "items": [
+      {
+        "id": "今日隨大盤震盪收 1-0-186",
+        "date": "今日隨大盤震盪收 1,270 元（盤中區間 1,255–1,325 元）；11/16–11/19 赴倫敦參加傑富瑞海外法說會，11/16 兆豐與國票證券同步給予 1,780 元及 2,090 元高目標價。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，倫敦機構法說會與 ET 全球藥證佈局推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "今日買盤回流大漲逾 ",
+    "updatedAt": "今日買盤回流大漲逾  16:30",
+    "items": [
+      {
+        "id": "今日買盤回流大漲逾 -0-739",
+        "date": "今日買盤回流大漲逾 5% 重新站回 80 元大關；ALA-3000（三個月長效戒毒劑）FDA IND 持續審查中，合作方 Indivior 完成合併後加速三期臨床推進。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6785.TW 昱展新藥",
+        "ticker": "6785.TW",
+        "summary": "全球樞紐三期前置準備，專利壁壘與授權里程碑推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "今日買盤全面爆發大漲",
+    "updatedAt": "今日買盤全面爆發大漲 16:30",
+    "items": [
+      {
+        "id": "今日買盤全面爆發大漲-0-837",
+        "date": "今日買盤全面爆發大漲逾 9% 衝上 1,360 元（盤中最高 1,390 元），成為台股唯一站上季線逆勢大漲的千金生技股王；10月營收翻倍、11/11即將召開法說會，市場聚焦PV與ET雙適應症放量與空單軋空行情。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，骨髓纖維化與 ET 三期推進中。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "今日下午 14:30",
+    "updatedAt": "今日下午 14:30 16:30",
+    "items": [
+      {
+        "id": "今日下午 14:30-0-927",
+        "date": "今日下午 14:30 召開第三季實體法說會，股價震盪換手收 1,300 元；前三季累計 EPS 達 18.43 元已賺贏去年全年，經營團隊釋出 Ropeg 在美日處方續創高與原發性血小板增多症 (ET) 蓄水池全球三期申請規劃。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6446.TW 藥華藥",
+        "ticker": "6446.TW",
+        "summary": "美日商業化放量創高，法說會定調 2027 年雙適應症爆發格局。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "中樞神經指標 ● 2",
+    "updatedAt": "中樞神經指標 ● 2 16:30",
+    "items": [
+      {
+        "id": "中樞神經指標 ● 2-0-686",
+        "date": "中樞神經指標 ● 2026/11/16 數據讀出",
+        "industry": "生醫產業",
+        "bioType": "藥監機關",
+        "country": "GL",
+        "importance": 4,
+        "title": "HELP Helus Pharma｜2026/11/16 公布氘代裸蓋菇素 (HLP003) 輔助治療重度憂鬱症 (MDD) 三期 APPROACH 試驗頂線數據，療效顯著達標但伴隨嚴重不良事件 (SAEs) 引發市場關注安全性。",
+        "ticker": "HELP Helus Pharma",
+        "summary": "次世代精神藥物臨床療效獲驗證，安全性管理將成審查核心。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
+    "date": "中國 NMPA 新版",
+    "updatedAt": "中國 NMPA 新版 16:30",
+    "items": [
+      {
+        "id": "中國 NMPA 新版-0-649",
+        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於 70 元整固。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "中國 NMPA 新版-1-996",
+        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於 70 元整固。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "中國 NMPA 新版-2-911",
+        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "中國 NMPA 新版-3-952",
+        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "中國 NMPA 新版-4-93",
+        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
+        "analysis": "",
+        "links": []
+      },
+      {
+        "id": "中國 NMPA 新版-5-658",
+        "date": "中國 NMPA 新版《醫療器械生產質量管理規範》(GMP) 於 2026/11/01 正式生效；公司雙層白血球減除過濾器取證與在地合規進程持續推進，股價於區間整理。",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "GL",
+        "importance": 4,
+        "title": "6847.TW 普瑞博",
+        "ticker": "6847.TW",
+        "summary": "雙層過濾器出貨中，海外 OEM 與中國在地化認證同步深化。",
+        "analysis": "",
+        "links": []
+      }
+    ]
+  },
+  {
     "date": "9926.HK ▼ ",
     "updatedAt": "9926.HK ▼  16:30",
     "items": [
@@ -902,6 +902,30 @@
         "links": []
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "items": [
+      {
+        "id": "gd-1kPwx8csLmCC1vWYlbfHcB9F9j7oOFeFU-0",
+        "date": "2026-12-16",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "2027 Semiconductor Outlook",
+        "ticker": "—",
+        "summary": "🔺 摩根大通預估2027年全球半導體產業將年增37%，資本設備WFE支出將達 [[+2250億美元]]，基本面依舊強健。",
+        "analysis": "報告指出AI基礎設施需求具備多-year能見度，且類比晶片與記憶體庫存健康，2028年AI資本支出雖增速放緩但絕對金額續增，下檔風險有限。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1kPwx8csLmCC1vWYlbfHcB9F9j7oOFeFU/view?usp=drivesdk"
+          }
+        ]
+      }
+    ],
+    "briefs": []
   },
   {
     "date": "2026-12-15",
@@ -12142,663 +12166,6 @@
           {
             "label": "PharmExec",
             "url": "https://www.google.com/url?q=https://www.pharmexec.com/view/fda-approves-cogent-biosciences-ekitna-advanced-gist-doubling-progression-free-survival&amp;source=gmail&amp;ust=1795648972912000&amp;sa=E"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "updatedAt": "2026-11-24 16:30",
-    "items": [
-      {
-        "id": "2026-11-24-0-801",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 5,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "藥華藥核心新藥Ropeg全球銷售持續成長，2026年10月營收年增逾一倍，第三季每股稅後純益（EPS）達7.08元，續創單季新高。隨原發性血小板過多症（ET）新適應症進入美、日等市場，公司成長動能從既有的真性紅血球增多症（PV）擴展至兩大治療市場。",
-        "analysis": "藥華藥受惠於Ropeg在PV市場銷售穩健，以及7月於美國上市的Ropeg注射筆帶動當地業績成長。ET適應症已在美國、日本等市場上市，預期相關銷售將自11月逐步放量。雖然營收高度仰賴單一產品，但雙適應症的拓展有助於分散風險並擴大市場份額。",
-        "links": [
-          {
-            "label": "理財周刊",
-            "url": "https://www.moneyweekly.com.tw/Article/Detail/127116"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-1-660",
-        "date": "2026/11/24–25",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Sanofi / Insmed SNY /",
-        "ticker": "SNY / INSM",
-        "summary": "Sanofi 宣布以每股 $175 全現金（總值約 410 億美元、溢價 46%）收購 Insmed，創 2026 年最大製藥併購，取得商轉呼吸藥物 Brinsupri、Arikayce 與三期新藥 TPIP，預計 2027 H1 交割。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "[Sanofi 官網]",
-            "url": "https://www.google.com/url?q=https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002&amp;source=gmail&amp;ust=1795737503670000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-2-504",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "漢康-KY創",
-        "ticker": "7827.TW",
-        "summary": "宣布次世代免疫療法 HCB101-GC-301 針對晚期胃癌及胃食道交界處癌之全球 Phase 2b/3 註冊性試驗獲兩項機構倫理審查核准，配合董事長增持，今早盤攻上漲停。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "[漢康公告]",
-            "url": "https://www.google.com/url?q=https://www.hanchorbio.com/news/hanchorbio-advances-hcb101-toward-its-first-global-registrational-trial/&amp;source=gmail&amp;ust=1795686788552000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-3-699",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "衛采 Eisai",
-        "ticker": "4523.T",
-        "summary": "宣布啟動日本醫療研究開發機構（AMED）入選計畫，評估結合個人健康紀錄（PHR）之居家照護與遠距監測支援系統，推動失智與長照數位醫療落地。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "[Eisai 官網]",
-            "url": "https://www.google.com/url?q=https://www.eisai.com/index.html&amp;source=gmail&amp;ust=1795686788552000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-4-2",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Eli Lilly",
-        "ticker": "LLY",
-        "summary": "宣布以最高 7.25 億美元現金收購英國生技公司 LoQus23 Therapeutics，取得口服 MSH3 抑制劑 LQT-23，靶向亨廷頓舞蹈症三核苷酸重複擴增機制，為今年第 15 宗併購。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "[GlobeNewswire]",
-            "url": "https://www.google.com/url?q=https://www.globenewswire.com/news-release/2026/11/23/3408071/0/en/loqus23-therapeutics-acquired-by-lilly-to-accelerate-development-of-novel-small-molecule-therapy-for-huntington-s-disease.html&amp;source=gmail&amp;ust=1795686788552000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-5-853",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Arcus Biosciences",
-        "ticker": "RCUS",
-        "summary": "依獨立數據監測委員會（IDMC）建議，終止 CD73 抑制劑 quemliclustat 聯合化療一線治療轉移性胰腺癌（PDAC）的 Phase 3 PRISM-1 試驗，因期中分析未達 OS 療效邊界。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "[TargetedOnc]",
-            "url": "https://www.google.com/url?q=https://www.targetedonc.com/view/arcus-ends-quemliclustat-phase-3-trial-in-metastatic-pancreatic-cancer&amp;source=gmail&amp;ust=1795686788552000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-6-145",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "核心追蹤標的行情 VRTX / REGN / ALNY /",
-        "ticker": "VRTX / REGN / ALNY / TMO",
-        "summary": "隨美股生技板塊強彈（11/24 收盤至 11/25 盤前），大型生技與基因醫療／CDMO 領袖集體走高，顯示資金回流防禦與創新成長資產。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-24-7-611",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Cogent Biosciences (COGT) Ekitna (bezuclastinib) + sunitinib $32.82 ▲ +16.76% (11/25 盤前)",
-        "ticker": "COGT",
-        "summary": "核准用於曾接受 imatinib 治療之晚期胃腸道基質瘤（GIST）。PEAK 三期試驗顯示合併療法中位 PFS 達 16.5 個月（對照組 9.2 個月，HR 0.50, p&lt;0.0001），ORR 46% vs 26%。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "[FDA 官網]",
-            "url": "https://www.google.com/url?q=https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors&amp;source=gmail&amp;ust=1795686788552000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-8-406",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Sanofi (SNY) / Insmed",
-        "ticker": "SNY / INSM",
-        "summary": "賽諾菲正式宣布以 410 億美元全現金收購 Insmed，鎖定其呼吸與罕病商業化管線以因應 Dupixent 專利懸崖。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Sanofi 新聞稿",
-            "url": "https://www.google.com/url?q=https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-9-241",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Cogent Biosciences",
-        "ticker": "COGT",
-        "summary": "旗下選擇性 KIT 抑制劑 Ekitna (bezuclastinib) 聯用 sunitinib 獲 FDA 核准治療晚期 GIST（三期 PEAK mPFS 16.5 vs 9.2 個月），正式啟動商業上市。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PharmExec",
-            "url": "https://www.google.com/url?q=https://www.pharmexec.com/view/fda-approves-cogent-biosciences-ekitna-advanced-gist-doubling-progression-free-survival&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-10-187",
-        "date": "2026/11/24 盤中",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Vertex",
-        "ticker": "VRTX",
-        "summary": "續漲 $18.40 逼近 52 週高點，市值達 $141.21B，市場樂觀迎接 11/30 povetacicept IgAN 藥證審查。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "MarketBeat",
-            "url": "https://www.google.com/url?q=https://www.marketbeat.com/instant-alerts/list-biotech-stocks-to-keep-an-eye-on-november-24th-2026-11-24/&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-11-687",
-        "date": "2026/11/24 盤中",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Thermo Fisher",
-        "ticker": "TMO",
-        "summary": "隨生命科學工具板塊反彈，盤中走高 $18.89 至 $688.43。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Dhan",
-            "url": "https://www.google.com/url?q=https://dhan.co/us-stocks/TMO-thermo-fisher-scientific-inc-share-price/&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-12-764",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Kymera Therapeutics",
-        "ticker": "KYMR",
-        "summary": "在 STAT6 降解劑二期試驗達標後，宣布啟動高達 17.5 億美元歷史級現金增資。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Endpoints News",
-            "url": "https://www.google.com/url?q=https://endpoints.news/kymeras-historica-1-75b-offering-diamedicas-fetal-growth-restriction-data/&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-13-200",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "加科思 Jacobio (1167.HK) / AstraZeneca",
-        "ticker": "1167.HK / AZN",
-        "summary": "宣布與阿斯特捷利康合作之泛 KRAS 抑制劑 JAB-23E73 聯用 cetuximab 在美國完成大腸直腸癌 Phase 1/2a 首例病患給藥。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "OncoDaily",
-            "url": "https://www.google.com/url?q=https://oncodaily.com/gastrointestinal-oncology/pan-kras-cetuximab-640027&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-14-656",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Cytokinetics",
-        "ticker": "CYTK",
-        "summary": "預告 12/1 與 12/8 出席 Piper Sandler 及 Nasdaq 倫敦投資人會議。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "GlobeNewswire",
-            "url": "https://www.google.com/url?q=https://www.globenewswire.com/news-release/2026/11/24/3409856/35409/en/cytokinetics-to-participate-in-december-investor-conferences.html&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-15-830",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "MAIA Biotechnology",
-        "ticker": "MAIA",
-        "summary": "端粒標靶療法 ateganosine 於西班牙啟動樞紐三期 THIO-104 三線肺癌病患給藥。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "GlobeNewswire",
-            "url": "https://www.google.com/url?q=https://www.globenewswire.com/news-release/2026/11/24/3409277/0/en/maia-biotechnology-begins-dosing-patients-in-spain-for-pivotal-phase-3-thio-104-clinical-trial-in-non-small-cell-lung-cancer.html&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-16-797",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜Ekitna (bezuclastinib)（Cogent）",
-        "ticker": "COGT",
-        "summary": "透過即時腫瘤審查（RTOR）核准聯用 sunitinib 治療 imatinib 經治晚期 GIST（風險降低 50%）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PharmExec",
-            "url": "https://www.google.com/url?q=https://www.pharmexec.com/view/fda-approves-cogent-biosciences-ekitna-advanced-gist-doubling-progression-free-survival&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-17-216",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜IMiDs REMS 放寬 / 加速核准仿單標示",
-        "ticker": "FDA",
-        "summary": "放寬 lenalidomide 等 IMiDs 類藥物 REMS 限制（納入居家驗孕）（）；另計畫於病患端仿單明確標示加速核准狀態（）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Targeted Oncology",
-            "url": "https://www.google.com/url?q=https://www.targetedonc.com/view/miracle-trial-reports-32-blinded-remission-in-post-venetoclax-aml&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-18-932",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "NMPA｜華為動態血糖儀「維感 G1」（國械注準20263072228）",
-        "ticker": "NMPA",
-        "summary": "獲 NMPA 三類醫療器械註冊證，正式切入醫療級連續血糖監測（CGM）市場。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "SmartHey",
-            "url": "https://www.google.com/url?q=https://www.smarthey.com/detail/528203701812.html&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-19-815",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "PMDA｜安全性情報 No. 434 & RS 戰略諮詢 FAQ",
-        "ticker": "PMDA",
-        "summary": "發布最新藥品與醫材安全性情報第 434 期及 RS 戰略諮詢手續費減免 FAQ。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "PMDA 新着情報",
-            "url": "https://www.google.com/url?q=https://www.pmda.go.jp/0017.html&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-20-435",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "TFDA｜人類胞外體製劑臨床試驗申請指引",
-        "ticker": "TFDA",
-        "summary": "轉知各醫院 IRB 公告「人類胞外體製劑臨床試驗申請指引」，規範外泌體新藥臨床送件標準。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "亞東醫院 IRB",
-            "url": "https://www.google.com/url?q=https://www.femh-irb.org/&amp;source=gmail&amp;ust=1795648972911000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-21-377",
-        "date": "2026/11/24 收盤",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "11/24 止跌強彈 +40 元收 1,160 元（開盤 1,195、高點 1,215）；法人單日賣超 1,221 張。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "玩股網",
-            "url": "https://www.google.com/url?q=https://www.wantgoo.com/stock/6446/technical-chart&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-22-609",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "漢康-KY創 (7827.TW) / 康霈*",
-        "ticker": "6919.TW",
-        "summary": "11/24 台股生技法人買超前三大：漢康-KY創 +853 張、康霈* +536 張、神隆 () +312 張。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "1789.TW",
-            "url": "https://www.google.com/url?q=http://1789.TW&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-23-246",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "CanBas",
-        "ticker": "4575.T",
-        "summary": "日本生技廠 CanBas 宣布胰臟癌候選藥 CBP501 三期臨床已取得法國等 5 個歐洲國家啟動核准，另有 3 國審理中。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TokyoBrief",
-            "url": "https://www.google.com/url?q=https://tokyobrief.com/articles/canbas-pancreatic-cancer-trial-five-european-approvals&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-24-353",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "Valneva",
-        "ticker": "VALN",
-        "summary": "發布 2026 前九月財報與屈公病疫苗 IXCHIQ 五年持久保護力正面數據，另 Lyme 疫苗 LB6V 預計 2027 年迎監管決策。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "GlobeNewswire",
-            "url": "https://www.google.com/url?q=https://www.globenewswire.com/news-release/2026/11/24/3409000/0/en/valneva-reports-nine-month-2026-financial-results-and-provides-corporate-updates.html&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-25-666",
-        "date": "2026/11/24 公告",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "CSL Limited",
-        "ticker": "CSL.AX",
-        "summary": "申報於 11/23 續買回 52,207 股（金額 AUD $1,037.7 萬），持續執行 11.5 億澳幣庫藏股計畫。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Kalkine Media",
-            "url": "https://www.google.com/url?q=https://kalkine.com.au/news/announcements/csl-limited-buys-back-52207-shares-on-23-november-2026-under-115-billion-program&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-27-423",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "FDA｜多發性骨髓瘤雙新藥審查",
-        "ticker": "FDA",
-        "summary": "FDA 正同步審查兩款鎖定復發／難治性多發性骨髓瘤患者之新療法。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Life 生活網",
-            "url": "https://www.google.com/url?q=https://life.tw/article/%25E5%25A4%259A%25E7%2599%25BC%25E6%2580%25A7%25E9%25AA%25A8%25E9%25AB%2593%25E7%2598%25A4%25E8%25BF%258E%25E6%2596%25B0%25E7%2599%2582%25E6%25B3%2595-fda%25E5%25AF%25A9%25E6%259F%25A5%25E5%2585%25A9%25E6%25AC%25BE%25E6%2596%25B0%25E8%2597%25A5%25E9%258E%2596%25E5%25AE%259A%25E5%25BE%25A9%25E7%2599%25BC%25E9%259B%25A3%25E6%25B2%25BB%25E6%2582%25A3%25E8%2580%2585-3232173&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-28-89",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "TFDA｜關鍵藥品國產布局 & 藥醫廣告系統",
-        "ticker": "TFDA",
-        "summary": "國發會揭露關鍵藥品國產布局，目標 2029 年開發 50 項、10 項國產上市（）；TFDA 同日公告 116 年度藥品及醫材廣告管理系統擴充計畫（）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "環球生技月刊",
-            "url": "https://www.google.com/url?q=https://news.gbimonthly.com/tw/invest/show.php?num%3D91609%26range%3Dnews&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-29-632",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜無新藥證增量公告",
-        "ticker": "EMA",
-        "summary": "近 12 小時歐中日藥監無新增藥證核准（CanBas CBP501 三期獲 5 國國家審查通過）。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-24-30-123",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "台灣「關鍵藥品國產化」目標 2029 年上市 10 項，FDA 手術機器人指引收件截稿",
-        "ticker": "—",
-        "summary": "國發會今日明確訂出 2029 年完成 50 項關鍵藥品開發與 10 項國產上市目標，強化藥物供應韌性；國際端 FDA 針對手術機器人（RASD）上市前網安與遠端遙控審查指引今日截止收件，預告智慧醫材合規門檻升級（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "環球生技月刊",
-            "url": "https://www.google.com/url?q=https://news.gbimonthly.com/tw/invest/show.php?num%3D91609%26range%3Dnews&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-31-341",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "VRTX 單日大漲近 5% 卡位下週 PDUFA，藥華藥止跌回穩收復 1,160 元",
-        "ticker": "6446.TW",
-        "summary": "美股 Vertex 在 11/30 povetacicept 審查前夕強漲 4.82%，展現市場對腎臟病第五大商業支柱的信心；台股藥華藥亦於今日反彈 3.57% 收 1,160 元，顯示短線急殺後買盤逐步承接（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Kalkine Media",
-            "url": "https://www.google.com/url?q=https://kalkinemedia.com/us/stocks/healthcare/is-vertex-pharmaceuticals-nasdaqvrtx-ready-for-its-next-growth-chapter&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-32-939",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "日本新創胰臟癌三期推進歐洲、單劑疫苗證實五年免疫持久力",
-        "ticker": "—",
-        "summary": "CanBas CBP501 突破歐洲多國審查啟動胰臟癌三期臨床，Valneva IXCHIQ 亦驗證單劑疫苗長達五年的血清保護力，顯示利基型腫瘤與長效傳染病預防正持續擴大全球臨床版圖（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "TokyoBrief",
-            "url": "https://www.google.com/url?q=https://tokyobrief.com/articles/canbas-pancreatic-cancer-trial-five-european-approvals&amp;source=gmail&amp;ust=1795600779604000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-33-822",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "EMA｜無新增藥證增量",
-        "ticker": "EMA",
-        "summary": "近 12 小時歐台日藥監無新增核准（台灣 TFDA 今日召開公協會藥品韌性會議）。",
-        "analysis": "",
-        "links": []
-      },
-      {
-        "id": "2026-11-24-34-234",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "美國國會發布美中生技競爭最終報告、跨國授權合規風險升溫",
-        "ticker": "—",
-        "summary": "美國眾議院委員會於 11/23 發布美中生技競賽最終報告，示警中國授權交易熱度與國安審查交織（｜）；同時 FDA 單日高效核准四項新藥／新適應症，展現審查中心作業並未因局長懸缺而停擺。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Endpoints News",
-            "url": "https://www.google.com/url?q=https://endpoints.news/house-committee-issues-final-report-on-us-china-biotech-race/&amp;source=gmail&amp;ust=1795561696228000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-35-571",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "Roche 一週連奪兩張乳癌口服 SERD 藥證、禮來再買神經新創",
-        "ticker": "LLY",
-        "summary": "Roche 在一週內（11/16 與 11/23）將 Wilserdly 從晚期推向早期 ER+/HER2- 輔助治療，商業天花板倍增；禮來斥資最高 7.25 億美元收購 LoQus23 布局亨丁頓舞蹈症，顯示現金充沛的減重龍頭正積極多角化投資（｜）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Genentech",
-            "url": "https://www.google.com/url?q=https://www.gene.com/media/news-features/fda-approves-the-first-new-endocrine-therapy-for-early-stage-er-positive-her2-negative-breast-cancer-in-over-20-years&amp;source=gmail&amp;ust=1795561696228000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-36-762",
-        "date": "2026/11/24",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "AI 藥物開發年度授權突破 460 億美元、STAT6 降解劑與核醫影像加速",
-        "ticker": "—",
-        "summary": "2026 年 AI 製藥授權總額已達 460 億美元（78% 前二十大藥廠參與）且臨床成功率高於傳統基準（）；技術端 Kymera STAT6 降解劑突破異位性皮膚炎中期試驗，Cu-64 PSMA 影像劑亦獲快速審查，標靶蛋白降解與精準核醫雙線並進（）。",
-        "analysis": "",
-        "links": [
-          {
-            "label": "Emergent",
-            "url": "https://www.google.com/url?q=https://emergent.sh/news/ai-drug-developers-hit-46b-deals-trial&amp;source=gmail&amp;ust=1795561696228000&amp;sa=E"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-24-37-877",
-        "date": "2026/11/24 預告",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 4,
-        "title": "TFDA｜藥品政策與韌性整備會議",
-        "ticker": "TFDA",
-        "summary": "食藥署訂於 11/24（週二）於國家生技研究園區召開公協會溝通會議，配合國家藥物韌性整備計畫推進。｜",
-        "analysis": "",
-        "links": [
-          {
-            "label": "CAPA",
-            "url": "https://www.google.com/url?q=http://capa.org.tw/pages/?Ipg%3D1009%26showPg%3D2378&amp;source=gmail&amp;ust=1795426528689000&amp;sa=E"
           }
         ]
       }
