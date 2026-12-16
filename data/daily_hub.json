@@ -907,6 +907,24 @@
     "date": "2026-12-16",
     "items": [
       {
+        "id": "gd-1fDVltR1odUoFjEkRkVk6ALd19iAz4j6v-0",
+        "date": "2026-12-16",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "華城",
+        "ticker": "1519.TW",
+        "summary": "🔺 美國資料中心蓬勃發展使變壓器需求延伸至自備電廠，訂單已達2030年，惟受限美國內陸陸運量能，部分交貨與營收認列出現遞延，1H27前仍受 [[+運輸瓶頸]] 影響。",
+        "analysis": "凱基維持華城增加持股評等，但因產能爬坡需時且總經逆風影響評價，將12個月目標價下修至620元，預估2026至2028年EPS分別為17.22元、20.59元與23.85元。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1fDVltR1odUoFjEkRkVk6ALd19iAz4j6v/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1zB9wbwB-ihh9vZdnU6GXQJYbtNUGllOD-0",
         "date": "2026-12-16",
         "industry": "科技硬體、AI 與衛星",
