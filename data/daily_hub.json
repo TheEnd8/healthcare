@@ -907,6 +907,42 @@
     "date": "2026-12-16",
     "items": [
       {
+        "id": "gd-1SeDWHHxjgNpL8woO1nJIiOiWleHVAqJV-0",
+        "date": "2026-12-16",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 4,
+        "title": "浩鼎",
+        "ticker": "4174.TW",
+        "summary": "🔺 浩鼎與諾華簽署 Obrion 平台授權協議，取得 [[+3000萬美元]] 簽約金，潛在交易總額逾 20 億美元，並透過雙軌價值策略推動自有產品與平台授權。",
+        "analysis": "諾華授權確立 Obrion 平台的次世代 ADC 技術價值，有助帶動後續授權洽談並轉型為具持續性授權收入的平台公司。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1SeDWHHxjgNpL8woO1nJIiOiWleHVAqJV/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-169mnxic7qLx1-eJSQDPDwmemwTcozpm8-0",
+        "date": "2026-12-16",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Mirion Technologies",
+        "ticker": "MIR.US",
+        "summary": "摩根大通參訪Paragon德州廠，印證核能設備商機。Paragon涵蓋北美100%核反應爐，憑藉商業級鑑定建立強大護城河，~80%營收為規格指定與重複訂單，且訂單轉換速度快，約75%積壓訂單將於五個季度內轉化，展現[[+強勁需求]]。",
+        "analysis": "核能產業重返超級週期，Paragon在設備鑑定與微型模組化反應爐(SMR)布局領先，雖短期SMR建置可能稀釋毛利率，但長期成長動能明確，維持加碼評等與21美元目標價。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/169mnxic7qLx1-eJSQDPDwmemwTcozpm8/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1nCwqks2TAVxIVGXu_GjPLAbneHtddxgs-0",
         "date": "2026-12-16",
         "industry": "科技硬體、AI 與衛星",
