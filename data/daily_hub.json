@@ -907,6 +907,24 @@
     "date": "2026-12-16",
     "items": [
       {
+        "id": "gd-1mU7eTqNlBelUHXX1S52bCawzaomwhzvU-0",
+        "date": "2026-12-16",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "太空資料中心是 Neoclouds 的惡夢還是一場夢?",
+        "ticker": "—",
+        "summary": "Nvidia與[[+SpaceX]]發表太空運算平台Kyber Galaxy，雖可繞開地面審查並降低部署成本，但面臨散熱與頻寬等技術考驗。",
+        "analysis": "太空資料中心具備擺脫地面建置限制的潛力，預期SpaceX最快將於4Q27發射AI衛星，帶動相關台廠供應鏈商機。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1mU7eTqNlBelUHXX1S52bCawzaomwhzvU/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1DulrIxzW_ykRXiMWQjfD1XXpabfRnhJc-0",
         "date": "2026-12-16",
         "industry": "消費、零售與傳產",
