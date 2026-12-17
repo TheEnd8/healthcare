@@ -907,6 +907,42 @@
     "date": "2026-12-17",
     "items": [
       {
+        "id": "gd-1kUeFqgbTu-pK74hPI3AG0lQzd_ADa6Hz-0",
+        "date": "2026-12-17",
+        "industry": "生醫產業",
+        "bioType": "重大政策",
+        "country": "US",
+        "importance": 5,
+        "title": "US Large Cap BioPharma 2027 Outlook",
+        "ticker": "—",
+        "summary": "🔺 大型生醫股2026年受惠資金轉移與強勁基本面，股價顯著跑贏大盤【+30%】，預期2027年動能將延續 [[+基本面強勁]]。",
+        "analysis": "摩根大通發布美國大型生醫股2027年展望，看好主要藥廠管線催化劑及企業併購（M&A）動能，維持產業正向看法，首選標的為禮來（LLY）與百健（BIIB）。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1kUeFqgbTu-pK74hPI3AG0lQzd_ADa6Hz/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1q0FS1FJiEb62CHHjYTpEbkxBHNlGDqzy-0",
+        "date": "2026-12-17",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "Jabil Inc",
+        "ticker": "JBL",
+        "summary": "🔺 Jabil第一季表現強勁，營收、營業利益與[[+每股盈餘]]皆超越預期，EPS達4.96美元，年增表現亮眼，主要受惠於營收驅動的營運槓桿效益。",
+        "analysis": "捷普（Jabil）第一季財報表現優異，且第二季與全年財測大幅上調，顯示智慧基礎設施需求強勁，營運成長動能延續。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1q0FS1FJiEb62CHHjYTpEbkxBHNlGDqzy/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1uCfinxf9rxT6hil-ZQq0sEDst_nCUV_q-0",
         "date": "2026-12-17",
         "industry": "科技硬體、AI 與衛星",
