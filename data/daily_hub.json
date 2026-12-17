@@ -907,6 +907,24 @@
     "date": "2026-12-17",
     "items": [
       {
+        "id": "gd-11obPbxvznbn7bCJ-HnapN1peB5QmVFDZ-0",
+        "date": "2026-12-17",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台灣央行調升重貼現率 12.5 基點至 2.125%",
+        "ticker": "—",
+        "summary": "🔺 台灣央行4Q26理監會一致決議升息[[+12.5基點]]至2.125%，創2008年來新高，上修CPI年增率至2.07%，有助提升銀行淨利差。",
+        "analysis": "央行重啟升息循環有利銀行淨利息收入與壽險避險成本降低，但租賃業面臨資金成本上揚壓力，投資順序維持銀行、壽險、證券、租賃。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/11obPbxvznbn7bCJ-HnapN1peB5QmVFDZ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1lPvAs1ubMegKFxesYNvqjdqaQs0dkK6G-0",
         "date": "2026-12-17",
         "industry": "總體經濟與美台股",
