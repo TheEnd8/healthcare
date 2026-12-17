@@ -907,6 +907,24 @@
     "date": "2026-12-17",
     "items": [
       {
+        "id": "gd-1wRwPXYncnhjEz-aXr134mkGvxf6g17Xd-0",
+        "date": "2026-12-17",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "J.P. Morgan U.S. Equity Year Ahead 2027",
+        "ticker": "—",
+        "summary": "JPM預期2027年美股將延續溫和成長，S&P 500指數目標價訂於 [[+7,700點]]，預估EPS年增率約13%，看好AI基礎設施、生技製藥及能源等具備實質基本面支撐的領域。",
+        "analysis": "報告指出2026年下半年的估值修正創造了良好的進場點。儘管面臨高利率與政策不確定性，但AI超級週期與企業盈餘韌性將是2027年推動市場的核心動能。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1wRwPXYncnhjEz-aXr134mkGvxf6g17Xd/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1eQmJA508_HSyth27RpCdkX_2R_ki-e2s-0",
         "date": "2026-12-17",
         "industry": "消費、零售與傳產",
