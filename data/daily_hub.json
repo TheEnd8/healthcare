@@ -905,8 +905,339 @@
   },
   {
     "date": "2026-12-18",
-    "items": [],
+    "items": [
+      {
+        "id": "tg-biopharm_T_110464-7",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Merck & Company",
+        "ticker": "MRK",
+        "summary": "🔺 V940-011 膀胱癌二期試驗[[+正式啟動收案]]。",
+        "analysis": "持續擴大個體化腫瘤疫苗的適應症版圖，增添未來成長動能。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-6",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Annovis Bio",
+        "ticker": "ANVS",
+        "summary": "🔺 Buntanetap 三期回顧性數據顯示[[+延緩巴金森惡化]]。",
+        "analysis": "具備潛在疾病修飾效果，但仍需前瞻性試驗進一步確認。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-5",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Century Therapeutics",
+        "ticker": "IPSC",
+        "summary": "🔺 CNTY-813 遞交 IND 申請，[[+正式進軍臨床]]。",
+        "analysis": "細胞療法應用於第 1 型糖尿病，預計 2027 下半年公布初期臨床數據。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-4",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Upstream Bio",
+        "ticker": "UPB",
+        "summary": "🔺 Verekitug 二期顯著減少鼻息肉評分，[[+療效數據優異]]。",
+        "analysis": "臨床數據表現強勁，2027 年第一季將正式展開三期關鍵試驗。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-3",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Opus Genetics",
+        "ticker": "IRD",
+        "summary": "🔺 OPGx-LCA5 三期試驗完成首位患者給藥，[[+順利推進三期]]。",
+        "analysis": "罕見眼科基因療法持續推進，預計 2027 年底公布頂線結果。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-2",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Atossa Therapeutics",
+        "ticker": "ATOS",
+        "summary": "🔺 (Z)-endoxifen 24 個月數據顯示乳房密度持續下降，[[+乳癌預防潛力]]。",
+        "analysis": "長期耐受性與治療效果佳，鞏固在預防性乳癌治療的地位。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-1",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "SAB Biotherapeutics",
+        "ticker": "SABS",
+        "summary": "🔺 SAB-142 二期收案完成，[[+C肽維持]]顯示第 1 型糖尿病潛力。",
+        "analysis": "具備獲 FDA 快審資格優勢，預計 2027 年底迎來重要臨床數據讀出。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110464-0",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Tenaya Therapeutics",
+        "ticker": "TNYA",
+        "summary": "🔺 TN-401 一期 52 週數據顯示多數患者 PVCs 減少，[[+心律不整改善]]。",
+        "analysis": "基因療法在心肌病變展現具體療效，管線推進順利。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110464"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110463-0",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Prelude Therapeutics",
+        "ticker": "PRLD",
+        "summary": "🔻 宣布進行 3500 萬美元的[[-現金增資]]，資金將用於推進臨床與臨床前開發管線。",
+        "analysis": "短期內面臨股本擴張與籌資帶來的股價賣壓，需觀察後續臨床進展。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110463"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110462-5",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Kyverna Therapeutics",
+        "ticker": "KYTX",
+        "summary": "🔺 獲 H.C. Wainwright 重申買進評等，維持 25 美元目標價。",
+        "analysis": "機構法人維持正面展望，顯示市場對其技術平台與管線進展具信心。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110462"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110462-4",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 2,
+        "title": "NewGen Global",
+        "ticker": "NIVF",
+        "summary": "🔹 透過債務轉換與償還[[+負債降低35.4%]]，改善整體財務結構。",
+        "analysis": "債務壓力雖減輕，但股權融資導致股本擴張與市值偏低仍需留意。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110462"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110462-3",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "IN8bio",
+        "ticker": "INAB",
+        "summary": "🔹 發表紅斑性狼瘡臨床前數據，顯示良好劑量依效應與低細胞激素釋放。",
+        "analysis": "機制具備潛力但仍處早期，後續 valuation 仍需取決於人體試驗數據轉換。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110462"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110462-2",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Upstream Bio",
+        "ticker": "UPB",
+        "summary": "🔺 二期試驗 [[+主要終點達標]]，顯著改善鼻息肉症狀並降低手術需求。",
+        "analysis": "每12週給藥一次的便利性與優異療效，為三期臨床推進奠定強大競爭優勢。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110462"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110462-1",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Senti Biosciences",
+        "ticker": "SNTI",
+        "summary": "🔺 執行 1 兌 33 股票反分割，旨在[[+重獲合規]]以維持交易所掛牌。",
+        "analysis": "透過縮減流通股數提升每股價格，積極解決低價股下市風險。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110462"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110462-0",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Valion Bio",
+        "ticker": "VBIO",
+        "summary": "🔺 退出 CDMO 業務預計年省【50%營運成本】約 2000 萬美元。",
+        "analysis": "策略轉型聚焦核心生技資產，有助延長資金生命週期並推進主導生物製劑。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110462"
+          }
+        ]
+      }
+    ],
     "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1664923-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "EU",
+        "ticker": "—",
+        "text": "瑞士新創 Weight Space Labs 推出首款神經網路基礎模型 Theta，透過 [[+5萬組]] 模型權重打造 AI 壓縮空間並全面開源。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/18/swiss-startup-weight-space-labs-theta-neural-network-foundation-model/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1666682-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "資安研究員公開揭露蘋果 [[-iOS]] 系統沙箱逃逸零時差漏洞，引發市場對軟體安全防護的關注。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/18/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1666298-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "ON",
+        "text": "安森美推出 EliteSiC JFET 技術進軍車用市場，與 MOSFET 展開雙軌分工，深化 [[+車用半導體]] 供應鏈佈局。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/18/onsemi-sic-jfet-automotive-mosfet-dual-track/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57030-0",
+        "date": "2026-12-18",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "新型抗生素 saskemycin 在實驗室中展現選擇性殺死結核病細菌的能力，為 [[+生技醫療]] 帶來新突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57030"
+      },
+      {
+        "id": "br-Technology_News_Updates_56501-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國新建資料中心碳排恐超越全加拿大，龐大耗能壓力恐加速推動 [[-綠能轉型]] 與環保法規限制。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56501"
+      },
+      {
+        "id": "br-Technology_News_Updates_56500-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國參議院正式通過中國聯網車禁令，恐對相關 [[-車用供應鏈]] 造成長遠衝擊與地緣政治壓力。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56500"
+      },
       {
         "id": "br-tech_4220-0",
         "date": "2026-12-18",
