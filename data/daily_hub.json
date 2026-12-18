@@ -908,6 +908,46 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-stockbot_9286-0",
+        "date": "2026-12-19",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "中東衝突與油輪遇襲引發供應隱憂，推升布蘭特原油逼近 [[-90美元]] 大關。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9286"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57045-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學研究指出質譜技術可更快速分析腦部腫瘤邊緣，為手術導航帶來 [[+醫療創新]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57045"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57044-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家研發出無需電力即可發光的 [[+綠色發光活木]]，未來有望應用於永續照明與綠色建築市場。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57044"
+      },
+      {
+        "id": "br-Technology_News_Updates_56517-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國聯邦航空總署因倉促導入 [[-人工智慧]] 工具遭吹哨者警告，恐對飛航安全帶來隱憂。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56517"
+      },
+      {
         "id": "br-Technology_News_Updates_56513-0",
         "date": "2026-12-19",
         "industry": "生醫產業",
@@ -1518,6 +1558,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-stockbot_9284-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "電池大廠寧德時代因被列入軍事企業標籤而起訴五角大廈，若無法推翻恐自 [[-2027年]] 起失去美國國防採購訂單。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9284"
+      },
       {
         "id": "br-chnews_tw-https___technews_tw__p_1668414-0",
         "date": "2026-12-18",
