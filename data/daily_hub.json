@@ -907,6 +907,42 @@
     "date": "2026-12-18",
     "items": [
       {
+        "id": "gd-1e6ztxF0lYedTz2d2vzMxDwzyxEjfJ4iX-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 5,
+        "title": "Micron Technology",
+        "ticker": "MU",
+        "summary": "微光科技上季營收達 [[+63.6百億美元]]，毛利率 87.0%，受惠於記憶體價格強勁與資料中心 SSD 需求暢旺，四大業務全數創下歷史新高。下季財測預估營收約 680 億美元，每股盈餘 43.50 美元，營運持續強勢。",
+        "analysis": "摩根大通指出，儘管 NAND 市場正常化略快於預期，但 DRAM 與 HBM 需求依然強勁，且 SCA 長約涵蓋率提升，保障未來獲利動能，維持評等並給予目標價 1075 美元。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1e6ztxF0lYedTz2d2vzMxDwzyxEjfJ4iX/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1rKh_TYXNMu3zDT02vSy7nx1yzhdb3VBa-0",
+        "date": "2026-12-18",
+        "industry": "總體經濟與美台股",
+        "bioType": "",
+        "country": "US",
+        "importance": 3,
+        "title": "T1 Energy",
+        "ticker": "TE",
+        "summary": "摩根大通更新[[+T1 Energy]]模型，反映其透過ATM現增籌資約8000萬美元以資助G2電池製造，預計股份稀釋約25%，尚存8000萬至1億美元資金缺口等待解決。",
+        "analysis": "維持中立評等，雖然受惠美國在地太陽能製造政策，但面臨執行與融資風險，風險報酬比大致平衡。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1rKh_TYXNMu3zDT02vSy7nx1yzhdb3VBa/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1vWd2Ol39WZBMTf5epSey8rVki7h2eGsw-0",
         "date": "2026-12-18",
         "industry": "消費、零售與傳產",
