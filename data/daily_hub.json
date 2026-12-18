@@ -907,6 +907,60 @@
     "date": "2026-12-18",
     "items": [
       {
+        "id": "gd-1SxYvF95wSmXlDVJJs0_Saf2fHWJPXewg-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "Taiwan Surface Mounting Technology",
+        "ticker": "6278.TT",
+        "summary": "台表科拜美中貿易與地緣政治所賜，積極擴充越南、印度、墨西哥及台灣產能。看好[[+光通訊]] transceiver、DRAM 模組、車用與機器人等多元動能，二○二七年營收成長動能強勁。",
+        "analysis": "台表科二○二七年展望受惠光通訊新客戶放量及伺服器、車用與 LEO 需求增溫，毛利率具優化空間。",
+        "links": [
+          {
+            "label": "Daiwa",
+            "url": "https://drive.google.com/file/d/1SxYvF95wSmXlDVJJs0_Saf2fHWJPXewg/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1Kn7-_rD8eIcY8QYpsrGSymX6grlYGNkL-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "GPU伺服器商業模式轉變對覆蓋公司的影響",
+        "ticker": "NVDA",
+        "summary": "🔺 輝達提議針對特定區域雲端商保留[[+VeraRubin]]系統所有權以防止轉售，若成真將直接與鴻海及緯創等NPI夥伴合作建構機架。",
+        "analysis": "此變動有利於掌握NPI的ODM大廠，但對於目前直接供應區域雲端商的代工廠可能形成負面衝擊，後續細節與政府態度仍待觀察。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1Kn7-_rD8eIcY8QYpsrGSymX6grlYGNkL/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1jeOfRBjQEFIW93VM6uZBozbchH6RjNrf-0",
+        "date": "2026-12-18",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "力旺 (3529.TWO)",
+        "ticker": "3529.TW",
+        "summary": "摩根士丹利報告指出，受惠於客戶加強硬體安全並加速轉向後量子密碼學 [[+PQC]]，帶動力旺之 PUF 相關安全 IP 需求爆發，目標價由 3330 元調高至 4100元，維持增加持股評等。",
+        "analysis": "隨著資料中心與 AI 晶片全面導入硬體信任根（RoT）與 PQC 標準，力旺憑藉在台積電生態系的獨特地位與高毛利商業模式，長期成長動能強勁。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1jeOfRBjQEFIW93VM6uZBozbchH6RjNrf/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1s0eGZZC0pTGFY0d6DI-CSTOQJNdooeKx-0",
         "date": "2026-12-18",
         "industry": "科技硬體、AI 與衛星",
