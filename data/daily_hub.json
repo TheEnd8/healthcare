@@ -907,6 +907,24 @@
     "date": "2026-12-18",
     "items": [
       {
+        "id": "gd-1vWd2Ol39WZBMTf5epSey8rVki7h2eGsw-0",
+        "date": "2026-12-18",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Nike",
+        "ticker": "NKE.US",
+        "summary": "Nike 2Q FY27 營收年減 11%、獲利年減 31%至 5.4 億美元，主因各地區需求惡化且大中華區衰退 29%；[[+庫存]]去化恐延伸至 FY28，管理層預期下半年銷售難見改善且獲利衰退幅度將擴大。",
+        "analysis": "短期基本面疲弱及促銷折扣侵蝕毛利，反映出品牌轉型與庫存去化尚需時間，凱基將評等下調至持有，目標價修正至 32.7 美元。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1vWd2Ol39WZBMTf5epSey8rVki7h2eGsw/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1pperoA9BMNxefbZk1Hy86kHiRkVcXsw6-0",
         "date": "2026-12-18",
         "industry": "科技硬體、AI 與衛星",
