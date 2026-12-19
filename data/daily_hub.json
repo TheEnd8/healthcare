@@ -905,8 +905,349 @@
   },
   {
     "date": "2026-12-19",
-    "items": [],
+    "items": [
+      {
+        "id": "tg-biopharm_T_110473-7",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 2,
+        "title": "Jupiter Neurosciences Inc.",
+        "ticker": "JUNS",
+        "summary": "🔹 VBX-101 規劃於 2027Q2 啟動[[+前臨床研究]]。",
+        "analysis": "併購後重整研發步伐，臨床試驗推進中。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-6",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Nanobiotix S.A.",
+        "ticker": "NBTX",
+        "summary": "🔹 NBTXR3 更新一期數據，將於[[+ASCO GI年會發表]]安全性與療效。",
+        "analysis": "胰臟癌治療領域持續累積臨床證據。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-5",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Arrowhead Pharmaceuticals Inc.",
+        "ticker": "ARWR",
+        "summary": "🔺 Plozasiran 補充新藥申請獲受理，PDUFA[[+定於2027年5月2日]]。",
+        "analysis": "進入審查關鍵期，擴大高甘油三酯血症市場機會。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-4",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "NeOnc Technologies Holdings Inc.",
+        "ticker": "NTHI",
+        "summary": "🔺 NEO212 獲 FDA 確認符合[[+加速審查路徑]]。",
+        "analysis": "有助於加速腦瘤創新療法的確效與上市進程。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-3",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Serina Therapeutics Inc.",
+        "ticker": "SER",
+        "summary": "🔺 SER-252 一期臨床數據[[+耐受性良好且達顯著療效]]。",
+        "analysis": "安全性獲得初步驗證，將規劃更高劑量試驗方案。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-2",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Alumis Inc.",
+        "ticker": "ALMS",
+        "summary": "🔹  완성lonigutamab 戰略審查，轉為[[+尋求資產戰略替代方案]]。",
+        "analysis": "資源重新配置，聚焦其他核心研發管線。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-1",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Praxis Precision Medicines Inc.",
+        "ticker": "PRAX",
+        "summary": "🔻 Relutrigine 接獲 FDA [[-完整回覆信函]]。",
+        "analysis": "開發進度受阻，需釐清法規要求後再行調整。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110473-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Amylyx Pharmaceuticals Inc.",
+        "ticker": "AMLX",
+        "summary": "🔺 Avexitide 於 2026 年 12 月正式向 FDA[[+遞交新藥申請]]。",
+        "analysis": "推進至藥證審查階段，商業化進程符合預期。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110473"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110472-1",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Praxis Precision Medicines",
+        "ticker": "PRAX",
+        "summary": "🔻 癲癇新藥 relutrigine 遭 FDA 發出完整回覆信，因[[-試驗設計缺陷]]而受阻。",
+        "analysis": "遭逢法規逆風短期打擊市場信心，後續需與機構進一步溝通以釐清重新提交路徑。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110472"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110472-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Serina Therapeutics",
+        "ticker": "SER",
+        "summary": "🔺 SER-252 治療帕金森氏症一期初步結果顯示多數患者[[+成功轉為ON狀態]]，耐受性良好。",
+        "analysis": "初步臨床數據展現長效潛力，惟樣本數小仍待後續更大規模試驗證實療效。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110472"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110471-4",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Nanobiotix",
+        "ticker": "NBTX",
+        "summary": "🔻 更新與嬌生合作之 NBTXR3 放射增強劑[[+三期試驗時程]]。",
+        "analysis": "頭頸癌三期與肺癌二期數據時程底定，持續推進多項適應症臨床布局。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110471"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110471-3",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "RedHill Biopharma",
+        "ticker": "RDHL",
+        "summary": "🔺 公布 opaganib 對抗尼帕病毒具備良好[[+抗病毒活性]]與篩選指數。",
+        "analysis": "管線拓展至罕見致命病毒領域，將進入 NIAID 支持之活體效力試驗。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110471"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110471-2",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Biodexa Pharmaceuticals",
+        "ticker": "BDRX",
+        "summary": "🔺 實施 1 比 40 反 ADR 分割，旨在維持[[+Nasdaq最低標價]]要求。",
+        "analysis": "透過調整 ADR 比例確保合規性，維持資本市場掛牌資格。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110471"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110471-1",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Eledon Pharmaceuticals",
+        "ticker": "ELDN",
+        "summary": "🔺 獲 2000 萬美元里程碑資金，推進 tegoprubart 用於[[+胰島細胞移植]]。",
+        "analysis": "前期研究展現極佳胰島素獨立性，非稀釋性資金有助降低增資壓力。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110471"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110471-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Jupiter Neurosciences",
+        "ticker": "JUNS",
+        "summary": "🔺 完成併購 Vibes Therapeutics 並獲[[+8000萬美元私募]]資金挹注。",
+        "analysis": "擴大自體免疫與腸胃道新藥管線，資金營運無虞至2029年。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110471"
+          }
+        ]
+      }
+    ],
     "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1666859-0",
+        "date": "2026-12-19",
+        "industry": "總體經濟與美台股",
+        "country": "TW",
+        "ticker": "—",
+        "text": "台股修正期間市場恐慌，可藉由檢視企業的 [[+在手訂單]] 金額來挖掘具備防禦力與成長潛力的遭錯殺個股。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/19/taiwan-stock-crash-solid-stocks-order-backlogs-oversold/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1659366-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國西北大學最新研究顯示，十款 AI 皮膚癌檢測 App 實測均未通過準確度門檻，反映出 [[-醫療AI]] 應用在臨床診斷上仍面臨技術挑戰。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/"
+      },
+      {
+        "id": "br-stockbot_9287-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "ANT",
+        "text": "人工智慧巨頭 Anthropic 市值首次突破 [[+2 兆美元]]大關，反映市場對 AI 產業前景維持高度樂觀。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9287"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57046-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家新發現具備人畜共通潛力的漢坦病毒與新型沙粒病毒，可能增加未來全球 [[-公衛防疫]] 的監控壓力。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57046"
+      },
+      {
+        "id": "br-Technology_News_Updates_56522-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "Google DeepMind 高階人員因安全考量辭職並呼籲放慢 [[-人工智慧]] 開發速度，引發市場對產業發展節奏的重新評估。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56522"
+      },
+      {
+        "id": "br-Technology_News_Updates_56521-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AMZN",
+        "text": "研究指出將經典遊戲部署於 [[+AWS]] 伺服器中，能成功使 AI 攻擊成功率降低 21%，強化雲端資安。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56521"
+      },
+      {
+        "id": "br-Technology_News_Updates_56519-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "Google 頂尖 AI 研究員辭職並警告安全風險，引發市場對 [[-AI治理]] 與技術發展速度的擔憂。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56519"
+      },
       {
         "id": "br-stockbot_9286-0",
         "date": "2026-12-19",
