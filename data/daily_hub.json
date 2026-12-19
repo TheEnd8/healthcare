@@ -1179,6 +1179,96 @@
     ],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1667505-0",
+        "date": "2026-12-19",
+        "industry": "消費、零售與傳產",
+        "country": "GL",
+        "ticker": "—",
+        "text": "人工智慧普及帶動 [[-AI比價]] 新常態，零售商面臨嚴峻的顧客跳槽與留存危機。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1666802-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "OpenAI 工程師分享 AI 專案開發五步驟心法，建議透過先做原型再分段實作來提升 [[+AI工具]] 的開發效率與準確率。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/ai-development-practical-insights/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668280-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "Google 積極推出第八代 [[+TPU]] 晶片並升級記憶體與封裝技術，將為台灣相關半導體供應鏈帶來新商機。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1666982-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "QCOM",
+        "text": "高通總裁將擔任首屆 CES Foundry 主題演講嘉賓，展會議程並擴展至三天，凸顯 [[+半導體產業]] 在全球科技布局中的關鍵地位。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/qualcomm-cristiano-amon-ces-foundry/"
+      },
+      {
+        "id": "br-tech_4225-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "OpenAI 研究指出 AI 代理研究決策大幅成長 [[+人工智慧]]，但人類對其行為的可解釋性仍面臨挑戰。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4225"
+      },
+      {
+        "id": "br-venture_6673-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "Databricks 成功完成 [[+40億]] 美元融資，估值推升至 2360 億美元，顯示 AI 數據軟體領域資金動能強勁。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6673"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57051-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究發現大腦神經傳導物質多巴胺會直接影響人類的時間感知與判斷，為巴金森氏症相關治療提供重要[[+醫療突破]]參考。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57051"
+      },
+      {
+        "id": "br-Technology_News_Updates_56528-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "知名密碼管理商 1Password 因假面試攻擊導致資安漏洞，宣佈全面停用企業 Linux 設備以強化 [[-資安防護]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56528"
+      },
+      {
+        "id": "br-Technology_News_Updates_56527-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "Nvidia 針對 AI 伺服器改採每小時 [[+5美元]] 租賃模式以防堵走私，並透過利潤共享機制深化與雲端服務商合作。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56527"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1665659-0",
         "date": "2026-12-19",
         "industry": "科技硬體、AI 與衛星",
