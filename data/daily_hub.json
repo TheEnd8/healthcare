@@ -908,6 +908,36 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-Science_News_Facts_Updates_daily_57061-0",
+        "date": "2026-12-20",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學分析警告聖嬰現象將持續至[[2027年2月]]並加劇全球暖化，恐對農業與 能源大宗 供應鏈造成深遠影響。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57061"
+      },
+      {
+        "id": "br-Technology_News_Updates_56540-0",
+        "date": "2026-12-20",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "因應 [[-Bill C-22]] 法案衝擊，Proton VPN 宣佈暫緩加拿大基礎設施投資並警告可能撤出伺服器。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56540"
+      },
+      {
+        "id": "br-Technology_News_Updates_56539-0",
+        "date": "2026-12-20",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "INTC",
+        "text": "Intel 推出全新開源壓縮技術，大幅降低遊戲材質的 VRAM 消耗，有助於提升 [[+硬體效能]] 與顯示卡運作效率。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56539"
+      },
+      {
         "id": "br-tech_4227-0",
         "date": "2026-12-20",
         "industry": "科技硬體、AI 與衛星",
