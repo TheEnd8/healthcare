@@ -904,6 +904,42 @@
     ]
   },
   {
+    "date": "2026-12-20",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-tech_4227-0",
+        "date": "2026-12-20",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "人工智慧新創 Anthropic 承認旗下模型在十一月出現效能下滑，引發外界對 [[-模型品質]] 退步的疑慮。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4227"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57058-0",
+        "date": "2026-12-20",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "大型結直腸癌研究顯示，將篩檢年齡降至四十五歲使早期檢出率顯著提升，凸顯[[+癌症篩檢]]市場的重要性與商機。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57058"
+      },
+      {
+        "id": "br-Technology_News_Updates_56536-0",
+        "date": "2026-12-20",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示人工智慧正逐步取代年輕族群工作，引發市場對勞動力結構變遷的 [[-深度擔憂]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56536"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "items": [
       {
@@ -14497,43 +14533,6 @@
             "url": "https://pchome.stock.megatime.com.tw/stock/sid6446.html"
           }
         ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "updatedAt": "2026-11-28 16:30",
-    "items": [
-      {
-        "id": "2026-11-28-0-813",
-        "date": "2026/11/28",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "GL",
-        "importance": 5,
-        "title": "NMPA｜NMPA批准GSK慢性B肝新藥Hibsago，有望實現功能性治癒",
-        "ticker": "NMPA",
-        "summary": "中國國家藥品監督管理局(NMPA)已批准葛蘭素史克(GSK)的Hibsago (bepirovirsen)與核苷(酸)類藥物(NAs)聯合用於非肝硬化成人慢性B型肝炎病毒(HBV)感染的功能性治癒。Hibsago是首個此類反義寡核苷酸(ASO)藥物，在中國約有7500萬慢性B肝患者。",
-        "analysis": "此項批准對慢性B肝治療具有里程碑意義，Hibsago有望提供比現有標準療法更高的功能性治癒率，解決中國龐大患者群體的未滿足需求，為GSK帶來巨大的市場潛力。",
-        "links": [
-          {
-            "label": "Pharmabiz.com",
-            "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=97940&sid=2"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-28-1-372",
-        "date": "2026/11/28",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 5,
-        "title": "GSK慢性B肝新藥Hibsago獲NMPA批准，實現功能性治癒潛力",
-        "ticker": "GSK (GSK) / Sino Bio (合作夥伴)",
-        "summary": "葛蘭素史克(GSK)的Hibsago (bepirovirsen)在中國獲得NMPA批准，與核苷(酸)類藥物聯合用於非肝硬化成人慢性B型肝炎病毒(HBV)感染的功能性治癒。這是首個此類反義寡核苷酸(ASO)藥物，為慢性B肝治療帶來突破性進展。 慢性B型肝炎影響全球數億人，現有治療方案通常需要終身服藥，且功能性治癒率低。Hibsago的批准基於B-Well III期臨床試驗的數據，顯示其在特定患者群體中能達到顯著的功能性治癒率。",
-        "analysis": "Hibsago的上市為慢性B肝患者提供了實現功能性治癒的希望，有望改變現有的治療格局。對於GSK而言，這將是一個巨大的市場機會，尤其是在慢性B肝患者眾多的中國。 預計Hibsago將在全球範圍內逐步推廣，並可能激勵更多藥廠投入ASO技術在慢性感染疾病治療領域的研發。功能性治癒的實現將顯著改善患者生活品質並降低長期併發症風險。",
-        "links": []
       }
     ]
   }
