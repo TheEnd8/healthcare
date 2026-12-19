@@ -1179,6 +1179,126 @@
     ],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1665659-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "隨著 AI 生成內容速度大幅提升，市場價值核心逐漸轉向 [[+可信度]] 與真實性驗證。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668481-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "3231",
+        "text": "代工大廠緯創宣布投入 [[+223億元]] 擴大全球AI布局，推升訂單能見度直達2028年。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/19/wistron-splashes-nt22-3-billion-to-expand-global-ai-footprint/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668469-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國國家安全局催促系統加速後量子遷移，晶片硬體信任根恐成 [[-瓶頸]]。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668474-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "人工智慧企業 Anthropic 市值突破 [[+2兆美元]] 並納入那斯達克 100 指數，展現強勁成長動能。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668465-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "OpenAI 推出 [[+Skydive]] 語音操控電腦 Windows 版，拓展 AI 應用生態系。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668444-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "輝達董事會回聘黃仁勳前夕曾諮詢美國國家安全官員意見，凸顯 [[+AI晶片巨頭]] 在地緣政治下的合規布局。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/19/inside-story-revealed-why-nvidia-re-hired-jensen-huang/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668459-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "OpenAI 推出 [[+GPT-Live-1.2]]，讓 ChatGPT 語音功能支援即時影像與螢幕分享互動。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57049-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家深入研究人類冬季「類冬眠」罕見生理現象，未來有望為 [[+生醫技術]] 帶來突破性發展。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57049"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57048-0",
+        "date": "2026-12-19",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究顯示肉品微塑膠含量遠低於預期，推翻過去腦部與動脈累積大量塑膠的誇大說法，有助釐清[[+食品安全]]疑慮。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57048"
+      },
+      {
+        "id": "br-Technology_News_Updates_56526-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "資安攻擊事件頻傳引起企業高度恐慌，預期將推升 [[+資安防護]] 相關軟體與服務需求。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56526"
+      },
+      {
+        "id": "br-worldnews_79893-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "TSMC",
+        "text": "川普將台灣晶片歸類為中國製，[[-半導體供應鏈]]面臨貿易政策變數。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79893"
+      },
+      {
+        "id": "br-worldnews_79892-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "Google 核心 AI 研究員請辭並警告技術風險，凸顯 [[-AI監管]] 壓力升溫與產業發展隱憂。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79892"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1666859-0",
         "date": "2026-12-19",
         "industry": "總體經濟與美台股",
