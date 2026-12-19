@@ -1179,6 +1179,56 @@
     ],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1668489-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "—",
+        "text": "台灣企業德晉遭到美國列入出口管制實體清單，引發市場對供應鏈合規風險的 [[-負向]] 關注。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1665059-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "研究指出AI提問語言差異將使耗電量出現百倍落差，未來資料中心面臨更高的 [[-運算成本]] 與能源挑戰。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/"
+      },
+      {
+        "id": "br-tech_4226-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "惡意詐騙App成功繞過[[+蘋果]]AppStore審查，導致用戶帳號遭劫持引發資安隱憂。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4226"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57056-0",
+        "date": "2026-12-19",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "全球金屬回收年碳排高達 [[-11.7億公噸]]，且高達41%碳足跡發生碳洩漏，恐面臨更嚴格的環保法規與轉型成本。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57056"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57055-0",
+        "date": "2026-12-19",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "消費者普遍對人工智慧生成音樂抱持抗拒心態，反映出 [[-AI音樂]] 商業化推廣仍需克服市場情感障礙。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57055"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1667505-0",
         "date": "2026-12-19",
         "industry": "消費、零售與傳產",
