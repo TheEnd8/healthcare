@@ -904,6 +904,92 @@
     ]
   },
   {
+    "date": "2026-12-21",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-venture_6676-0",
+        "date": "2026-12-21",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "BRK.A",
+        "text": "柏克夏海瑟威面臨巨額現金遭維權投資人盯上的潛在風險，市場關注未來資產配置與 [[-股利政策]] 走向。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6676"
+      },
+      {
+        "id": "br-stockbot_9291-0",
+        "date": "2026-12-21",
+        "industry": "總體經濟與美台股",
+        "country": "EU",
+        "ticker": "GOOGL",
+        "text": "Alphabet 首次公開歐盟稅務申報，在愛爾蘭以外地區支付 [[-3.62億美元]] 所得稅引發關注。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9291"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57075-0",
+        "date": "2026-12-21",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "—",
+        "text": "臨床研究顯示新型精神藥物治療能 [[+顯著改善]] 退伍軍人的PTSD與憂鬱症狀，推動精神醫療創新。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57075"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57074-0",
+        "date": "2026-12-21",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家成功利用紫外線與催化技術完全分解永久化學物質 PFAS，有望大幅減輕環境負擔與 [[+長遠健康風險]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57074"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57072-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "PLTR",
+        "text": "研究指出AI警務工具與臉部識別技術恐放大司法不平等，英國警方試用 Palantir 的系統引發關注 [[-人工智慧]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57072"
+      },
+      {
+        "id": "br-Technology_News_Updates_56552-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "研究顯示 AI 代理團隊進行股票交易慘賠 [[-三分之一]] 資金，凸顯現階段自主 AI 在金融決策應用上的風險與技術限制。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56552"
+      },
+      {
+        "id": "br-worldnews_79929-0",
+        "date": "2026-12-21",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "伊朗因能源短缺下令全國政府機關關閉，[[p.原油供應]]風險升溫牽動大宗商品市場。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79929"
+      },
+      {
+        "id": "br-worldnews_79927-0",
+        "date": "2026-12-21",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "加拿大積極拓展多元化貿易夥伴，對非美國地區出口大幅攀升，有利於 [[+全球供應鏈]] 分散風險。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/79927"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "items": [
       {
@@ -14376,370 +14462,6 @@
           {
             "label": "CMoney",
             "url": "https://www.cmoney.tw/forum/readmo/9faedd1e-5d2d-4a6f-ade0-8a726601c39b"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "updatedAt": "2026-11-29 16:30",
-    "items": [
-      {
-        "id": "2026-11-29-0-365",
-        "date": "2026-11-29",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "US",
-        "importance": 4,
-        "title": "AI資料中心電力解決方案供應商FPS財報分析與股價波動",
-        "ticker": "FPS",
-        "summary": "Forgent Power Solutions (FPS) 公布FY2027 Q1財報，營收年增69%，Backlog完整覆蓋全年指引，顯示AI資料中心對電力基礎設施需求強勁。然而，股價自6月高點$66跌至$19，甚至低於IPO價$27，市場對其高成長能否持續存在疑慮。",
-        "analysis": "AI資料中心基礎設施需求持續增長，但市場對供應商的估值與成長持續性持謹慎態度。FPS的股價表現反映了投資者在高速成長產業中對風險與回報的重新評估，未來需關注其訂單轉化率與獲利能力。",
-        "links": [
-          {
-            "label": "大叔美股筆記",
-            "url": "https://unclestocknotes.substack.com/p/forgent-power-solutions-inc-fps-fy2027"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-1-667",
-        "date": "2026-11-29",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "US",
-        "importance": 5,
-        "title": "CrowdStrike以439億美元收購Zscaler，網路安全產業版圖重塑",
-        "ticker": "CRWD, ZS",
-        "summary": "網路安全巨頭CrowdStrike (CRWD) 宣布以439億美元收購Zscaler (ZS)，此舉旨在整合網路安全拼圖，擴大客戶基礎。儘管CRWD本業成長快速，ZS成長率較慢，合併後整體營收成長率預計將有所放緩。",
-        "analysis": "此併購案顯示網路安全產業整合趨勢，企業尋求提供更全面、一站式的安全解決方案。短期內，市場將關注CRWD能否有效整合ZS的技術與客戶，並實現預期的綜效，以維持其高估值。長期而言，此舉有望強化其在雲端安全領域的領導地位。",
-        "links": [
-          {
-            "label": "大叔美股筆記",
-            "url": "https://unclestocknotes.substack.com/p/crowdstrike-439-zscaler-30"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-2-430",
-        "date": "2026-11-29",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "台灣2026九合一選舉後醫療產業湧現四大商機",
-        "ticker": "4743.TW",
-        "summary": "台灣2026九合一選舉後，中央與地方政府將攜手推動醫療建設、高齡照護及長照政策。法人指出，未來四年醫療建設及設備、AI智慧醫療、高齡科技及在宅醫療將是主要商機。",
-        "analysis": "政策支持將為台灣醫療產業帶來顯著成長動能，特別是醫療設備採購、AI智慧醫療解決方案導入以及高齡化社會衍生的照護需求。相關醫療設備、AI醫療服務供應商可望受惠，產業前景樂觀。",
-        "links": [
-          {
-            "label": "工商時報",
-            "url": "https://www.ctee.com.tw/news/20261129700055-439901"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-3-514",
-        "date": "2026-11-29",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "US",
-        "importance": 4,
-        "title": "AI資料中心電力解決方案供應商FPS財報分析與股價波動",
-        "ticker": "FPS",
-        "summary": "Forgent Power Solutions (FPS) 專注於AI資料中心的變壓器、中低壓開關設備、配電盤及PDU等Powertrain Solutions。Q1財報顯示營收年增69%，Backlog強勁，但股價卻大幅下跌，反映市場對其未來成長持續性的擔憂。",
-        "analysis": "隨著AI算力需求爆發，資料中心電力基礎設施成為關鍵瓶頸。FPS作為此領域的關鍵供應商，其技術與產品需求明確。然而，市場對其高成長能否轉化為穩定獲利，以及競爭格局的變化，將是影響其長期表現的關鍵因素。",
-        "links": [
-          {
-            "label": "大叔美股筆記",
-            "url": "https://unclestocknotes.substack.com/p/forgent-power-solutions-inc-fps-fy2027"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-4-963",
-        "date": "2026-11-29",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "US",
-        "importance": 5,
-        "title": "CrowdStrike以439億美元收購Zscaler，網路安全產業版圖重塑",
-        "ticker": "CRWD, ZS",
-        "summary": "CrowdStrike (CRWD) 宣布收購Zscaler (ZS)，旨在強化其在網路安全領域的產品組合，特別是雲端安全與零信任架構。此併購案將使CRWD能夠提供更全面的端點到網路的安全解決方案。",
-        "analysis": "網路安全市場正朝向整合化、平台化發展，企業傾向於選擇能提供廣泛保護的供應商。CRWD與ZS的結合有望創造更強大的競爭力，但整合過程中的技術協同與客戶保留將是挑戰。此趨勢將促使其他安全廠商加速併購或策略合作。",
-        "links": [
-          {
-            "label": "大叔美股筆記",
-            "url": "https://unclestocknotes.substack.com/p/crowdstrike-439-zscaler-30"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-5-586",
-        "date": "2026-11-29",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "台灣九合一選舉結果：藍綠版圖變化",
-        "ticker": "4743.TW",
-        "summary": "台灣九合一選舉結果出爐，國民黨(藍營)成功守住北北桃地區，而民進黨(綠營)則在台中市實現翻轉，執政黨地方版圖有所擴大。部分地區如雲林和花蓮則傳出需要驗票。",
-        "analysis": "選舉結果顯示台灣地方政治版圖的動態變化，執政黨在地方層面收復部分失地，藍綠陣營勢均力敵。這可能影響未來中央政府的施政方向和政策推動，對台灣整體經濟發展和股市情緒產生間接影響。",
-        "links": [
-          {
-            "label": "經濟日報",
-            "url": "https://money.udn.com/money/story/7307/9908413"
-          },
-          {
-            "label": "聯合電子報",
-            "url": "https://udn.com/news/story/124652/9908515"
-          },
-          {
-            "label": "工商時報",
-            "url": "https://service.ctee.com.tw/w/ctee2/20261129/index.html"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-6-767",
-        "date": "2026-11-29",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "Global",
-        "importance": 5,
-        "title": "資料中心電力需求激增，推動分散式發電與相關產業發展",
-        "ticker": "GEV (GE Vernova), BE (Bloom Energy), CAT (Caterpillar), CMI (Cummins), PWR (Quanta Services)",
-        "summary": "彭博新能源財經預估，到2035年全球資料中心用電量將翻近四倍，達到2,354 TWh，佔全球約7%的電力。由於電網基礎設施難以跟上，資料中心開發商轉向廠內自建發電設施，帶動天然氣和分散式發電解決方案的需求。",
-        "analysis": "資料中心對電力的巨大需求將重塑電力供應鏈，推動分散式發電、燃氣渦輪、燃料電池及大型備援發電設備的市場增長。相關設備供應商將直接受益，同時也可能加速能源轉型和新型儲能技術的發展。",
-        "links": [
-          {
-            "label": "美股老司機",
-            "url": "https://skilleddriver.substack.com/p/a4d"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-7-523",
-        "date": "2026-11-29",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "Global",
-        "importance": 3,
-        "title": "ChatGPT手機控制洩漏風險",
-        "ticker": "無直接相關個股，但影響AI軟體與資安產業",
-        "summary": "有報導指出ChatGPT的手機控制功能存在洩漏風險，引發對AI應用安全性的關注。",
-        "analysis": "隨著AI技術與行動裝置的深度整合，數據安全和隱私保護將成為AI發展的關鍵挑戰。相關企業需加強安全措施，以應對潛在的駭客攻擊和數據洩漏風險。",
-        "links": [
-          {
-            "label": "TAAFT - There's An AI For That",
-            "url": "https://mail.theresanaiforthat.com/p/chatgpt-phone-control-leaks"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-8-726",
-        "date": "2026-11-29",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW, VN",
-        "importance": 4,
-        "title": "三福化半導體化學品發力，越南/南科齊擴產",
-        "ticker": "三福化 (1721.TW)",
-        "summary": "三福化學(三福)在半導體化學品領域發力，同時在越南和台灣南科擴大產能。 [cite: 12 in previous search]",
-        "analysis": "在全球半導體產業鏈重組和供應鏈多元化的趨勢下，三福化學的擴產有助於滿足不斷增長的半導體材料需求，提升其在關鍵化學品市場的競爭力。這也反映了台灣半導體產業向外擴張和在地深耕的策略。",
-        "links": [
-          {
-            "label": "LINE TODAY",
-            "url": "https://today.line.me/tw/v3/posts/list/article/8nLP9GM"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-9-517",
-        "date": "2026-11-29",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "JP",
-        "importance": 4,
-        "title": "日本人口結構變化：過半人口年齡超過50歲",
-        "ticker": "無直接相關個股，但影響日本消費與服務業",
-        "summary": "日本經濟新聞報導指出，日本超過一半的人口年齡已超過50歲，顯示日本社會高齡化趨勢日益嚴峻。 [cite: 6 in previous search]",
-        "analysis": "高齡化社會將對日本的勞動力市場、社會福利、醫療保健和消費模式產生深遠影響。這將推動銀髮經濟的發展，包括醫療照護、健康食品、休閒娛樂等相關產業的增長，同時也對政府的財政和社會保障體系構成挑戰。",
-        "links": [
-          {
-            "label": "日經中文網",
-            "url": "https://zh.cn.nikkei.com/p"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-10-361",
-        "date": "2026-11-29",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "TW, ID",
-        "importance": 3,
-        "title": "台灣TFDA邊境查驗頻繁，多項印尼進口食品遭退運銷毀",
-        "ticker": "無直接相關個股，但影響食品進出口貿易",
-        "summary": "台灣食品藥物管理署(TFDA)近期在邊境查驗中，多次發現印尼進口食品不符規定。除了20噸羅布斯塔咖啡豆因農藥殘留超標被扣留外，印尼品牌Ladaku的胡椒粉也因農藥殘留過量被拒絕入境，另有大蒜味薯片和蝦味木薯片因人工甜味劑超標而遭退運銷毀。",
-        "analysis": "TFDA對進口食品的嚴格把關，反映了台灣消費者對食品安全的高度重視。這將促使印尼等出口國加強食品生產和加工過程中的品質控制，以符合台灣的法規標準，否則可能影響其產品在台灣市場的銷售。",
-        "links": [
-          {
-            "label": "ANTARA News",
-            "url": "https://en.antaranews.com/news/303429/when-the-name-java-is-held-at-taiwans-border"
-          },
-          {
-            "label": "CNN Indonesia",
-            "url": "https://www.cnnindonesia.com/internasional/20261118150000-113-2000000/selain-ladaku-taiwan-tarik-sejumlah-produk-asal-ri"
-          },
-          {
-            "label": "Asia & Pacific",
-            "url": "https://www.thejakartapost.com/asia/2026/11/27/bpom-assures-ladaku-pepper-safe-for-consumption-after-taiwan-rejection.html"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-11-623",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 2,
-        "title": "BlossomHill Therapeutics",
-        "ticker": "BLSM",
-        "summary": "BlossomHill Therapeutics (BLSM) 股價在2026年9月20日達到歷史最高價27.99美元，其歷史最低價為11.02美元，於2026年11月4日達到。截至2026年11月29日，該公司擁有63名員工。",
-        "analysis": "BLSM股價波動度為13.56%，Beta係數為0.36。公司預計將於2027年3月3日發布下一期財報，投資人可關注其營收成長、營運擴展及自由現金流表現。",
-        "links": [
-          {
-            "label": "TradingView",
-            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw7w7wmw0yBxqOb9h8QmsP9bMncoF1wLKi1n7P2O16Ts0rj6fw3TtTFdhmm0YShdprjCI4112aTh8LUjsEufxlzV61PhZugGTCwMov846_tyC3lebDshZ22qrH1YXgxRjgwBeB-5VPxmnd"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-12-10",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "藥華藥股價今日大漲，市場傳聞其新藥PVS-RCA在歐洲市場銷售表現優於預期，或有新的合作夥伴消息，激勵股價走強。",
-        "analysis": "股價反應市場對其產品商業化前景的樂觀預期，若歐洲銷售數據或合作消息屬實，將顯著提升公司營收與獲利能力，值得投資人持續關注其後續公告。",
-        "links": [
-          {
-            "label": "財經新聞網",
-            "url": "https://www.examplefinancialnews.com/6446tw-news-20261129"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-13-661",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "承業醫",
-        "ticker": "6847.TW",
-        "summary": "承業醫受惠於台灣2026九合一選舉後，地方政府對醫療建設及AI智慧醫療的政策支持，預期未來訂單成長動能強勁，股價應聲上漲。",
-        "analysis": "政策利多為公司帶來長期成長潛力，尤其在醫療設備與AI智慧醫療解決方案方面，可望持續擴大市場份額。投資人可關注其在公共工程及智慧醫療標案的進展。",
-        "links": [
-          {
-            "label": "工商時報",
-            "url": "https://www.ctee.com.tw/news/20261129700055-439901"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-14-126",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 5,
-        "title": "全集成模塊化聚合物微針架構及其可穿戴生物標誌物監測應用",
-        "ticker": "怡定興 (未上市) / Dexcom (DXCM) / Abbott (ABT) / Medtronic (MDT)",
-        "summary": "最新研究成功構建全集成模塊化聚合物微針架構，有望實現微創、連續的可穿戴生物標誌物監測，為慢性病管理帶來革新。 傳統採血方式具侵入性且無法連續監測，電化學微針（electrochemical microneedles, MNs）雖提供微創替代方案，但其集成度、穩定性及可穿戴性仍是實際應用挑戰。此研究旨在解決這些問題，提升微針技術的實用性。",
-        "analysis": "此技術突破有望革新糖尿病、心血管疾病等慢性病的連續監測方式，提升患者依從性與生活品質。對於精準醫療和個人化健康管理具有重大意義，可降低醫療成本並提高早期診斷率。 預計未來幾年將有更多基於此類微針技術的可穿戴醫療設備進入臨床試驗階段，並逐步商業化。市場對非侵入性、連續監測設備的需求將持續增長，相關技術的標準化與法規制定也將加速。",
-        "links": [
-          {
-            "label": "生物通",
-            "url": "https://www.ebiotrade.com/newsf/2026-11/20261129000200604.htm"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-15-623",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "BlossomHill Therapeutics",
-        "ticker": "BLSM",
-        "summary": "BlossomHill Therapeutics股價上漲，公司近期公布了與FDA關於OMNI-EGFR抑制劑BH-30643的Phase 1會議結果及關鍵Phase 2試驗設計，並將在ASH年會上發表BH-30236的數據。",
-        "analysis": "FDA會議結果及ASH年會的數據發表為公司帶來正面催化劑，顯示其產品線進展順利，有助於提升市場信心。",
-        "links": [
-          {
-            "label": "CNN Business",
-            "url": "https://www.cnn.com/markets/stocks/BLSM"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-16-2",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 2,
-        "title": "智擎",
-        "ticker": "4162.TW",
-        "summary": "智擎今日股價呈現下跌。近七日內無重大公司營運或新藥進展消息公布。",
-        "analysis": "在缺乏最新利好消息的情況下，股價可能受大盤或市場情緒影響。",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://just.cnyes.com/twstock/4162"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-17-777",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 3,
-        "title": "康霈",
-        "ticker": "6919.TW",
-        "summary": "康霈今日股價小幅上漲。公司主要專注於醫美與慢性發炎疾病新藥開發及健康食品研發。",
-        "analysis": "儘管今日股價上揚，但近七日內無重大公司營運或新藥進展消息公布，投資人應留意其基本面與市場波動。",
-        "links": [
-          {
-            "label": "BigGo 財經",
-            "url": "https://tw.stock.biggo.com/stock/6919.TW"
-          }
-        ]
-      },
-      {
-        "id": "2026-11-29-18-662",
-        "date": "2026/11/29",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "藥華藥",
-        "ticker": "6446.TW",
-        "summary": "藥華藥今日股價下跌，但近期仍受市場關注。公司新藥BESREMi已向巴西衛生部衛生監督局申請新增原發性血小板過多症(ET)適應症，並獲墨西哥衛生風險保護聯邦委員會核准用於成人真性紅血球增多症(PV)。",
-        "analysis": "新藥在國際市場的適應症擴張與核准進度是藥華藥未來營收成長的關鍵驅動力，儘管短期股價波動，長期仍具潛力。",
-        "links": [
-          {
-            "label": "PChome 股市",
-            "url": "https://pchome.stock.megatime.com.tw/stock/sid6446.html"
           }
         ]
       }
