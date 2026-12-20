@@ -927,6 +927,46 @@
     ],
     "briefs": [
       {
+        "id": "br-Science_News_Facts_Updates_daily_57071-0",
+        "date": "2026-12-20",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "大規模研究證實富含原型植物的飲食可將脂肪肝與肝癌風險降低高達【30%】，有助推動[[+預防醫學]]與健康飲食市場發展。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57071"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57067-0",
+        "date": "2026-12-20",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "長期食用藍莓證實能顯著提升老年人腦部血流量達 [[+6%至7%]]，為血管健康與認知功能帶來正面助益。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57067"
+      },
+      {
+        "id": "br-Technology_News_Updates_56548-0",
+        "date": "2026-12-20",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "調查指出多數網站提供拒絕 Cookie 選項卻仍載入追蹤服務，資安防護 [[-漏洞]] 亟需改善。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56548"
+      },
+      {
+        "id": "br-Technology_News_Updates_56547-0",
+        "date": "2026-12-20",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "麻省理工學院最新研究發現，AI 資料中心的污染已可從太空清楚觀測，凸顯出 [[-人工智慧]] 基礎設施的快速擴張正對環境與能源消耗帶來嚴重挑戰。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56547"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1668527-0",
         "date": "2026-12-20",
         "industry": "科技硬體、AI 與衛星",
