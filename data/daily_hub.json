@@ -908,6 +908,46 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1668003-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "META",
+        "text": "Meta 將從 2027 年 1 月起為員工設立每月 [[+AI Token]] 預算，以精準控制內部人工智慧使用成本。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1667587-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "6G通訊架構由地面延伸至太空，帶動相關[[+衛星通訊]]供應鏈全面轉型以克服傳輸瓶頸。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/21/ground-to-space-communication-architecture-supply-chain-transformation-transmission-bottlenecks/"
+      },
+      {
+        "id": "br-Technology_News_Updates_56557-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "遊戲引擎開發商 Epic Games 計劃禁止在其產品上進行 [[+AI訓練]]，凸顯數位內容產權保護與人工智慧發展的最新衝突。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56557"
+      },
+      {
+        "id": "br-Technology_News_Updates_56555-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "新型大語言模型捨棄矩陣乘法，使 [[+AI節能技術]] 耗能大減96%並降低硬體門檻。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56555"
+      },
+      {
         "id": "br-venture_6676-0",
         "date": "2026-12-21",
         "industry": "總體經濟與美台股",
