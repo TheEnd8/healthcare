@@ -907,6 +907,42 @@
     "date": "2026-12-21",
     "items": [
       {
+        "id": "gd-1AMYDcDMbTalQZ-vnInU_XDWWdttji0dh-0",
+        "date": "2026-12-21",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 4,
+        "title": "長聯科技",
+        "ticker": "7986.TW",
+        "summary": "元大投顧發布醫療[[+AI機器人]]產業報告指出，全球實體AI市場將於2033年達到9,604億美元。長聯科技憑藉專利RAG醫學大腦與輕資產RaaS租賃模式，累計出貨近百台，具備強大臨床競爭力。",
+        "analysis": "受惠台灣醫療缺工與政府政策補助，長聯科技以訂閱制切入智慧醫療，營運成長動能備受期待。",
+        "links": [
+          {
+            "label": "元大",
+            "url": "https://drive.google.com/file/d/1AMYDcDMbTalQZ-vnInU_XDWWdttji0dh/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1TIDxBxvvoOLsNRZmyFheRglv-BrnuWjW-0",
+        "date": "2026-12-21",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 4,
+        "title": "台康",
+        "ticker": "6589.TW",
+        "summary": "🔺 台康前11個月營收達15.2億元，YoY+79.3%，3Q26獲利已轉正；EG1206A授權金約90%將於[[+2027至2028年]]集中兌現，且CDMO訂單能見度已確保超過一半。",
+        "analysis": "受惠法規簡化與多項生物相似藥推進，台康授權金與CDMO雙引擎將帶動中長期營運爆發，惟須留意人才招募與產能擴張進度。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1TIDxBxvvoOLsNRZmyFheRglv-BrnuWjW/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1OD7xJum-XBM-M6sTqQdqKeuvfdWb1T5w-0",
         "date": "2026-12-21",
         "industry": "科技硬體、AI 與衛星",
