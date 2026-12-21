@@ -907,6 +907,24 @@
     "date": "2026-12-21",
     "items": [
       {
+        "id": "gd-1OD7xJum-XBM-M6sTqQdqKeuvfdWb1T5w-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 3,
+        "title": "鴻碩",
+        "ticker": "3092.TW",
+        "summary": "鴻碩公布前三季EPS為 [[-3.41元]]，受消費性電子疲弱及原物料價格上漲影響，營運仍處於虧損；惟新能源產品如充電樁與儲能設備營收逆勢年增，布局逐步發酵。",
+        "analysis": "公司營運重心正由傳統3C訊號線轉向充電槍與儲能等新能源產品，優化產品組合。雖短期面臨營收下滑與客戶拉貨保守之挑戰，但2027年隨海外合作案推進，營運有望轉佳。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1OD7xJum-XBM-M6sTqQdqKeuvfdWb1T5w/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-13fD8Z6GYElGF-Su-4NwTOjP-PApuRS5m-0",
         "date": "2026-12-21",
         "industry": "生醫產業",
