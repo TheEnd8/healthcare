@@ -907,6 +907,42 @@
     "date": "2026-12-21",
     "items": [
       {
+        "id": "gd-16dpdRwwMh9cfEhxRwl70tq0UUHAeJGrj-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "從AI晶片升空到在軌推論，太空資料中心走到哪一步？",
+        "ticker": "—",
+        "summary": "🔺 隨著AI資料中心爆炸性成長面臨電力與土地限制，科技巨頭開始將運算搬至太空，如Starcloud用輝達H100在軌執行AI模型，Google與Planet Labs也進行[[+TPU]]測試推論。",
+        "analysis": "太空資料中心能減少對地面電網與廠房依賴，但仍需克服火箭發射成本、散熱、輻射與通訊傳輸限制，商業化進展取決於衛星互聯與設備穩定性。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/16dpdRwwMh9cfEhxRwl70tq0UUHAeJGrj/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1B2HnqVHt96g9cz9ruoMwxsokgE_6VTc4-0",
+        "date": "2026-12-21",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "帝亞吉歐與星座品牌",
+        "ticker": "DEO",
+        "summary": "AI浪潮下酒精飲料成資金避風港，聖誕與春節聚餐帶動烈酒銷量大增，高價酒因[[+品牌忠誠度]]高具防禦性。預估2026至2033年全球酒精飲料市場複合年化成長率達8.6%。",
+        "analysis": "帝亞吉歐（DEO）聚焦即飲調酒與Guinness轉型，財報表現穩健；星座品牌（STZ）Q2營收與EPS皆優於預期，疫情紅利消退後正進行業務瘦身，長線展望正向。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1B2HnqVHt96g9cz9ruoMwxsokgE_6VTc4/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1NYN4Jt7H0j3iRxkt110FJcqUoleGOPpC-0",
         "date": "2026-12-21",
         "industry": "科技硬體、AI 與衛星",
