@@ -907,6 +907,24 @@
     "date": "2026-12-21",
     "items": [
       {
+        "id": "gd-10noEymitw-_B5QikRUrd2f1xmBlIDJym-0",
+        "date": "2026-12-21",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "Apple iPhone 18 系列產品供應追蹤報告",
+        "ticker": "AAPL",
+        "summary": "摩根大通發布蘋果產品可用性追蹤報告，第15週全球 iPhone 18 Duo 交貨期降至 [[+3天]]，Pro 系列全球平均交貨期微幅上升至 2 天，整體系列在庫存與交貨期上已達健康平衡。",
+        "analysis": "iPhone 18 系列在迎接聖誕假期前夕交貨期回歸常態，顯示蘋果供應鏈產能與終端需求完美對應，有助於保障 12 月季度之營收與出貨表現，維持正向看法。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/10noEymitw-_B5QikRUrd2f1xmBlIDJym/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1iEYlGscty9BRHnrFV1pGPLGjLeasY5hL-0",
         "date": "2026-12-21",
         "industry": "消費、零售與傳產",
