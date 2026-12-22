@@ -907,6 +907,24 @@
     "date": "2026-12-22",
     "items": [
       {
+        "id": "gd-1J-T5gmVjY-jfHKix0Rw7bPrtSoo-KCaQ-0",
+        "date": "2026-12-22",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 5,
+        "title": "藥華藥",
+        "ticker": "6446.TW",
+        "summary": "🔺 藥華藥 2026 年營運維持高成長，11 月營收連五月創高；美國 Ropeg 筆型注射器上市推廣順利，ET 適應症獲美 FDA 全線核准，[[+整體滲透率]]加速攀升。",
+        "analysis": "受惠自研自銷策略奏效及適應症拓展，毛利率維持高檔。法人上修 2027 年用藥人數預估，帶動營收與獲利持續擴張，維持增加持股評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1J-T5gmVjY-jfHKix0Rw7bPrtSoo-KCaQ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1txRZK4SFHBFu8pOwDK2F0mYyKdhLTtl--0",
         "date": "2026-12-22",
         "industry": "科技硬體、AI 與衛星",
