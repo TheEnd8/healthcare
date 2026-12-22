@@ -907,6 +907,24 @@
     "date": "2026-12-22",
     "items": [
       {
+        "id": "gd-1txRZK4SFHBFu8pOwDK2F0mYyKdhLTtl--0",
+        "date": "2026-12-22",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "龍德造船",
+        "ticker": "6753.TW",
+        "summary": "龍德造船1-9M26營收42.59億元、EPS 9.13元已超越2025全年，毛利率受惠沱江艦量產提升至37.4%。待執行在手訂單約82億元，其中新造船約20億元。公司看好 [[+未來十年造船需求大於供給]]，六廠北棟已投產使年產值倍增至100億元。",
+        "analysis": "六廠北棟投產帶動產能倍增，且積極布局無人艇與水面無人船等新應用；惟短期新造船訂單銜接面臨空窗，且沱江艦專案結束後毛利率可能回落，後續須觀察國內政府標案釋出進度。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1txRZK4SFHBFu8pOwDK2F0mYyKdhLTtl-/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1cmYzu7L-3o3C9XQNSDYpEvcbdD5rjM4S-0",
         "date": "2026-12-22",
         "industry": "消費、零售與傳產",
