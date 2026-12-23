@@ -907,6 +907,24 @@
     "date": "2026-12-23",
     "items": [
       {
+        "id": "gd-1caZ-W2H6RUfWDC46UKwloGmvYAN9jHxD-0",
+        "date": "2026-12-23",
+        "industry": "消費、零售與傳產",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "達麗",
+        "ticker": "6177.TW",
+        "summary": "🔺 達麗因建案取照時間延後，下修[[+2026年EPS]]至7.20元；2027年4案完工預期不變，EPS估9.30元續創歷史新高，並購置美國商辦增添穩定租金收益。",
+        "analysis": "建案交屋時程雖遞延造成短線獲利下修，但預售銷售率維持穩健且殖利率具吸引力，維持增加持股評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1caZ-W2H6RUfWDC46UKwloGmvYAN9jHxD/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1kteZK7Maf9xwr0Actn12nk_KzDz5JbIg-0",
         "date": "2026-12-23",
         "industry": "科技硬體、AI 與衛星",
