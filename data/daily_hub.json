@@ -904,8 +904,128 @@
     ]
   },
   {
+    "date": "2026-12-24",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-stockbot_9302-0",
+        "date": "2026-12-24",
+        "industry": "消費、零售與傳產",
+        "country": "GL",
+        "ticker": "IMB",
+        "text": "奧馳亞與日本菸草聯手將帝國菸草收購價提高至 [[+400億美元]]，激勵其股價大漲超過7%。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9302"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57123-0",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家發現阻斷胰臟癌細胞自噬作用能提高化療敏感度，合併療法顯著抑制[[+腫瘤生長]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57123"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57122-0",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家利用 fMRI 與機器學習成功在 [[+1至3歲]] 幼兒中檢測出自閉症神經特徵，為早期醫療介入帶來重大突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57122"
+      },
+      {
+        "id": "br-Technology_News_Updates_56617-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "Anthropic 警告人工智慧可能削弱兒童思考能力，引發外界對 [[-AI教育應用]] 的潛在風險關注。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56617"
+      },
+      {
+        "id": "br-Technology_News_Updates_56616-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "ORCL",
+        "text": "甲骨文為重金押注 [[-人工智慧]] 轉型，傳出計畫大舉裁員超過 41,000 人，將總人力縮減至 10 萬人以下。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56616"
+      },
+      {
+        "id": "br-Technology_News_Updates_56613-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究指出 [[-人工智慧]] 對全球氣候環境造成的破壞與碳排放比預期更嚴重，恐增加科技業能源轉型壓力。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56613"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "items": [
+      {
+        "id": "tg-biopharm_T_110496-2",
+        "date": "2026-12-23",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "NeOnc Technologies Holdings",
+        "ticker": "NTHI",
+        "summary": "🔺 鼻噴新藥NEO100獲[[+加速審查]]潛力，將與FDA會面。",
+        "analysis": "若順利透過反應率取得加速批准，將大幅縮短星形細胞瘤藥物上市時程。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110496"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110496-1",
+        "date": "2026-12-23",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Cellectar Biosciences",
+        "ticker": "CLRB",
+        "summary": "🔺 放射療法個案達[[+完全緩解]]，無惡化存活期達29.6個月。",
+        "analysis": "雖僅為單一病例，但顯示難治型淋巴瘤治療潛力，有助支撐後續三期試驗。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110496"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110496-0",
+        "date": "2026-12-23",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "VivoSim Labs / Equillium",
+        "ticker": "VIVS / EQ",
+        "summary": "🔺 雙方達成[[+策略研究合作]]，利用3D結腸模型評估EQ504療效。",
+        "analysis": "結合AI與人體模型有助於優化劑量反應並加速早期臨床開發。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110496"
+          }
+        ]
+      },
       {
         "id": "gd-1caZ-W2H6RUfWDC46UKwloGmvYAN9jHxD-0",
         "date": "2026-12-23",
@@ -1160,6 +1280,36 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670282-0",
+        "date": "2026-12-23",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "人工智慧將想法轉化為軟體的速率超越人類，開發團隊全面以目標取代長期產品藍圖，加速邁入 [[+軟體奇點]]。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/23/entering-the-software-singularity/"
+      },
+      {
+        "id": "br-tech_4244-0",
+        "date": "2026-12-23",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "EU",
+        "ticker": "UBER",
+        "text": "小馬智行傳出將攜手 Uber 在柏林推出自動駕駛計程車服務，加速 [[+自動駕駛]] 技術進軍歐洲市場。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4244"
+      },
+      {
+        "id": "br-tech_4243-0",
+        "date": "2026-12-23",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "EU",
+        "ticker": "—",
+        "text": "英格蘭與威爾斯就業法庭針對AI訴訟潮發布官方提示詞指南，盼藉此緩解 [[+法務科技]] 系統的行政壓力。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4243"
+      },
       {
         "id": "br-chnews_tw-https___technews_tw__p_1670276-0",
         "date": "2026-12-23",
@@ -15135,394 +15285,6 @@
         "text": "傳副總裁Kimberly Powell請假並自論壇講者名單移除。",
         "source": "快訊",
         "url": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "updatedAt": "2026-12-02 16:37",
-    "items": [
-      {
-        "id": "2026-12-02-0-879",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "汎銓",
-        "ticker": "6830.TW",
-        "summary": "汎銓公布11月合併營收達[[+2.76億元創歷史新高]]，月增8.2％、年增33.09％；累計前11月營收同步改寫同期新高。受惠先進製程與AI晶片分析需求強勁，[[+海外營收占比達42％]]，AI客戶專區與矽光子業務持續挹注動能。",
-        "analysis": "受惠全球半導體先進製程與埃米世代製程分析需求擴張，加上四大市場海外據點效益顯現，整體營運保持強勁成長，[[+營運成長動能延續]]。",
-        "links": [
-          {
-            "label": "Service IR Trust",
-            "url": "mailto:service15@ir-trust.tw"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-2-597",
-        "date": "2026-12-02",
-        "industry": "科技硬體與AI",
-        "bioType": "",
-        "country": "US",
-        "importance": 5,
-        "title": "輝達",
-        "ticker": "NVDA",
-        "summary": "執行長黃仁勳完成長達 [[+11小時國會閉門聽證會]]，針對與中國間之爭議與國安疑慮做出說明，引發兩黨議員高度關注與後續效應。",
-        "analysis": "高層面臨 [[-美國國會嚴格審查與國家安全質疑]]，相關調查進展與高層人事變動可能對公司治理與市場信心帶來短期干擾。",
-        "links": [
-          {
-            "label": "TradeWatcher",
-            "url": "https://t.me/stockbot/9221"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-1-905",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "TW",
-        "importance": 4,
-        "title": "磐石醫藥",
-        "ticker": "—",
-        "summary": "磐石醫藥預計 [[+12月底登錄興櫃]]。旗下低醣廣效疫苗RBM001已完成美一期臨床試驗並證實安全性與療效，將尋求國際大藥廠授權合作。",
-        "analysis": "翁啟惠醣科學技術商品化推進，旗下糖優化抗體與醣免疫檢查點調節劑預計於 [[+2028年起陸續推進IND]]，具備長線生醫研發價值。",
-        "links": [
-          {
-            "label": "生策會",
-            "url": "https://innoaward.taiwan-healthcare.org/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-0-638",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "汎銓",
-        "ticker": "6830.TW",
-        "summary": "汎銓公告11月合併營收達 [[+2.76億元]]，月增8.2%、年增33.09%，創單月歷史新高紀錄。累計1至11月合併營收達 [[+25.04億元]] 同步改寫同期新高。受惠先進製程、AI晶片需求增加，海外營收占比達42%。",
-        "analysis": "受惠全球半導體先進製程與AI晶片演進，高階材料與故障分析需求強勁。海外據點效益展現，加上 [[+AI客戶專區與矽光子業務]] 挹注，營運保持強勁成長動能。",
-        "links": [
-          {
-            "label": "Service IR Trust",
-            "url": "http://www.msscorps.com"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-4-916",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "櫃買掛牌公司衝900家，寫下資本市場發展重要里程碑",
-        "ticker": "—",
-        "summary": "櫃買中心掛牌家數持續攀升，即將突破900家規模，涵蓋生醫、半導體與各類特色產業，顯示臺灣資本市場對中小企業與新創產業的籌資功能日益健全。",
-        "analysis": "櫃買市場持續擴容有助於形塑更完整的產業聚落，特別對於生醫與科技新創企業提供穩健的早期至成長期資金活水，增強整體市場流動性與吸引力。",
-        "links": [
-          {
-            "label": "台灣生物產業發展協會",
-            "url": "https://www.digitalpartnering.com/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-3-915",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "TW",
-        "importance": 4,
-        "title": "磐石醫藥預計12月底登錄興櫃，旗下廣效疫苗推進國際授權",
-        "ticker": "—",
-        "summary": "磐石醫藥預計於12月底登錄興櫃。旗下低醣廣效疫苗RBM001已完成美國一期臨床試驗，證實安全性與療效，未來將積極尋求國際大藥廠授權或共同開發。",
-        "analysis": "結合翁啟惠院士的醣科學技術，磐石醫藥具備高度技術壁壘。隨著興櫃挂牌在即及一期臨床告捷，有利於吸引法人資金並加速國際大廠授權談判進程。",
-        "links": [
-          {
-            "label": "生策會",
-            "url": "https://innoaward.taiwan-healthcare.org/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-2-757",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "TW",
-        "importance": 4,
-        "title": "葡萄王砸5億元布局馬來西亞，打造東協營運基地",
-        "ticker": "1707.TW",
-        "summary": "葡萄王宣佈為打造東協策略營運中心，與馬來西亞地產開發商綠盛世簽署土地買賣合約，取得雪蘭莪州綠盛世產業園土地，中長期將投入約新台幣4.98億元建立東南亞製造與營運基地。",
-        "analysis": "此舉標誌著葡萄王積極拓展海外市場，透過設立在地製造與營運中心，降低供應鏈風險並深化東南亞保健品市場滲透率，有助於中長期營收多元化發展。",
-        "links": [
-          {
-            "label": "生策會",
-            "url": "https://innoaward.taiwan-healthcare.org/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-1-209",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "TW",
-        "importance": 4,
-        "title": "長聖前11月營收突破10億元，今年營收將創新高",
-        "ticker": "6712.TW",
-        "summary": "細胞治療大廠長聖公布最新營運表現，受惠於特管辦法與細胞新藥業務穩健成長，累計前11月營收已突破10億元大關，全年營收確定將再創歷史新高。",
-        "analysis": "長聖在細胞治療領域具備規模經濟與獲利實績，隨著產能擴充及臨床進展推進，基本面表現強勁，為國內再生醫療產業的重要風向球。",
-        "links": [
-          {
-            "label": "台灣生物產業發展協會",
-            "url": "https://www.digitalpartnering.com/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-0-591",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "TW",
-        "importance": 4,
-        "title": "安宏生醫獲緯創GPU算力支持，兩項AI新藥挺進臨床",
-        "ticker": "—",
-        "summary": "安宏生醫獲得科技大廠緯創的GPU算力支援，運用人工智慧加速新藥研發，目前旗下兩項AI新藥已順利挺進臨床試驗階段，展現跨界技術合作的具體成效。",
-        "analysis": "AI結合生醫為近年產業發展主流，安宏生醫透過緯創的硬體與算力奧援，大幅縮短新藥開發時程並提升靶點命中率，有助於加速推進臨床里程碑，提升整體估值潛力。",
-        "links": [
-          {
-            "label": "台灣生物產業發展協會",
-            "url": "https://www.digitalpartnering.com/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-0-392",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "US",
-        "importance": 5,
-        "title": "美股 12 月開紅盤，AI 交易熱潮再起帶動那指與標普反彈",
-        "ticker": "NVDA、美股大盤",
-        "summary": "1. 美股在 12 月首個交易日迎來開門紅，AI 交易熱潮再度點燃市場情緒，輝達等大型晶片股持續強勢反彈，帶動標普 500 指數與那斯達克指數走高。",
-        "analysis": "2. 年底通常為美股季節性偏強期間，機構資金重新配置有助於科技股與半導體族群延續反彈動能，但仍需密切關注總經數據與聯準會政策走向。",
-        "links": [
-          {
-            "label": "鉅亨網",
-            "url": "https://news.cnyes.com/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-1-877",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "高力 8996.TW 與富喬 1815.TW 獲得券商研報覆蓋，聚焦基本面動能",
-        "ticker": "1815.TWO",
-        "summary": "1. 凱基證券與各大法人近期針對台股供應鏈發布最新研究報告，重點涵蓋高力 8996.TW 及富喬 1815.TW 等個股，分析其在AI伺服器散熱與高階玻纖布的需求前景。",
-        "analysis": "2. 隨著伺服器液冷散熱及高階電子級玻纖布需求持續成長，相關供應鏈廠商業績具備實質基本面支撐。",
-        "links": [
-          {
-            "label": "凱基證券研報",
-            "url": "https://drive.google.com/file/d/15ERBWU01yuTQ2AbFonmHU0D-iG5ijj3w/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-2-210",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "南亞與印能科技等供應鏈動態備受關注，半導體與載板需求回溫",
-        "ticker": "南亞 1303.TW、印能科技 7734.TW",
-        "summary": "1. 財報狗與各大法人關注南亞、印能科技等供應鏈最新動態，受惠於半導體先進封裝與載板需求增溫，相關企業營運展現韌性。",
-        "analysis": "2. AI 晶片需求強勁帶動先進封裝與散熱需求持續擴張，相關供應鏈有望在第四季至明年首季維持穩健訂單能見度。",
-        "links": [
-          {
-            "label": "財報狗新聞",
-            "url": "https://statementdog.com/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-3-444",
-        "date": "2026-12-02",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "TW",
-        "importance": 3,
-        "title": "美喆-KY 8466.TW 受邀舉辦法人說明會，說明最新營運成果",
-        "ticker": "美喆-KY 8466.TW",
-        "summary": "1. 美喆-KY 8466.TW 受邀參加國票證券舉辦之法人說明會，向市場法人分享最新營運成果與全球廠區佈局進展。",
-        "analysis": "2. 隨著歐美客戶庫存調整告一段落，塑膠地板與建材需求逐漸回穩，法人關注其毛利率回升與新產能貢獻。",
-        "links": [
-          {
-            "label": "IR Trust 邀請函",
-            "url": "http://www.mjig.com/"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-4-149",
-        "date": "2026/12/02",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "GL",
-        "importance": 4,
-        "title": "鼎晉生技",
-        "ticker": "7876.TW",
-        "summary": "凱基證券發布針對鼎晉生技 7876.TT 之研究報告，深入評估其生技新藥與核心產品線之開發進度與潛在市場價值。",
-        "analysis": "研究報告指出其在特定適應症之臨床與研發具備潛在推進動能，建議投資人持續追蹤後續臨床試驗里程碑及藥監溝通進度。",
-        "links": [
-          {
-            "label": "凱基證券研究報告",
-            "url": "https://drive.google.com/file/d/1kPGRWa9uGgCBTSBn3yhDbDyuaGAsh7CI/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "2026-12-02-5-548",
-        "date": "2026/12/02",
-        "industry": "生醫產業",
-        "bioType": "重大政策",
-        "country": "GL",
-        "importance": 4,
-        "title": "鼎晉生技研發進展與新藥資產評估",
-        "ticker": "7876.TW",
-        "summary": "凱基證券發布針對鼎晉生技 7876.TT 的深入研究報告，解析其核心生技資產之臨床試驗規劃與未來商業化潛力。 隨著生技產業逐漸走向實質基本面檢驗，法人機構對於未上市櫃或興櫃生技公司的研報覆蓋更加聚焦於臨床數據真實性與財務實力。",
-        "analysis": "有助於資本市場建立對該公司技術平台之合理估值模型，並吸引機構投資人關注台灣新藥研發實力。 預期公司將依臨床進度逐步推進管線，未來關鍵臨床數據讀出將是決定估值重估的核心催化劑。",
-        "links": [
-          {
-            "label": "凱基證券研究報告",
-            "url": "https://drive.google.com/file/d/1kPGRWa9uGgCBTSBn3yhDbDyuaGAsh7CI/view?usp=drivesdk"
-          }
-        ]
-      }
-    ],
-    "briefs": [
-      {
-        "id": "br-venture_6656-0",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "市場定價聯準會年底前升息一碼機率達 [[+95%]]，帶動總體經濟與利率走勢持續受到高度關注。",
-        "source": "Venture",
-        "url": "https://t.me/venture/6656"
-      },
-      {
-        "id": "tgb-stockbot_9222-0",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "🔻 華爾街預期 [[-AI熱潮消退]] 將使2027年美國經濟成長放緩，且聯準會面臨持續升息與 [[-通膨居高不下]] 的挑戰。",
-        "source": "@stockbot",
-        "url": "https://t.me/stockbot/9222"
-      },
-      {
-        "id": "tgb-stockbot_9221-0",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "NVDA",
-        "text": "🔻 輝達執行長黃仁勳結束 11 小時國會閉門聽證，因 [[-國家安全疑慮]] 引發部分議員 [[-不滿]]，後續將赴參議院作證。",
-        "source": "@stockbot",
-        "url": "https://t.me/stockbot/9221"
-      },
-      {
-        "id": "tgb-stockbot_9220-0",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "NVDA",
-        "text": "🔻 NVIDIA 醫療副總裁 Kimberly Powell 傳出請假並退出多場公開活動，引發市場對[[--高層人事變動]]的關注。",
-        "source": "@stockbot",
-        "url": "https://t.me/stockbot/9220"
-      },
-      {
-        "id": "b-2026-12-02-5",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "彭博美元指數自高點回落，[[+選擇權交易員]]對美元續漲存疑。",
-        "source": "TradeWatcher",
-        "url": "https://t.me/stockbot/9218"
-      },
-      {
-        "id": "b-2026-12-02-3",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "NVDA",
-        "text": "執行長黃仁勳完成[[+美國國會閉門聽證]]釐清相關爭議。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56190"
-      },
-      {
-        "id": "b-2026-12-02-2",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "MRKR",
-        "text": "Marker Therapeutics獲得[[+420萬美元]]非稀釋性政府補助。",
-        "source": "InvestBio",
-        "url": "https://t.me/biopharm_T/110351"
-      },
-      {
-        "id": "b-2026-12-02-3",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "BIAF",
-        "text": "bioAffinity 獲得加拿大專利授權 [[+保護siRNA技術]]。",
-        "source": "InvestBio",
-        "url": "https://t.me/biopharm_T/110350"
-      },
-      {
-        "id": "b-2026-12-02-2",
-        "date": "2026-12-02",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "TPST",
-        "text": "Tempest Therapeutics 公布 [[+DELIVER-1一期試驗]] 早期正向數據。",
-        "source": "InvestBio",
-        "url": "https://t.me/biopharm_T/110347"
-      },
-      {
-        "id": "b-2026-12-02-1",
-        "date": "2026-12-02",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "美國聯準會將於 [[+停止處理加幣及外國支票]]。",
-        "source": "WorldNews",
-        "url": "https://t.me/worldnews/79517"
-      },
-      {
-        "id": "b-2026-12-02-0",
-        "date": "2026-12-02",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "AAPL",
-        "text": "蘋果指控 [[+OpenAI竊取481項機密]] 並點名硬體主管。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56191"
       }
     ]
   }
