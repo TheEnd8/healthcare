@@ -907,6 +907,24 @@
     "date": "2026-12-23",
     "items": [
       {
+        "id": "gd-1FvixoqzVvBUYfnoa3ryxIjO46rcNuaSK-0",
+        "date": "2026-12-23",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "TW",
+        "importance": 4,
+        "title": "長聯科技",
+        "ticker": "7986.TW",
+        "summary": "元大投顧發布長聯科技深度報告，指出其推出生成式AI照護機器人愛寶，具備環境導覽、衛教諮詢與自動交班等功能，已出貨近百台並將於12月24日登錄興櫃。公司採輕資產委外與 [[+RaaS租賃]] 訂閱制為主，搭上政策紅利迅速拓展。",
+        "analysis": "少子高齡化與護理缺工引發關床危機，長聯科技憑藉地端專利RAG醫學大腦與多項國際資安認證，精準切入醫院非核心庶務。其商業模式具備明確投資報酬率，長期成長動能備受期待。",
+        "links": [
+          {
+            "label": "元大",
+            "url": "https://drive.google.com/file/d/1FvixoqzVvBUYfnoa3ryxIjO46rcNuaSK/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1pPtj7GhkrfC-MCeT271JWfF7php_s2Rq-0",
         "date": "2026-12-23",
         "industry": "科技硬體、AI 與衛星",
