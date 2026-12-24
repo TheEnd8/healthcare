@@ -905,8 +905,341 @@
   },
   {
     "date": "2026-12-24",
-    "items": [],
+    "items": [
+      {
+        "id": "tg-biopharm_T_110500-7",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Cellectar Biosciences Inc.",
+        "ticker": "CLRB",
+        "summary": "🔺 復發性原發性中樞神經系統淋巴瘤個案達成[[+完全緩解]]。",
+        "analysis": "難治型血液腫瘤展現顯著療效與良好耐受性。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-6",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Jade Biosciences Inc.",
+        "ticker": "JBIO",
+        "summary": "🔹 JADE101展開EVERGREEN[[+三期收案投藥]]。",
+        "analysis": "積極推進自體免疫腎病適應症，臨床開發步調穩健。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-5",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "NeOnc Technologies Holdings Inc.",
+        "ticker": "NTHI",
+        "summary": "🔺 NEO100獲FDA支持具備[[+加速審查路徑]]，準備展開會議更新。",
+        "analysis": "腦瘤創新治療展現療效優勢，法規溝通具建設性。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-4",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Abivax SA",
+        "ticker": "ABVX",
+        "summary": "🔺 Obefazimod治療潰瘍性結腸炎已向FDA[[+遞交新藥申請]]。",
+        "analysis": "長期緩解數據表現優異，成功挺進NDA審查階段。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-3",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Neurocrine Biosciences Inc.",
+        "ticker": "NBIX",
+        "summary": "🔹 NBI-1117567治療阿茲海默症已完成[[+首位患者投藥]]。",
+        "analysis": "早期神經退化性疾病管線穩健推進，具備長期潛力。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-2",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "COMPASS Pathways Plc",
+        "ticker": "CMPS",
+        "summary": "🔺 COMP360治療難治型憂鬱症獲PDUFA[[+優先審查]]，預計2027年7月4日決審。",
+        "analysis": "精神神經領域重磅藥物審查推進中，市場關注度高。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-1",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "Vera Therapeutics Inc.",
+        "ticker": "VERA",
+        "summary": "🔺 TRUTAKNA獲FDA給予[[+優先審查資格]]，PDUFA預定日期為2027年5月3日。",
+        "analysis": "IgA腎病新藥邁向完整藥證審查，商業化前景持續看好。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110500-0",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "MediciNova Inc.",
+        "ticker": "MNOV",
+        "summary": "🔻 COMBAT-ALS二期/三期試驗[[+主要終點未達標]]，次群體分析未達統計顯著。",
+        "analysis": "ALS適應症開發受挫，短期內管線價值面臨重估壓力。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110500"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110499-5",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Enlivex Therapeutics",
+        "ticker": "ENLV",
+        "summary": "🔹 董事會批准 [[+1拆5]] 反向股票分割案，預計於 12 月底正式生效。",
+        "analysis": "藉由減少發行股數來維持上市合規性，為多數小型生技股常見之資本調整操作。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110499"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110499-4",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Cellectar Biosciences",
+        "ticker": "CLRB",
+        "summary": "🔺 獲 Maxim Group 維持買進評等，目標價調整為 3 美元並具[[+潛在漲幅空間]]。",
+        "analysis": "儘管目標價下調，機構仍給予正向評價，看好其技術平台潛力。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110499"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110499-3",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "MiMedx Group",
+        "ticker": "MDXG",
+        "summary": "🔺 併購 Sanara 案獲 FTC 終止等待期，[[+滿足最後監管條件]]即將完成交易。",
+        "analysis": "雙方結合將擴大在手術再生醫學領域之規模與市場優勢。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110499"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110499-2",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 4,
+        "title": "MediciNova",
+        "ticker": "MNOV",
+        "summary": "🔻 MN-166 治療漸凍症之二期三期臨床試驗[[--主要終點未達標]]。",
+        "analysis": "試驗結果未能展現顯著統計學差異，主要適應症開發遭遇重大挫敗。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110499"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110499-1",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Matinas BioPharma",
+        "ticker": "MTNB",
+        "summary": "🔹 宣佈 550 萬美元私募融資，並[[+終止]]與 GH Power 的合併案以調整營運重心。",
+        "analysis": "透過私募補充現金部位，並推進抗真菌候選藥物資產出售計畫，調整短期財務結構。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110499"
+          }
+        ]
+      },
+      {
+        "id": "tg-biopharm_T_110499-0",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "bioType": "公司動態",
+        "country": "US",
+        "importance": 3,
+        "title": "Vistagen Therapeutics",
+        "ticker": "VTGN",
+        "summary": "🔹 宣布實施 [[+1拆30]] 反向股票分割，藉此重新符合那斯達克最低標價要求。",
+        "analysis": "透過股份合併降低流通股數以拉抬股價，短期內為合規之舉，實質基本面無重大改變。",
+        "links": [
+          {
+            "label": "BioPharm",
+            "url": "https://t.me/biopharm_T/110499"
+          }
+        ]
+      }
+    ],
     "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1669545-0",
+        "date": "2026-12-24",
+        "industry": "消費、零售與傳產",
+        "country": "GL",
+        "ticker": "—",
+        "text": "連鎖餐廳開始導入人工智慧演算法進行即時動態定價，為餐飲零售業帶來全新的[[+科技應用]]模式。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/24/dennys-hit-with-class-action-alleging-pricing-software-gouges-customers/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670312-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "2330",
+        "text": "台積電董事逆勢加碼自家ADR，釋放對市場與 [[+AI需求]] 的信心訊號。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/24/tsmc-directors-increase-holdings-of-company-adrs-bucking-the-trend/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1669360-0",
+        "date": "2026-12-24",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國官方 AI 就業追蹤顯示目前未出現大規模裁員，但 [[-初階文書工作]] 面臨結構性改造壓力。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670301-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "美中貿易休戰延長，輝達領軍半導體股強彈，帶動美股全面收紅，激勵 [[+AI晶片]] 供應鏈信心。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1669517-0",
+        "date": "2026-12-24",
+        "industry": "總體經濟與美台股",
+        "country": "TW",
+        "ticker": "—",
+        "text": "央行宣佈升息[[+半碼]]並鬆綁房市信用管制，相關措施自 18 日起實施，換屋族資金壓力可望獲得減輕。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/24/taiwan-housing-market-faces-three-positives-and-one-negative/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1669393-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "量子運算發展將採逐步演進而非爆發式成長，企業觀望恐將面臨 [[-技術落後]] 的高昂代價。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/24/quantum-computing-no-chatgpt-moment-enterprises-should-not-wait/"
+      },
+      {
+        "id": "br-Technology_News_Updates_56621-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "因應 AI 網路攻擊風險升高，海外當局呼籲提前做好防備，凸顯 [[-資安]] 威脅對全球基礎設施的隱憂。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56621"
+      },
+      {
+        "id": "br-Technology_News_Updates_56619-0",
+        "date": "2026-12-24",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "ORCL",
+        "text": "甲骨文因過度依賴債務擴張AI投資，導致創辦人身價大幅縮水 [[-AI債務風險]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56619"
+      },
       {
         "id": "br-stockbot_9302-0",
         "date": "2026-12-24",
