@@ -907,6 +907,24 @@
     "date": "2026-12-24",
     "items": [
       {
+        "id": "gd-17YYU4XbgFTvSvhu2SC2pNLJ0qwEkmvKD-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "信驊",
+        "ticker": "5274.TW",
+        "summary": "🔺 信驊公布1Q27財測營收達[[+73至75億元]]，季增7至14%，高於先前預期；毛利率為67至68%，已反映2027年起部分製造相關攤銷費用改列營業成本之影響。2Q27新OSAT產能將全面開出，供應可望恢復正常。",
+        "analysis": "受惠Agentic AI需求強勁，交換器與伺服器周邊設備用量超出預期，2027年AST2700放量帶動成長。凱基上修2026至2028年EPS預估，惟考量營收成長高點落在4Q26，評價本益比自50倍調降至35倍，目標價修至13800元，維持增加持股評等。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/17YYU4XbgFTvSvhu2SC2pNLJ0qwEkmvKD/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-130VydlzmfMPMmuW2ZeWt1FkATWOW-ykp-0",
         "date": "2026-12-24",
         "industry": "消費、零售與傳產",
