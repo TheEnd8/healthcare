@@ -1161,6 +1161,76 @@
     ],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1670769-0",
+        "date": "2026-12-24",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "因應電網建設落後於用電需求，美國移動式儲能租賃市場快速崛起，帶動 [[+能源基礎設施]] 新商機。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/24/power-demand-rise-mobile-energy-storage-rental-opportunities/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670575-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國出口管制新規將日韓列入 [[+A:5]]、台灣列入 A:6，中國則落入 D 組，全面牽動全球半導體與科技供應鏈布局。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/24/us-bis-ear-trade-number/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670715-0",
+        "date": "2026-12-24",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "HOOD",
+        "text": "四大券商 AI 聊天機器人與代理於 [[+200萬]] 名客戶中普及，帶動交易熱度但實際報酬尚待觀察。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670704-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "三星透過擴大供應與加速產品迭代，預期將在 [[+2027年]] 重返 HBM 營收全球第一。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/24/samsung-expected-regain-top-hbm-revenue-2027/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670687-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "—",
+        "text": "美中貿易雖休戰但晶片監管持續深入供應鏈，[[-半導體產業]]將迎來更嚴格的合規新挑戰。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/24/ai-supply-chain-faces-new-compliance-challenges/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57127-0",
+        "date": "2026-12-24",
+        "industry": "生醫產業",
+        "country": "US",
+        "ticker": "—",
+        "text": "康乃狄克州廢除宗教疫苗豁免後，幼兒園麻疹腮腺炎德國麻疹混合疫苗接種率升至 [[+98.2%]]，優於先前預期趨勢。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57127"
+      },
+      {
+        "id": "br-Technology_News_Updates_56627-0",
+        "date": "2026-12-24",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AMZN",
+        "text": "亞馬遜因調查顯示兒童 AI 玩具存在安全疑慮而緊急下架產品，凸顯出智慧硬體監管的 [[-潛在法規風險]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56627"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1669545-0",
         "date": "2026-12-24",
         "industry": "消費、零售與傳產",
