@@ -908,6 +908,56 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-Science_News_Facts_Updates_daily_57159-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家成功設計出能引導礦物結晶生長的新型蛋白質，克服傳統限制實現[[+生技醫療]]材料的精準生長突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57159"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57158-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究成功透過人工設計蛋白質引導特定晶體生長，突破傳統技術限制，未來將有利於推動[[+生醫材料]]技術發展。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57158"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57155-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家發現大腦接收營養內容的新神經路徑，有望為 [[+代謝疾病治療]] 提供全新方向。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57155"
+      },
+      {
+        "id": "br-Technology_News_Updates_56668-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AMD",
+        "text": "AMD 透過精簡 Linux 核心程式碼，使多代 CPU 的特定記憶體運算效能獲得 [[+顯著提升]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56668"
+      },
+      {
+        "id": "br-Technology_News_Updates_56667-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AMD",
+        "text": "AMD 舊款處理器透過移除部分 Linux 程式碼，實現特定記憶體運算速度提升達 [[+8%]] 的優化效果。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56667"
+      },
+      {
         "id": "br-stockbot_9306-0",
         "date": "2026-12-26",
         "industry": "總體經濟與美台股",
@@ -962,6 +1012,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-stockbot_9305-0",
+        "date": "2026-12-25",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "美國將立法禁止輝達高階 AI 晶片銷往中國，市場擔憂相關 [[-科技供應鏈]] 遭受實質衝擊。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9305"
+      },
       {
         "id": "br-tech_4251-0",
         "date": "2026-12-25",
