@@ -904,6 +904,42 @@
     ]
   },
   {
+    "date": "2026-12-26",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-stockbot_9306-0",
+        "date": "2026-12-26",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "比特幣因假期交易清淡重返 [[+50000美元]]，美國現貨ETF在平安夜錄得逾2.8億美元淨流入。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9306"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57153-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究指出發炎標記物 IL-8 濃度上升與認知功能退化高度相關，有望為阿茲海默症與失智症治療帶來 [[+新藥研發]] 突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57153"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57152-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "長期研究顯示血液發炎標記 IL-8 濃度與 [[+失智症風險]] 呈正相關，為早期預防與診斷提供新方向。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57152"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "items": [
       {
@@ -926,6 +962,46 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-tech_4251-0",
+        "date": "2026-12-25",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "教宗於聖誕文告中警告 AI 風險與經濟利益至上的現象，引發社會對 [[-AI倫理]] 爭議的廣泛關注。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4251"
+      },
+      {
+        "id": "br-tech_4250-0",
+        "date": "2026-12-25",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "安全研究發現 iPhone 存有 AirDrop 漏洞，官方已釋出更新修復風險，建議使用者盡速升級以防範 [[-資安威脅]]。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4250"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57149-0",
+        "date": "2026-12-25",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究顯示過量攝取蛋白質增加的體重多為水分而非新肌肉，挑戰市場上的蛋白補充劑 [[-負向]] 迷思。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57149"
+      },
+      {
+        "id": "br-Technology_News_Updates_56658-0",
+        "date": "2026-12-25",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國國防部無限期禁止美軍採購中國品牌的 3D 列印設備，衝擊相關硬體供應鏈的 [[-國防採購]] 業務。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56658"
+      },
       {
         "id": "br-chnews_tw-https___technews_tw__p_1671064-0",
         "date": "2026-12-25",
@@ -14734,511 +14810,6 @@
         "text": "傳出可靠消息指稱 [[-ECC P-256]] 加密標準遭到破解，恐對全球資安與加密基礎設施帶來重大隱患。",
         "source": "TechNews",
         "url": "https://t.me/Technology_News_Updates/56242"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "items": [
-      {
-        "id": "tg-biopharm_T_110375-5",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "MIRA Pharmaceuticals",
-        "ticker": "MIRA",
-        "summary": "🔺 公布 MIRA-55 良好臨床前穩定性與 [[+GMP製程]] 完成。",
-        "analysis": "為 2027 年 IND 遞交奠定基礎，實質估值爆發仍需等待臨床數據。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110375"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110375-4",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "Valion Bio",
-        "ticker": "VBIO",
-        "summary": "🔹 計劃關閉 CDMO 單元以 [[+降低50%開支]]，延長現金流並尋求資產買家。",
-        "analysis": "有效減緩現金消耗並聚焦核心資產，但市場評價仍看資產出售與臨床進展。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110375"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110375-3",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 2,
-        "title": "60 Degrees Pharmaceuticals",
-        "ticker": "SXTP",
-        "summary": "🔹 重組合約解決千萬美元或有里程碑，提升 [[+戰略靈活性]]。",
-        "analysis": "減輕歷史財務負擔，長期價值仍取決於轉型交易是否成功。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110375"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110375-2",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "BriaCell Therapeutics",
-        "ticker": "BCTX",
-        "summary": "🔻 定價 640 萬美元 [[-現金增資]]，充實營運資金但造成股權稀釋。",
-        "analysis": "雖延長營運跑道，長期股價表現仍取決於後續臨床數據里程碑。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110375"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110375-1",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "Molecular Partners",
-        "ticker": "MOLN",
-        "summary": "🔹 公布 MP0712 一期試驗數據，未見劑量限制毒性且 [[+安全性良好]]。",
-        "analysis": "早期安全性獲初步驗證，但重大估值躍升仍需等待 2027 年療效訊號。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110375"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110375-0",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 4,
-        "title": "Alvotech",
-        "ticker": "ALVO",
-        "summary": "🔺 獲FDA批准 JYELEI 生物相似藥，預計 [[+2026Q4]] 正式進入美國市場。",
-        "analysis": "與 Teva 合作持續兌現商業化價值，擴大美國市場組合。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110375"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110372-2",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 5,
-        "title": "Johnson & Johnson",
-        "ticker": "JNJ",
-        "summary": "🔺 TAR-210 治療非肌肉侵入性膀胱癌 MoonRISe-1 三期試驗[[+主要終點達標]]。",
-        "analysis": "顯著改善無病生存期，優於傳統膀胱內化療，具備高度臨床價值與龐大商業潛力。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110372"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110372-1",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "GSK plc",
-        "ticker": "GSK",
-        "summary": "🔺 重組帶狀皰疹疫苗針對心血管疾病適應症，正式[[+啟動三期臨床]]。",
-        "analysis": "拓展現有重磅疫苗的適應症版圖，有機會為產品創造新成長動能。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110372"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110372-0",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 2,
-        "title": "Serina Therapeutics Inc.",
-        "ticker": "SER",
-        "summary": "🔹 SER-290 用於治療思覺失調症，目前正持續進行[[+臨床前研究]]。",
-        "analysis": "早期研發管線推進中，尚需觀察後續臨床前數據與轉譯進展。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110372"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-6",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "CalciMedica Inc.",
-        "ticker": "CALC",
-        "summary": "🔺 CMZ-103 治療慢性血栓栓塞性肺高壓新藥臨床試驗 [[+IND獲接受]]。",
-        "analysis": "計畫展開開放性概念驗證試驗，拓展罕見心肺疾病管線。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-5",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 4,
-        "title": "Merck & Company Inc.",
-        "ticker": "MRK",
-        "summary": "🔺 KEYTRUDA 補充生物製劑許可申請[[+獲 FDA 審查]]，PDUFA 訂於 2027 年 7 月。",
-        "analysis": "拓展子宮內膜癌適應症，鞏固其免疫療法市場領導地位。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-4",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 4,
-        "title": "Biogen Inc.",
-        "ticker": "BIIB",
-        "summary": "🔺 Litifilimab 治療皮膚紅斑性狼瘡三期試驗[[+主要終點達標]]。",
-        "analysis": "達成所有關鍵次要終點且不良反應率較低，商業化前景看好。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-3",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "Arvinas Inc.",
-        "ticker": "ARVN",
-        "summary": "🔺 ARV-393 獲得 FDA [[+快速審查認定]]，預計 12 月公布血液學會臨床數據。",
-        "analysis": "聯用展現顯著腫瘤生長抑制，獲快速通道有助加速開發時程。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-2",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "Verrica Pharmaceuticals Inc.",
-        "ticker": "VRCA",
-        "summary": "🔺 YCANTH 尋常疣三期試驗[[+完成收案]]，預計 2027 年中公布 topline 數據。",
-        "analysis": "管線推進順利，中期的臨床數據將是關鍵催化劑。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-1",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "BriaCell Therapeutics Corp.",
-        "ticker": "BCTX",
-        "summary": "🔺 三期試驗[[+完成收案目標]]，盲性數據將於聖安東尼奧乳癌研討會公布。",
-        "analysis": "持續推進轉移性乳癌關鍵性試驗，獲得 DSMB 正面推薦支持。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110371-0",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "Intensity Therapeutics Inc.",
-        "ticker": "INTS",
-        "summary": "🔺 二期早期數據顯示 [[+71%病理完全緩解]]，將於 12 月學會發表安全性與療效數據。",
-        "analysis": "早期三陰性乳癌試驗展現潛力，惟局部皮膚反應促使修訂試驗計畫書。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110371"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110370-1",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "BriaCell Therapeutics",
-        "ticker": "BCTX",
-        "summary": "🔻 宣布公開發行普通股與權證籌資，引發市場對現有股東權益的 [[-稀釋風險]]。",
-        "analysis": "融資有助於支撐腫瘤學臨床項目，但短期內對股價造成下行壓力。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110370"
-          }
-        ]
-      },
-      {
-        "id": "tg-biopharm_T_110370-0",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "US",
-        "importance": 3,
-        "title": "Outlook Therapeutics",
-        "ticker": "OTLK",
-        "summary": "🔹 舉辦分析師日展示 LYTENAVA [[+商業策略]]與市場潛力，聚焦網膜專家見解。",
-        "analysis": "屬於資訊更新性質，長期股價表現仍取決於實際市場滲透率與健保給付動態。",
-        "links": [
-          {
-            "label": "BioPharm",
-            "url": "https://t.me/biopharm_T/110370"
-          }
-        ]
-      },
-      {
-        "id": "gd-1P6dzFH8VKyRowJye_I3kbC_OSBjPAHP5-0",
-        "date": "2026-12-04",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "新興航運",
-        "ticker": "2605.TW",
-        "summary": "🔺 新興公布前三季營收【42.89億元】年增【41.8%】，稅後淨利【28.36億元】，EPS【4.85元】；11月完成購入三艘油輪交船並採售後光船租回，總購置價款【1.23億美元】以強化營運現金流穩定性。",
-        "analysis": "航運本業受惠散裝及VLCC運價高檔支撐獲利表現，且財務體質健全淨負債比低。儘管2027年散裝與油輪供給增速可能超越需求成長，運價將逐漸回歸正常化，公司長約與現貨比重配置得宜，維持穩定股利政策。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1P6dzFH8VKyRowJye_I3kbC_OSBjPAHP5/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1sa-_HO8AfGs5a5uvjIfZU2NQOeA4dfJ8-0",
-        "date": "2026-12-04",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "精測",
-        "ticker": "6510.TW",
-        "summary": "🔺 因整體探針卡市場供不應求，新增CPU及ASIC大型驗證專案，順利放量可帶來超過 [[+15%營收]] 上修空間。",
-        "analysis": "探針卡為毛利率最高產品線，新增專案放量與占比提升將帶動產品組合改善，推升整體毛利率與獲利。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1sa-_HO8AfGs5a5uvjIfZU2NQOeA4dfJ8/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1rpEFvy5CRAyWP_8UEyI4ZG1u_bRAbPjT-0",
-        "date": "2026-12-04",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "US",
-        "importance": 4,
-        "title": "Ulta Beauty",
-        "ticker": "ULTA.O",
-        "summary": "🔺 Ulta Beauty公布3Q26財報，營收年增7.8%至30.8億美元，同店營收成長5.8%超前預期，毛利率達40.5%，受惠供應鏈效率提升與新品帶動，上修[[+FY2026全年度展望]]。",
-        "analysis": "受惠美妝消費需求持穩及會員數擴增，同店來客數轉正且市佔率持續擴張，顯示全通路策略奏效，維持增加持股評等。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1rpEFvy5CRAyWP_8UEyI4ZG1u_bRAbPjT/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1LMXLW1IMEupjJVfhY9WNrN0bRF2wedUH-0",
-        "date": "2026-12-04",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "世芯 (3661.TW)",
-        "ticker": "3661.TW",
-        "summary": "🔺 高盛首度覆蓋世芯給予[[+買進]]評等，12個月目標價【5,774元】，潛在漲幅約47%，受惠ASIC turnkey解決方案、新美系雲端客戶加入及N3/N2先進節點升級。",
-        "analysis": "世芯為領先的ASIC與矽智財供應商，隨先進封裝與客製化運算需求擴增，2026至2028年獲利維持強勁成長動能。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1LMXLW1IMEupjJVfhY9WNrN0bRF2wedUH/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1Q7ZFEDXPHDNEXzfV4jU8MuFqpLrdGdr9-0",
-        "date": "2026-12-04",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "瑞銀亞太半導體脈動：瑞銀全球技術大會7大關鍵 takeaways",
-        "ticker": "2330.TW",
-        "summary": "🔺 雲端AI需求強勁並延伸至2027至2028年，台積電14A製程推動設備支出增加，資本支出預估維持[[+高檔擴張]]，同時評估德州作為第二個美國據點。",
-        "analysis": "受惠AI晶片與先進製程需求熱絡，台積電與聯發科等台灣半導體供應鏈展望正向，惟部分零組件面臨短線評價過熱與庫存調整。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1Q7ZFEDXPHDNEXzfV4jU8MuFqpLrdGdr9/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1t0yuj_j3eInFky6UCn56vM6WkroP6GZU-0",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "bioType": "公司動態",
-        "country": "TW",
-        "importance": 5,
-        "title": "抗體製藥產業：台灣藥柱-抗體藥物群星錄",
-        "ticker": "4743.TW",
-        "summary": "🔺 全球抗體藥物與[[+生物藥]]市場規模增長顯著，台灣生技廠如合一、浩鼎、台康、永昕等在創新靶點、ADC平台及CDMO領域取得重大國際授權與技術突破。",
-        "analysis": "台灣生技產業從早期技術授權轉向高階CDMO與創新藥自主研發，隨著國際大廠專利懸崖與地緣政治轉單效應，整體供應鏈迎來高速收穫期。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1t0yuj_j3eInFky6UCn56vM6WkroP6GZU/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1zbQ6O17LiLK6Tyi8gomPgsIsgbV0HQf5-0",
-        "date": "2026-12-04",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "CN",
-        "importance": 5,
-        "title": "中國AI GPU產業展望：新BIS規定後的機遇與挑戰",
-        "ticker": "688256.SS",
-        "summary": "摩根士丹利指出，受限於美方新 [[-BIS新規]] 與HBM3E短缺，下修2027及2028年中國AI加速器出貨預估；同時看好寒武紀、海光等國產化在地替代趨勢。",
-        "analysis": "儘管面臨美國出口管制及晶圓代工與記憶體瓶頸，中資AI晶片商仍具備長期國產替代商機，惟短期毛利率與獲利預期面臨下修壓力。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1zbQ6O17LiLK6Tyi8gomPgsIsgbV0HQf5/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1gyyNpOiBfpfDSHwgaRGWGGtsFjt3mTkt-0",
-        "date": "2026-12-04",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "聚陽",
-        "ticker": "1477.TW",
-        "summary": "🔹 聚陽公布11月營收30.03億元，年增15.8%，第四季營收表現符合預期，出貨持平而平均售價年增8%，展現穩健營運韌性並具備吸引人的股息殖利率。",
-        "analysis": "大和證券維持[[+持有]]評等，並將12個月目標價上調至260元，看好2027年獲利動能與毛利率改善。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1gyyNpOiBfpfDSHwgaRGWGGtsFjt3mTkt/view?usp=drivesdk"
-          }
-        ]
-      }
-    ],
-    "briefs": [
-      {
-        "id": "tgb-stockbot_9230-0",
-        "date": "2026-12-04",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "—",
-        "text": "科技巨頭與美方警告 AI 威脅現行加密系統，企業正加速升級 [[-後量子密碼學]] 防禦機制。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9230"
-      },
-      {
-        "id": "tgb-stockbot_9228-0",
-        "date": "2026-12-04",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "美元指數強勢觸及 21 個月新高，加上公債殖利率與油價走高，使整體金融環境緊縮，不利年底股市行情發展。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9228"
-      },
-      {
-        "id": "tgb-Science_News_Facts_Updates_daily_56820-0",
-        "date": "2026-12-04",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "—",
-        "text": "科學家發現裸蓋菇素的抗憂鬱機制可與迷幻效果分離，為開發無副作用的 [[+新型抗憂鬱藥物]]開啟新契機。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56820"
       }
     ]
   }
