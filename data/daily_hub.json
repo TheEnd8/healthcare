@@ -908,6 +908,16 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1666969-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "NASA 羅曼太空望遠鏡日冕儀成功遮蔽逾 [[+99.9999%]] 星光，直接拍攝系外行星取得重大技術突破。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/27/nasas-roman-space-telescope-turns-off-a-star-in-stunning-technological-breakthrough/"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1668873-0",
         "date": "2026-12-27",
         "industry": "科技硬體、AI 與衛星",
@@ -923,6 +933,36 @@
     "date": "2026-12-26",
     "items": [],
     "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671090-0",
+        "date": "2026-12-26",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "AI 相關融資需求規模突破兆元，推升實質殖利率至數十年高點，市場同步警示 [[-CCC級債]] 的潛在風險。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1669416-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "MIT學者提出透過程式碼瘦身來降低 [[+AI資料中心]] 龐大耗能的新解方，有望緩解未來擴張的減碳壓力。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671086-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "—",
+        "text": "因應 AI 算力龐大用電需求與碳費夾擊，相關綠能與減碳商機全面引爆，[[+智慧能源]] 需求持續攀升。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/26/net-zero-taiwan/"
+      },
       {
         "id": "br-chnews_tw-https___technews_tw__p_1664883-0",
         "date": "2026-12-26",
