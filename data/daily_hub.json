@@ -908,6 +908,86 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1670829-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "美國通過史上最嚴晶片出口管制法案，輝達與 [[-伺服器供應鏈]] 恐面臨合規成本增加的壓力。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671075-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "XRP",
+        "text": "Ripple 啟動 [[+量子防禦]] 機制，計畫於 2027 年首季交付驗證者投票以對抗未來密碼學威脅。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/26/ripple-xrp/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1666104-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "透過分析大腦連結找尋線索的最新研究，有望減少憂鬱症用藥試錯，提升 [[+精準醫療]] 發展。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/26/the-way-your-brain-remembers-bad-experiences-may-hold-the-key-to-treating-depression/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670002-0",
+        "date": "2026-12-26",
+        "industry": "總體經濟與美台股",
+        "country": "TW",
+        "ticker": "2891.TW",
+        "text": "中信金宣佈斥資 310 億元取得安泰銀百分之百股權，一口氣擴增 50 家分行，展現強烈擴張企圖心 [[+金融併購]]。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/26/ctbc-bank-acquires-entie-bank/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57162-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究指出 GLP-1 藥物能有效降低脂肪肝患者死亡率達 [[+83%]] 與心血管風險，展現強大醫療價值。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57162"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57161-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新大型研究顯示 GLP-1 藥物能大幅降低脂肪肝患者的死亡與心臟病風險，推升相關 [[+生技醫療]] 產業的長期治療價值。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57161"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57160-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究發現腸道微生物群是飲食與發炎疾病的關鍵中介，有望推動[[+預防醫學]]市場發展。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57160"
+      },
+      {
+        "id": "br-Technology_News_Updates_56675-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "STX",
+        "text": "Seagate 因處理保固維修不當銷毀限量硬碟，遭致強烈批評，恐對 [[-品牌信譽]] 造成負面影響。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56675"
+      },
+      {
         "id": "br-Science_News_Facts_Updates_daily_57159-0",
         "date": "2026-12-26",
         "industry": "生醫產業",
