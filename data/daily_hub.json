@@ -908,6 +908,36 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-tech_4253-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AMZN",
+        "text": "亞馬遜衛星網路僅部署 [[-431]] 顆衛星，落後 SpaceX 星鏈甚遠且過度依賴火箭發射進度。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4253"
+      },
+      {
+        "id": "br-venture_6684-0",
+        "date": "2026-12-26",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "META",
+        "text": "臉書以高達 [[+190億美元]] 的鉅額收購案吞併通訊軟體 WhatsApp，創下科技史上重大併購里程碑。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6684"
+      },
+      {
+        "id": "br-Technology_News_Updates_56683-0",
+        "date": "2026-12-26",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "輻射中毒治療口服藥物成功完成[[+首次人體試驗]]，為未來生技醫療防護帶來重大突破。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56683"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1670829-0",
         "date": "2026-12-26",
         "industry": "科技硬體、AI 與衛星",
