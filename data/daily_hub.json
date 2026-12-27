@@ -908,6 +908,66 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-venture_6685-0",
+        "date": "2026-12-27",
+        "industry": "消費、零售與傳產",
+        "country": "EU",
+        "ticker": "F",
+        "text": "福特因高昂成本與中國電動車競爭壓力，宣佈將於 [[-2028年]] 關閉德國科隆廠車輛生產線並大舉裁員。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6685"
+      },
+      {
+        "id": "br-stockbot_9308-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "NVDA",
+        "text": "輝達上季資料中心營收飆升至 [[+1076億美元]]，帶動整體AI供應鏈表現強勁。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9308"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57186-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學研究發現單次運動能顯著改變母乳中傳遞物質的特性，為 [[+生技醫療]] 領域的外泌體應用提供新方向。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57186"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57185-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究指出母親進行30分鐘健走可改變母乳成分並提升幹細胞能量代謝，對 [[+母嬰健康]] 具正面助益。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57185"
+      },
+      {
+        "id": "br-Technology_News_Updates_56717-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "國際調查顯示歐美大眾對 [[-人工智慧]] 發展深感懷疑，並強烈要求政府加強監管與放緩開發速度。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56717"
+      },
+      {
+        "id": "br-Technology_News_Updates_56715-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "新型 Android 木馬 TZRat 悄悄來襲，可在無提示下進行螢幕直播，為行動裝置帶來重大 [[-資安威脅]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56715"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1670746-0",
         "date": "2026-12-27",
         "industry": "科技硬體、AI 與衛星",
