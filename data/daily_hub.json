@@ -904,9 +904,105 @@
     ]
   },
   {
+    "date": "2026-12-28",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-tech_4258-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "Google 限制 Gemini 模型協助破解加密技術，全面強化 AI [[+資安防護]] 以因應量子時代挑戰。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4258"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57193-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示漸凍症患者腸道細菌可調控病情發展，使小鼠發病時間差達 [[+18天]]，開啟微菌叢治療新契機。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57193"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57192-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "長期追蹤研究指出寄生蟲感染可降低心血管代謝風險，為[[+生技醫療]]領域的預防醫學提供新機轉。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57192"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57189-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究指出兒童時期切除盲腸與未來罹患發炎性腸道疾病風險高度相關，引發醫界對消化道手術的重新評估 [[-生技醫療]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57189"
+      },
+      {
+        "id": "br-Technology_News_Updates_56728-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "食品與餐飲產業全面擁抱AI技術，市場開始面臨效率提升與工作倦怠並存的 [[-AI疲勞]] 現象。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56728"
+      },
+      {
+        "id": "br-Technology_News_Updates_56726-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "META",
+        "text": "社群平台面臨如同當年菸草業的重大監管壓力，迫使企業全面調整以保護未成年人，恐影響 [[-平台營運]] 模式。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56726"
+      },
+      {
+        "id": "br-Technology_News_Updates_56725-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "META",
+        "text": "Meta以人工智慧取代內部員工的計畫遭遇實質阻礙，反映出 [[-AI應用]] 在取代人力上仍存在高度技術挑戰。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56725"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "items": [],
     "briefs": [
+      {
+        "id": "br-tech_4257-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "開發者推出 AI 代理 3D 視覺化辦公室，將數位勞工運作圖像化，提升人機協作 [[+AI應用]] 效率。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4257"
+      },
+      {
+        "id": "br-tech_4256-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "川崎重工高層質疑人形機器人效益，認為 [[-專用硬體]] 在量產工廠仍具備不可取代的效率優勢。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4256"
+      },
       {
         "id": "br-venture_6685-0",
         "date": "2026-12-27",
@@ -14722,201 +14818,6 @@
         "text": "美國加州將自明年起強制企業揭露裁員是否因 [[-人工智慧]] 取代所致，為全球首見追蹤AI對就業衝擊的重大政策。",
         "source": "TechNews",
         "url": "https://t.me/Technology_News_Updates/56278"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "items": [
-      {
-        "id": "gd-15OHGhnn4HluaUYf44PODkFI3cbfGWvP0-0",
-        "date": "2026-12-06",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "GL",
-        "importance": 5,
-        "title": "2027全球經濟與金融市場展望",
-        "ticker": "—",
-        "summary": "🔺 預估2027年全球經濟溫和擴張，標普500與台股企業獲利預估維持雙位數成長，[[+AI供應鏈需求]]持續帶動先進封裝與基礎建設投資。",
-        "analysis": "2027年總體經濟受惠於AI資本支出延續與企業獲利支撐，多頭格局可望延續，但須留意高利率環境與地緣政治帶來的市場波動。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/15OHGhnn4HluaUYf44PODkFI3cbfGWvP0/view?usp=drivesdk"
-          }
-        ]
-      }
-    ],
-    "briefs": [
-      {
-        "id": "br-venture_6659-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "NVDA",
-        "text": "輝達因傳出延遲提交10-Q財報文件，單日股價遭到拋售重挫達七個百分點，引發市場對合規與財務透明度的[[-利空]]疑慮。",
-        "source": "Venture",
-        "url": "https://t.me/venture/6659"
-      },
-      {
-        "id": "br-stockbot_9239-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "—",
-        "text": "Anthropic 與 OpenAI 發現網際網路加密演算法漏洞，美國國安局緊急呼籲加速推動 [[+後量子密碼學]] 轉型。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9239"
-      },
-      {
-        "id": "br-chnews_tw-https___technews_tw__p_1659459-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "GL",
-        "ticker": "—",
-        "text": "墨爾本大學推出 [[+DiffX-P3]] 生成式 AI 框架，實現前所未見的地點山崩與邊坡加速位移提前預測。",
-        "source": "科技新報",
-        "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/"
-      },
-      {
-        "id": "br-Technology_News_Updates_56275-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "NVDA",
-        "text": "美國司法部確認輝達與執行長黃仁勳無涉及任何犯罪行為，化解了市場對其反壟斷與法律訴訟的隱憂，激勵[[+AI晶片龍頭]]穩健發展。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56275"
-      },
-      {
-        "id": "br-stockbot_9238-0",
-        "date": "2026-12-06",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "美國勞工薪資佔比創 1929 年新低，AI 資本紅利推升企業獲利佔比達 [[-13.2%]] 歷史新高。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9238"
-      },
-      {
-        "id": "br-stockbot_9237-0",
-        "date": "2026-12-06",
-        "industry": "總體經濟與美台股",
-        "country": "GL",
-        "ticker": "—",
-        "text": "加拿大第三季勞動生產力季減【-0.6%】，與美國的成長差距持續擴大，突顯北美經濟結構分化現象 [[-加拿大生產力衰退]]。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9237"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56854-0",
-        "date": "2026-12-06",
-        "industry": "生醫產業",
-        "country": "GL",
-        "ticker": "—",
-        "text": "研究顯示傳統墨西哥飲食具備抗老潛力，能有效保護 DNA 並 [[+提升營養吸收效率]]。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56854"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56853-0",
-        "date": "2026-12-06",
-        "industry": "生醫產業",
-        "country": "GL",
-        "ticker": "—",
-        "text": "科學家發現腦內調控睡眠的神經細胞，抑制後可延長清醒時間但具致命風險，為睡眠障礙治療帶來新思維與 [[+醫療創新]]。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56853"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56852-0",
-        "date": "2026-12-06",
-        "industry": "總體經濟與美台股",
-        "country": "GL",
-        "ticker": "—",
-        "text": "全球極端乾旱同步發生比例自【2000】年起攀升至【51%】，恐加劇全球糧食供應危機與[[-農業成本]]上升。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56852"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56851-0",
-        "date": "2026-12-06",
-        "industry": "生醫產業",
-        "country": "GL",
-        "ticker": "—",
-        "text": "研究利用深度學習分析腦部 MRI，發現兒童自閉症傾向與早期側腦室結構擴大有關，為早期檢測帶來 [[+新契機]]。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56851"
-      },
-      {
-        "id": "br-Technology_News_Updates_56271-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "—",
-        "text": "SpaceX 計劃部署百萬顆衛星引發安全爭議，[[--環境安全]]疑慮恐升溫。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56271"
-      },
-      {
-        "id": "tgb-stockbot_9236-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "—",
-        "text": "美國科技產業獲利利潤率創下 [[+23.5%]] 的歷史新高紀錄，顯示 AI 革命正顯著推升整體產業獲利能力。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9236"
-      },
-      {
-        "id": "tgb-stockbot_9235-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "—",
-        "text": "德意志銀行研究顯示 AI 進入第五年關鍵轉折期，歷史經驗表明市場將更加關注融資與信貸風險，[[-人工智慧]]板塊的選股難度將顯著提升。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9235"
-      },
-      {
-        "id": "tgb-Science_News_Facts_Updates_daily_56847-0",
-        "date": "2026-12-06",
-        "industry": "消費、零售與傳產",
-        "country": "GL",
-        "ticker": "—",
-        "text": "鋸末製成的可回收板材抗彎測試表現媲美 PVC，具備 [[+取代傳統塑膠建材]] 的發展潛力。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56847"
-      },
-      {
-        "id": "tgb-Science_News_Facts_Updates_daily_56846-0",
-        "date": "2026-12-06",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "—",
-        "text": "研究發現永久化學物質 PFOA 與 PFOS 顯著增加罹患侵襲性 [[-乳癌]] 的風險。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56846"
-      },
-      {
-        "id": "tgb-Science_News_Facts_Updates_daily_56844-0",
-        "date": "2026-12-06",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "—",
-        "text": "HER2陽性乳癌腦膜轉移二期臨床試驗中位生存期達 [[+36.2個月]]，較傳統療法大幅躍升。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56844"
-      },
-      {
-        "id": "tgb-Technology_News_Updates_56261-0",
-        "date": "2026-12-06",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "NVDA",
-        "text": "輝達執行長指出美國政府曾要求中國晶片銷售額的 [[-50%]] 分成，凸顯出口管制壓力。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56261"
       }
     ]
   }
