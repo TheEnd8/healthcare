@@ -908,6 +908,56 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1670000-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "TW",
+        "ticker": "—",
+        "text": "放射師待遇凍漲與工作量倍增引發人力荒，恐將嚴重衝擊全台醫療篩檢與臨床量能 [[-生技醫療]]。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/27/cancer-screening-overwork-radiographer-low-pay/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57177-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新研究透過分析超過[[370,000]]個腦幹細胞，指出精準標靶 GLP-1 受體有望大幅降低減重藥物副作用，為生技醫療領域帶來突破性進展。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57177"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57176-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新腦幹細胞研究顯示，新一代 [[+GLP-1]] 減重藥物有望顯著降低噁心與嘔吐等副作用。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57176"
+      },
+      {
+        "id": "br-Technology_News_Updates_56704-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "XRX",
+        "text": "因實體紙本具備防範駭客優勢，Xerox 股價逆勢飆升 [[+42%]]，扭轉長期衰退格局。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56704"
+      },
+      {
+        "id": "br-Technology_News_Updates_56703-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "XRX",
+        "text": "因傳統紙本文件具備防範駭客攻擊的資安效益，施錄股價單日飆升 [[+42%]]。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56703"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1666969-0",
         "date": "2026-12-27",
         "industry": "科技硬體、AI 與衛星",
