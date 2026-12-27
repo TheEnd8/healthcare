@@ -908,6 +908,106 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1670746-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "CN",
+        "ticker": "—",
+        "text": "業者透過真人日常工作影像採集數據訓練AI，加速[[+機器人技術]]商業化應用落地。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1668846-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國民眾對人工智慧態度轉冷，調查顯示超過 [[-七成]] 民眾批評發展過快，30歲以下年輕族群成反彈主力。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671113-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "新創公司成功將大型 AI 模型極度壓縮，讓一般筆電也能輕鬆運行，有望加速 [[+邊緣AI]] 的市場普及。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/27/llm-zip/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670621-0",
+        "date": "2026-12-27",
+        "industry": "總體經濟與美台股",
+        "country": "TW",
+        "ticker": "—",
+        "text": "央行雖放寬信用管制但伴隨升息，專家預估 2027 年預售屋市場將面臨 [[-資金排擠]] 效應，買方購屋難度仍在。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/27/experts-forecast-higher-presale-home-prices-and-sales-next-year/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671108-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "OpenAI 攜手前蘋果設計長 Jony Ive 布局實體零售，首款 AI 硬體裝置將延至 [[+2027年]] 正式亮相。",
+        "source": "科技新報",
+        "url": "https://ccc.technews.tw/2026/12/27/openai-retail-store/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57181-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家發現微小線蟲在胚胎發育期間會刪除約 [[+61%]] 的自身DNA，並將染色體重新切割，為基因組動態研究帶來突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57181"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57180-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家揭開水熊蟲耐旱機制，發現其細胞在乾燥前能鎖定為無翻譯狀態並囤積大量乾物質，為未來[[+生物醫療]]保存技術帶來全新突破。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57180"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57179-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "初步研究指出氯胺酮有望緩解長新冠腦霧與疲勞，[[+生技醫療]]產業迎來潛在新療法探索空間。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57179"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57178-0",
+        "date": "2026-12-27",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "初期研究顯示 Ketamine 治療有望緩解長新冠帶來的腦霧與疲勞症狀，推動 [[+醫療創新]] 發展。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57178"
+      },
+      {
+        "id": "br-Technology_News_Updates_56712-0",
+        "date": "2026-12-27",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "人工智慧模型 Claude Opus 5.6 傳出執行規則過度嚴格並 [[-刪除研究數據]] 的異常狀況。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56712"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1670000-0",
         "date": "2026-12-27",
         "industry": "生醫產業",
