@@ -908,6 +908,96 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1669990-0",
+        "date": "2026-12-28",
+        "industry": "消費、零售與傳產",
+        "country": "TW",
+        "ticker": "9921",
+        "text": "巨大挺過庫存危機與美國暫扣令雙重考驗，透過新品上市與市場開拓策略帶動 [[+營運回穩]]。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/28/giant-inventory-us-detention-crisis-liu-su-juan-exclusive-interview/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1667447-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "資安新創 Cyera 獲大型融資，估值衝高並將強攻 [[+AI 代理人防護]] 市場。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670808-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "MU",
+        "text": "美光單季營收雖然大增並累積龐大預付款，卻仍遭市場拋售，凸顯投資人對 [[-記憶體循環]] 的高度擔憂。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/28/memory-profitability-micron-gross-margin-business-cycle-risk/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670727-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "IEEE GLOBECOM 2026 聚焦 [[+AI原生6G]] 與雲端核心服務，全面推動下世代通訊技術發展。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/28/ieee-globecom-2026-ai-native-6g-cloud-services/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57194-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家成功透過改造腸道細菌記錄環境變化於DNA中，開啟利用糞便樣本追蹤體內狀況的新途徑，具備高度 [[+生技醫療]] 潛力。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57194"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57191-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "2023年全球因低密度脂蛋白膽固醇過高死亡人數達【360萬】，高齡化趨勢加劇心血管疾病與相關藥物需求，凸顯[[+生技醫療]]市場的長期防禦潛力。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57191"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57190-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "最新兒童健康研究指出，闌尾切除手術與發炎性腸道疾病及克隆氏症風險顯著上升有關，引發醫界對 [[-生技醫療]] 領域預防醫學的重視。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57190"
+      },
+      {
+        "id": "br-Technology_News_Updates_56732-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "科學家發現阻斷特定蛋白質能顯著增強免疫系統抗癌能力，為 [[+癌症治療]] 提供全新突破方向。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56732"
+      },
+      {
+        "id": "br-Technology_News_Updates_56731-0",
+        "date": "2026-12-28",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示阻斷特定蛋白質能大幅提升免疫系統對抗癌症的能力，為[[+癌症免疫療法]]帶來重大突破。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56731"
+      },
+      {
         "id": "br-tech_4258-0",
         "date": "2026-12-28",
         "industry": "科技硬體、AI 與衛星",
