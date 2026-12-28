@@ -907,6 +907,24 @@
     "date": "2026-12-28",
     "items": [
       {
+        "id": "gd-1Jor0BZAOUHX55vewDI_5GHZA_nSWdfPn-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "AI跨越虛實邊界：四大標準串聯智慧未來",
+        "ticker": "CHAT",
+        "summary": "Anthropic聯手安謀推出[[+MHS模型硬體標準]]，結合MCP、A2A與OPC UA四大關鍵標準，讓AI代理跨越數位與物理世界界線，安全操作機器人與工業設備。",
+        "analysis": "標準化介面打破虛實隔閡，將AI應用從數位軟體延伸至實體AI與智慧製造，有望帶動邊緣運算與機器人等相關ETF新一輪投資契機。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1Jor0BZAOUHX55vewDI_5GHZA_nSWdfPn/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1dm0-GAa1bsPhyJ_GSDABWrYqHYvJ-nD9-0",
         "date": "2026-12-28",
         "industry": "總體經濟與美台股",
