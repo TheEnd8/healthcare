@@ -907,6 +907,42 @@
     "date": "2026-12-28",
     "items": [
       {
+        "id": "gd-1QhCqEs0yiz_sUWMqSW068YGYg4d7OYsX-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "CN",
+        "importance": 5,
+        "title": "跨越商用影片門檻，中國AI影片生成模型領跑全球",
+        "ticker": "1024.HK",
+        "summary": "🔺 12月以來中國業者相繼推出新一代[[+AI影片生成模型]]，將單次生成時長推升至30至60秒並實現影音同步，大幅提升成片可用性與分鏡連貫度，加速邁向商業應用。",
+        "analysis": "中國AI影片生成模型憑藉演算法優化與龐大短影音、微短劇產業生態，在盲測榜單中名列前茅，快手-W與阿里巴巴-W等焦點個股有望受惠於付費訂閱及企業端模型服務需求成長。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1QhCqEs0yiz_sUWMqSW068YGYg4d7OYsX/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-18HTFyq_JTIweOpdV94oHHSZvJsUAbcFi-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "US",
+        "importance": 4,
+        "title": "IonQ與Arqit Quantum：後量子密碼學救場",
+        "ticker": "IONQ",
+        "summary": "隨AI與量子運算能力提升，現行加密體系面臨破解風險，政府與企業加速導入[[+後量子密碼學]]防範未來資安威脅。IonQ第三季營收達1.74億美元優於預期，並上調全年營收預估至5.05至5.15億美元；Arqit Quantum全年營收年增87%至99萬美元，合約數增至15份。",
+        "analysis": "PQC不需量子電腦即可在現有設備運作，研調預估2025至2034年市場規模複合年增率達37.72%，相關受惠股如跨足量子網路與資安的IonQ及主打抗量子攻擊的ARQQ具備長期成長潛力。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/18HTFyq_JTIweOpdV94oHHSZvJsUAbcFi/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1Jor0BZAOUHX55vewDI_5GHZA_nSWdfPn-0",
         "date": "2026-12-28",
         "industry": "科技硬體、AI 與衛星",
