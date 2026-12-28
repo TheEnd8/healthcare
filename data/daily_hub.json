@@ -907,6 +907,60 @@
     "date": "2026-12-28",
     "items": [
       {
+        "id": "gd-1QjyOuVI64xEMNQcmmbqkxsdKTbYkZZRV-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "信驊科技 (5274.TWO)",
+        "ticker": "5274.TW",
+        "summary": "摩根士丹利發布信驊研究報告，預估2027年在[[+強勁BMC需求]]與AST2700滲透率擴大驅動下，營收將年增72%，維持平等權重評等與目標價14417元。",
+        "analysis": "維持等權重評等主要反映2028年雲端資本支出不確定性。受惠12月漲價效應，1Q27營收季增上看11%，且供應瓶頸將於2Q27緩解。",
+        "links": [
+          {
+            "label": "MS",
+            "url": "https://drive.google.com/file/d/1QjyOuVI64xEMNQcmmbqkxsdKTbYkZZRV/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1J2gk9HMGcpVD07vAZWUbUN1hOII1Gii4-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "MIC (6196.TW): Mgmt. visit: Fab projects in Taiwan and overseas extend visibility",
+        "ticker": "6196.TW",
+        "summary": "高盛訪視漢唐（6196.TW），管理層對2027至2028年前景保持正向。受惠於台美日德廠房擴建與資料中心專案，11M26營收年增56%達新台幣72.6億元，在手訂單創下新台幣[[+1709億元]]新高。隨著高毛利之海外與資料中心專案認列，毛利率預期將逐漸攀升。",
+        "analysis": "受惠全球AI基礎設施投資、晶片複雜度提升及先進封裝需求，帶動上游晶圓廠與封測廠擴產。漢唐在手訂單與能見度極佳，顯示半導體廠務工程與設備需求強勁，對台灣半導體供應鏈維持正向看法。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1J2gk9HMGcpVD07vAZWUbUN1hOII1Gii4/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1UDL7jbwQGrWmw2VBIiB4INu0T4TzIgAv-0",
+        "date": "2026-12-28",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "環球晶 GlobalWafers",
+        "ticker": "6488.TW",
+        "summary": "高盛證券出具環球晶研究報告，指出受惠強勁AI需求及義大利廠火災推升供給緊俏，預期2027年各尺寸晶圓將全面漲價。全年產能維持滿載，2027年營收年增率預估可達[[+30%]]，維持中立評等，目標價637元。",
+        "analysis": "受惠AI需求及晶圓廠擴產，環球晶2027年迎來全面漲價週期與產能滿載，帶動營運強勁反彈，評價合理下維持中立。",
+        "links": [
+          {
+            "label": "GS",
+            "url": "https://drive.google.com/file/d/1UDL7jbwQGrWmw2VBIiB4INu0T4TzIgAv/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1QhCqEs0yiz_sUWMqSW068YGYg4d7OYsX-0",
         "date": "2026-12-28",
         "industry": "科技硬體、AI 與衛星",
