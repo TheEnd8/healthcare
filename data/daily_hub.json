@@ -908,6 +908,116 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1672161-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "6523",
+        "text": "電池模組廠加百裕轉型佈局無人機與 [[+BBU]] 業務，有效降低對傳統 3C 電池的依賴。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/29/gateway-transforms-high-end-battery-market-non-3c-revenue-80-percent/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1672163-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "2454.TW",
+        "text": "聯發科搶進 ASIC 市場挑戰博通，推動 [[+台積電]] 與愛德萬成為最大受惠者。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/mediatek-challenges-broadcom-in-the-asic-ic-market/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1672156-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國升級半導體出口管制法案，設備商中國營收佔比較高者恐面臨客戶重新洗牌的 [[-營運衝擊]]。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/29/us-china-equipment/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1672136-0",
+        "date": "2026-12-29",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "V",
+        "text": "受惠美國消費動能強勁，全球支付巨頭 Visa 股價今年強漲近 3 成，有望迎來 [[+最佳年度表現]]。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/visa-shares-post-best-performance-in-seven-years/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1672144-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "TW",
+        "ticker": "1301",
+        "text": "台塑新智能國產電池模組成功打入氫能巴士供應鏈，為台灣綠能運輸帶來 [[+關鍵突破]]。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/fuel-cell-electric-vehicle/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1672148-0",
+        "date": "2026-12-29",
+        "industry": "消費、零售與傳產",
+        "country": "TW",
+        "ticker": "3045",
+        "text": "台灣大哥大旗下 MyVideo TV 宣佈合作愛爾達電視，[[+積極搶攻]]國內體育轉播市場。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/myvideo-tv/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1672139-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "受記憶體價格持續上漲影響，終端品牌廠面臨成本壓力，平價手機規格出現 [[-記憶體漲價]] 壓縮容量現象。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/29/nothing-4gb-ram/"
+      },
+      {
+        "id": "br-venture_6687-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "NVDA",
+        "text": "新加坡檢方起訴雲端服務商涉及非法轉移價值【1.6億】美元的輝達伺服器，美國商務部同步將相關企業列入實體清單，增添供應鏈合規風險 [[-伺服器轉移]]。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6687"
+      },
+      {
+        "id": "br-stockbot_9312-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國十一月商品貿易逆差因伺服器與晶片等進口飆升而擴大，反映出 [[-人工智慧]] 相關硬體需求強勁。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9312"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57223-0",
+        "date": "2026-12-29",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "大規模研究證實週末集中運動亦可達到與分散運動相同的[[+健康]]效益，降低死亡風險。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57223"
+      },
+      {
+        "id": "br-worldnews_80114-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "CN",
+        "ticker": "—",
+        "text": "中國正式草擬 [[+人工智慧法]] 草案以應對美國晶片限制，加速推動本土AI技術規範與發展。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/80114"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1670932-0",
         "date": "2026-12-29",
         "industry": "科技硬體、AI 與衛星",
@@ -1168,6 +1278,16 @@
       }
     ],
     "briefs": [
+      {
+        "id": "br-stockbot_9310-0",
+        "date": "2026-12-28",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "美伊重啟對話預期打壓油價，布蘭特原油微跌至 [[-90.59美元]] 附近。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9310"
+      },
       {
         "id": "br-chnews_tw-https___technews_tw__p_1671645-0",
         "date": "2026-12-28",
