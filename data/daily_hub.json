@@ -907,6 +907,24 @@
     "date": "2026-12-29",
     "items": [
       {
+        "id": "gd-1c0YbUu0rO8dGUwjoox3hBzE5Co4Nq1zo-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "瑞昱",
+        "ticker": "2379.TW",
+        "summary": "🔺 瑞昱受惠各產品線同步回升與規格升級，1Q27營收預估季增【13.2%】，2027年營收預估年增【18.4%】達1,775億元，帶動全年EPS上修至【41.78元】。[[+規格升級]]助益ASP提升。",
+        "analysis": "凱基認為瑞昱受惠Wi-Fi 7滲透率提升、multi-gig乙太網擴展及HPC與Edge AI布局，營運展望優於預期。惟股價自12月中已大漲約45%，評價已反映部分利多，上漲空間約11%，維持持有評等，目標價調升至1,010元。",
+        "links": [
+          {
+            "label": "凱基",
+            "url": "https://drive.google.com/file/d/1c0YbUu0rO8dGUwjoox3hBzE5Co4Nq1zo/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1OnzLxqPaJTjMmYv_Ca1X-tEbUJ1q0Vdz-0",
         "date": "2026-12-29",
         "industry": "科技硬體、AI 與衛星",
