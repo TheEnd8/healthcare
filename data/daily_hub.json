@@ -904,6 +904,122 @@
     ]
   },
   {
+    "date": "2026-12-29",
+    "items": [],
+    "briefs": [
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670932-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "EU",
+        "ticker": "—",
+        "text": "AI 訓練資料爬蟲流量暴增導致英國檔案館網站癱瘓，衍生營運成本攀升與公共服務受阻的 [[-負向]] 隱憂。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/29/how-ai-bad-bots-are-threatening-public-access-to-uk-cultural-archives/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671757-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國防部將中國記憶體大廠長鑫存儲移出黑名單，牽動全球 [[-半導體]] 供應鏈敏感神經。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/29/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670391-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "駭客利用 AI 代理工具入侵下載網站置換惡意程式，資安風險加劇帶動 [[+資安防護]] 需求。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671744-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "受惠於 AI 企業強勁的資金需求，預估 [[+2026年全球IPO籌資額]] 將呈現翻倍成長，其中由 Anthropic 與 SpaceX 領銜吸金。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/2026-global-ipo-fundraising-double-anthropic-spacex/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670600-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "MIT 團隊研發以柔性分子連接奈米粒子，成功做出前所未見的超晶格結構，未來有望應用於[[+先進材料]]開發。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2026/12/29/a-20-year-scientific-assumption-falls-as-mit-unlocks-new-crystal-structures/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1670744-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "JP",
+        "ticker": "7912.T",
+        "text": "大日本印刷擴建半導體生產基地，全力搶進 [[+AI世代]] 晶片與先進封裝商機。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/dnp-ai/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1671492-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國通過出口管制現代化法案，擴大審查範圍恐牽動台灣 [[-半導體供應鏈]]。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2026/12/29/us-export-control-reform-act-impact-taiwan-chip-supply-chain/"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57220-0",
+        "date": "2026-12-29",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示賽洛西賓療法能降低帕金森氏症患者體內發炎反應並持續 [[+1個月]]，為神經退化疾病治療帶來新想像。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57220"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57219-0",
+        "date": "2026-12-29",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究顯示裸蓋菇鹼療法能降低巴金森氏症患者的發炎反應，並改善憂鬱與運動功能，具備 [[+潛在治療價值]]。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57219"
+      },
+      {
+        "id": "br-Technology_News_Updates_56773-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "SONY",
+        "text": "Sony 更新 [[+PlayStation]] 隱私政策，擴大利用用戶個資進行 AI 模型訓練與開發。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56773"
+      },
+      {
+        "id": "br-Technology_News_Updates_56772-0",
+        "date": "2026-12-29",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "JP",
+        "ticker": "6758.T",
+        "text": "索尼更新隱私政策允許使用戶數據訓練 [[+AI]] 模型引發市場關注。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56772"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "items": [
       {
@@ -14820,499 +14936,6 @@
         "text": "研究顯示導入 [[-人工智慧]] 反而讓科技員工面臨更多工作量與職場壓力。",
         "source": "TechNews",
         "url": "https://t.me/Technology_News_Updates/56301"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "items": [
-      {
-        "id": "upd-reg-2026-12-07-Model-Informed_Drug_Deve",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "US",
-        "importance": 3,
-        "title": "Model-Informed Drug Development Paired Meeting Program",
-        "ticker": "—",
-        "summary": "🔹 Model-Informed Drug Development Paired Meeting Program",
-        "analysis": "FDA 官方最新公告。",
-        "links": [
-          {
-            "label": "FDA",
-            "url": "http://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program"
-          }
-        ]
-      },
-      {
-        "id": "upd-reg-2026-12-07-Questions_and_Answers_on",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "US",
-        "importance": 3,
-        "title": "Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
-        "ticker": "—",
-        "summary": "🔹 Questions and Answers on FDA’s Regulatory Actions on Over-the-Counter Sunscreen",
-        "analysis": "FDA 官方最新公告。",
-        "links": [
-          {
-            "label": "FDA",
-            "url": "http://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fdas-regulatory-actions-over-counter-sunscreen"
-          }
-        ]
-      },
-      {
-        "id": "upd-reg-2026-12-07-Generic_Drug_User_Fee_Am",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "US",
-        "importance": 3,
-        "title": "Generic Drug User Fee Amendments",
-        "ticker": "—",
-        "summary": "🔹 Generic Drug User Fee Amendments",
-        "analysis": "FDA 官方最新公告。",
-        "links": [
-          {
-            "label": "FDA",
-            "url": "http://www.fda.gov/industry/fda-user-fee-programs/generic-drug-user-fee-amendments"
-          }
-        ]
-      },
-      {
-        "id": "upd-reg-2026-12-07-Generic_Drug_Facilities,",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "US",
-        "importance": 3,
-        "title": "Generic Drug Facilities, Sites and Organization Lists",
-        "ticker": "—",
-        "summary": "🔹 Generic Drug Facilities, Sites and Organization Lists",
-        "analysis": "FDA 官方最新公告。",
-        "links": [
-          {
-            "label": "FDA",
-            "url": "http://www.fda.gov/industry/generic-drug-user-fee-amendments/generic-drug-facilities-sites-and-organization-lists"
-          }
-        ]
-      },
-      {
-        "id": "upd-reg-2026-12-07-Drugs@FDA_Data_Files",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "US",
-        "importance": 3,
-        "title": "Drugs@FDA Data Files",
-        "ticker": "—",
-        "summary": "🔹 Drugs@FDA Data Files",
-        "analysis": "FDA 官方最新公告。",
-        "links": [
-          {
-            "label": "FDA",
-            "url": "http://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files"
-          }
-        ]
-      },
-      {
-        "id": "upd-reg-2026-12-07-Novel_Drug_Approvals_for",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "bioType": "藥監機關",
-        "country": "US",
-        "importance": 3,
-        "title": "Novel Drug Approvals for 2026",
-        "ticker": "—",
-        "summary": "🔹 Novel Drug Approvals for 2026",
-        "analysis": "FDA 官方最新公告。",
-        "links": [
-          {
-            "label": "FDA",
-            "url": "http://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
-          }
-        ]
-      },
-      {
-        "id": "gd-1uwmcvn_1lyD1OwWTu-JUTwOCjHGLm6Pg-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "緯創 AI伺服器動能強勁",
-        "ticker": "3231.TW",
-        "summary": "緯創10月營收達4,030億元，年增118%符合預期。隨著第四季新型GPU AI伺服器機櫃量產並推升平均售價（ASP），加上客戶需求強勁擴張，預期營收將逐月走高至12月。儘管PC出貨量因高記憶體成本下滑，強勁的[[+AI伺服器]]機櫃放量仍可完美抵銷此影響。",
-        "analysis": "緯創受惠於次世代AI伺服器機櫃升級與客戶群擴大，AI相關營收預期在2026至2028年間保持高複合成長率。雖然傳統PC業務放緩，但獲利結構持續優化，高盛維持買進評等，目標價設於267元。",
-        "links": [
-          {
-            "label": "GS",
-            "url": "https://drive.google.com/file/d/1uwmcvn_1lyD1OwWTu-JUTwOCjHGLm6Pg/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-129wV8XxRJL-MRyAjjTF1UmuMuAPUEk9U-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "鴻海 (2317.TW)",
-        "ticker": "2317.TW",
-        "summary": "🔺 鴻海11月營收達新台幣【1.3兆元】，年增49%、月減3%，主要受惠於強勁的[[+AI伺服器]]出貨增溫與新智慧型手機機款貢獻。預估4Q26營收將達3.9兆元，年增50%、季增30%。",
-        "analysis": "高盛維持鴻海買進評等與目標價400元，看好AI伺服器機櫃出貨、CPO開關及折疊手機驅動獲利成長，評價具吸引力。",
-        "links": [
-          {
-            "label": "GS",
-            "url": "https://drive.google.com/file/d/129wV8XxRJL-MRyAjjTF1UmuMuAPUEk9U/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1iKHpng2QqkOBabxTMFH8V99bOsW-aLbo-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "台灣 ODM 與品牌廠 3 個月前瞻預覽",
-        "ticker": "—",
-        "summary": "高盛預覽 AI 供應鏈 8 家公司營收，看好 [[+蘋果供應鏈]] 換機週期、AI 伺服器規格升級及 ASIC 滲透率提升，預期 11 至 1 月 YoY 平均成長達 63%、56%、69%。",
-        "analysis": "整體供應鏈受惠 AI 伺服器強勁拉貨與規格升級，雖高記憶體成本壓抑部分消費性電子需求，但 AI 相關動能仍為營運主要支撐。",
-        "links": [
-          {
-            "label": "GS",
-            "url": "https://drive.google.com/file/d/1iKHpng2QqkOBabxTMFH8V99bOsW-aLbo/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1K8A6TLPoAGVym0DE0Lk1D7zyvBawTxIy-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "GUC (3443.TW): Mgmt visit: Leading-edge nodes ramp up to drive growth ahead",
-        "ticker": "3443.TW",
-        "summary": "高盛拜訪[[+創意]]管理層，看好先進製程與統包業務強勁動能，給予買進評等，目標價【8,420元】。",
-        "analysis": "受惠客戶AI與高效能運算需求擴增，3奈米以下營收比重上升，且掌握先進封裝關鍵IP，中長期成長能見度高。",
-        "links": [
-          {
-            "label": "GS",
-            "url": "https://drive.google.com/file/d/1K8A6TLPoAGVym0DE0Lk1D7zyvBawTxIy/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-11S8CEjTYXpWFaZIpqqHRzGblGG4GBDUa-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "Auras Technology (3324.TWO)",
-        "ticker": "3324.TW",
-        "summary": "雙鴻公布11月營收達 [[+46億元]]（月增24%、年增71%）創下歷史新高。主要受惠於企業客戶從GB轉向VR、持續的GB300需求以及水冷ASIC產品在11月中旬開始放量，帶動第4季營收動能強勁，預期目標可輕鬆達成。",
-        "analysis": "受惠於AI伺服器水冷滲透率快速提升，雙鴻在冷板、CDMs與CDUs產品線布局完整。花旗給予買進評等，目標價基於2027年預估EPS給予20倍本益比，目標價上看2000元。",
-        "links": [
-          {
-            "label": "Citi",
-            "url": "https://drive.google.com/file/d/11S8CEjTYXpWFaZIpqqHRzGblGG4GBDUa/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1uteiGPse54RWMdaOZU4erDefzwc4CMZB-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 5,
-        "title": "台積電亞利桑那州擴廠與先進製程展望",
-        "ticker": "2330.TW",
-        "summary": "台積電舉辦亞利桑那州Fab 5動土及南校區啟用典禮，承諾美國總投資額達 [[+265億美元]]。公司預期2027年N2家族產能將倍增至150至160 kwpm，滿足強勁的AI與高效能運算需求。",
-        "analysis": "儘管市場對AI投資高峰存有疑慮，台積電結合晶圓代工與先進封裝的複雜製造週期，2027至2028年資本支出展望維持穩健，展現強大護城河與訂單能見度。",
-        "links": [
-          {
-            "label": "Citi",
-            "url": "https://drive.google.com/file/d/1uteiGPse54RWMdaOZU4erDefzwc4CMZB/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1mVxrEOviC4GzbAglzEzm-2dIPKQqb-zm-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "聯發科",
-        "ticker": "2454.TW",
-        "summary": "聯發科結合[[+Intel EMIB]]與台積電CoWoS-L封裝技術，有效降低載板負擔並提升量產良率，穩居TPU技術路徑贏家，預期將取得Google多代專案並擴大市佔率。",
-        "analysis": "受出貨組合調整影響獲利預估，目標價小幅下調至6,180元，但先進封裝技術領先同業且為AI ASIC業務關鍵受惠者，維持「增加持股」評等。",
-        "links": [
-          {
-            "label": "凱基",
-            "url": "https://drive.google.com/file/d/1mVxrEOviC4GzbAglzEzm-2dIPKQqb-zm/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1iC2XNd0OoYG-_PCzUOzH-r5pDK-rucl9-0",
-        "date": "2026-12-07",
-        "industry": "消費、零售與傳產",
-        "bioType": "",
-        "country": "TW",
-        "importance": 4,
-        "title": "金色三麥",
-        "ticker": "7757.TW",
-        "summary": "金色三麥公佈前三季營收年增1.7%至【17.3億元】，毛利率持平於54.0%；惟受既有門市改裝與新品牌培育等一次性費用影響，營益率年減2.7個百分點至8.2%，獲利年減28.7%至1.1億元，EPS為4.65元。展望2027年，隨著一次性費用減少及[[+展店效益]]顯現，獲利表現有望回升。",
-        "analysis": "公司聚焦「重質不重量」展店策略並拓展日常餐飲市場，新品牌三麥茶樓表現優異。短期雖受日本蜂蜜啤酒事件影響銷售，但透過即飲調酒市場拓展與海外通路佈局，中長期營運動能仍具潛力。",
-        "links": [
-          {
-            "label": "凱基",
-            "url": "https://drive.google.com/file/d/1iC2XNd0OoYG-_PCzUOzH-r5pDK-rucl9/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO-1",
-        "date": "2026-12-07",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "CN",
-        "importance": 4,
-        "title": "中信証券",
-        "ticker": "6030.HK",
-        "summary": "中信証券前三季營收達665.9億元人民幣，受惠降費與融資放寬政策，其A股排隊IPO案件居同業第一，展現強大 [[+承銷優勢]] 與多元業務發展。",
-        "analysis": "受惠中國強化穩市與資本市場改革，自營投資與經紀業務獲利展望獲得改善，建議於18至19區間逢低布局，並設定10%至15%停利點。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO-0",
-        "date": "2026-12-07",
-        "industry": "總體經濟與美台股",
-        "bioType": "",
-        "country": "CN",
-        "importance": 4,
-        "title": "香港交易所",
-        "ticker": "0388.HK",
-        "summary": "中國國常會釋出穩市訊號，配合融資保證金調降至 [[+80%]] 並推出多項費用減免，帶動中港股市成交動能回溫，香港交易所前三季營收達245.7億港元創同期新高。",
-        "analysis": "隨穩市政策落地與港股IPO市場持續強勁，排隊待審企業眾多，可望延續上市需求並推升交易熱度，建議於355至360區間逢低買進。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1DrGI8rYX4_JiHEcFYUvPcJ8IpH2BKSwO/view?usp=drivesdk"
-          }
-        ]
-      },
-      {
-        "id": "gd-1TKNlVZc0MHviXWWBI5dCM5HtMslmw99u-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "bioType": "",
-        "country": "US",
-        "importance": 5,
-        "title": "微軟與亞馬遜",
-        "ticker": "MSFT",
-        "summary": "市場對鉅額資本支出存有AI回本疑慮，但AWS指出AI伺服器[[+三年內即可回本]]，且AI晶片租金觸底回升，B200與H100租金皆上揚，顯示算力供不應求。",
-        "analysis": "輕資產新創面臨高昂資金成本，而實際擁有資料中心及AI晶片的雲端龍頭微軟與亞馬遜具備強大現金流優勢，大者恆大態勢確立。",
-        "links": [
-          {
-            "label": "Drive報告",
-            "url": "https://drive.google.com/file/d/1TKNlVZc0MHviXWWBI5dCM5HtMslmw99u/view?usp=drivesdk"
-          }
-        ]
-      }
-    ],
-    "briefs": [
-      {
-        "id": "br-stockbot_9242-0",
-        "date": "2026-12-07",
-        "industry": "總體經濟與美台股",
-        "country": "JP",
-        "ticker": "—",
-        "text": "日圓匯率逼近 [[-161]] 關卡，市場高度關注日本央行升息動向與干預風險，恐牽動全球風險資產表現。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9242"
-      },
-      {
-        "id": "br-07_supreme-8112-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "8112",
-        "text": "通路商至上公布11月營收達368.60億元，月減幅擴大，反映出[[--短期營運動能]]下滑。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/supreme-8112-202611-financial-report/"
-      },
-      {
-        "id": "br-_12_07_psi-8028-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "8028",
-        "text": "昇陽半導體公布 11 月合併營收達 [[-5.44億元]]，月減 1.1%。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/psi-8028-202611-financial-report/"
-      },
-      {
-        "id": "br-7_sitronix-8016-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "8016",
-        "text": "矽創公布11月合併營收達22.50億元，月增率達19.7%，營運表現展現 [[+強勁成長]] 動能。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/sitronix-8016-202611-financial-report/"
-      },
-      {
-        "id": "br-2_07_chief-6561-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "6561",
-        "text": "是方公布 11 月合併營收達 [[+3.84億元]]，較上月成長 5.2%，展現穩健的營運動能。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/chief-6561-202611-financial-report/"
-      },
-      {
-        "id": "br-_12_07_gis-6456-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "6456",
-        "text": "GIS-KY公布11月合併營收達179.15億元，月增34.6%，顯示[[+拉貨動能]]顯著增強。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/gis-6456-202611-financial-report/"
-      },
-      {
-        "id": "br-_12_07_ibg-6441-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "6441",
-        "text": "廣錠公布 11 月營收達 1,637.30 萬元，月減幅度達 [[-45.9%]]，表現疲弱。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/ibg-6441-202611-financial-report/"
-      },
-      {
-        "id": "br-07_caswell-6416-202611-financial-report_-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "TW",
-        "ticker": "6416",
-        "text": "瑞祺電通公布 [[-11月營收]] 衰退，單月合併營收為 5.02 億元，月減 11.4%。",
-        "source": "科技新報",
-        "url": "https://finance.technews.tw/2026/12/07/caswell-6416-202611-financial-report/"
-      },
-      {
-        "id": "br-tech_4184-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "MSFT",
-        "text": "微軟 Exchange 爆發高危險零日漏洞，目前 [[-尚無官方修補程式]] 且攻擊者已展開實際攻擊。",
-        "source": "Startups",
-        "url": "https://t.me/tech/4184"
-      },
-      {
-        "id": "br-stockbot_9240-0",
-        "date": "2026-12-07",
-        "industry": "總體經濟與美台股",
-        "country": "GL",
-        "ticker": "—",
-        "text": "全球央行連續七個月增持黃金，十月份淨買入 [[+40公噸]]，反映官方持續囤積貴金屬避險。",
-        "source": "StockBot",
-        "url": "https://t.me/stockbot/9240"
-      },
-      {
-        "id": "br-chnews_tw-https___technews_tw__p_1660888-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "US",
-        "ticker": "GOOGL",
-        "text": "Google 地圖運用 [[+AI技術]] 結合即時車速與政府數據，大幅提升交通狀況預測與路線規劃的準確性。",
-        "source": "科技新報",
-        "url": "https://technews.tw/2026/12/07/how-google-maps-uses-ai-to-forecast-traffic/"
-      },
-      {
-        "id": "br-chnews_tw-https___technews_tw__p_1660889-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "JP",
-        "ticker": "—",
-        "text": "資料中心業者 AirTrunk 砸 [[+200億美元]] 於日本擴建設施，配合政府政策將資料中心靠近發電設施佈局以確保能源供應。",
-        "source": "科技新報",
-        "url": "https://technews.tw/2026/12/07/japan-data-centers-near-power-airtrunk-20b-investment/"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56861-0",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "country": "GL",
-        "ticker": "—",
-        "text": "科學家改造腸道細菌單劑即可長期定居，成功降低小鼠脂肪肝與發炎，具備 [[+微生態治療]] 潛力。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56861"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56860-0",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "country": "GL",
-        "ticker": "—",
-        "text": "多倫多大學研發新型醫療手套仿生塗層，可降低高達 [[+95%至99%]] 的病原菌轉移，提升醫療防護能力。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56860"
-      },
-      {
-        "id": "br-Technology_News_Updates_56279-0",
-        "date": "2026-12-07",
-        "industry": "科技硬體、AI 與衛星",
-        "country": "GL",
-        "ticker": "—",
-        "text": "專家警告 [[-人工智慧]] 缺乏足夠監管風險，呼籲比照核能與航空業制定嚴格安全標準。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56279"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56858-0",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "country": "GL",
-        "ticker": "—",
-        "text": "科學家利用冷凍電鏡解析普利昂蛋白跨物種演化機制，為神經退化疾病研究帶來 [[+重大突破]]。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56858"
-      },
-      {
-        "id": "br-Science_News_Facts_Updates_daily_56857-0",
-        "date": "2026-12-07",
-        "industry": "生醫產業",
-        "country": "US",
-        "ticker": "—",
-        "text": "研究顯示長期暴露於野火煙霧 PM2.5 將使女性乳腺癌發病率顯著上升，引發市場對環境污染與[[-醫療支出]]增加的關注。",
-        "source": "SciNews",
-        "url": "https://t.me/Science_News_Facts_Updates_daily/56857"
-      },
-      {
-        "id": "br-Technology_News_Updates_56278-0",
-        "date": "2026-12-07",
-        "industry": "總體經濟與美台股",
-        "country": "US",
-        "ticker": "—",
-        "text": "美國加州將自明年起強制企業揭露裁員是否因 [[-人工智慧]] 取代所致，為全球首見追蹤AI對就業衝擊的重大政策。",
-        "source": "TechNews",
-        "url": "https://t.me/Technology_News_Updates/56278"
       }
     ]
   }
