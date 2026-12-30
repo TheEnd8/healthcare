@@ -907,6 +907,96 @@
     "date": "2026-12-30",
     "items": [
       {
+        "id": "gd-1JBuQ0gCvUhzBbR3XtrdDcMraCTIhbbYR-0",
+        "date": "2026-12-30",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台灣科技產業：奇鋐、穎崴、中砂覆蓋權移轉",
+        "ticker": "3324.TW",
+        "summary": "摩根大通將奇鋐評等維持[[+中立]]，目標價為1,200元，因其在輝達次世代VR均熱片市佔可能流失；同時穎崴與中砂維持增持評等。",
+        "analysis": "券商資源重新配置調整研究覆蓋，未改變原先各檔個股的基本面預估與目標價，市場焦點仍集中於AI相關散熱與先進封裝需求。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1JBuQ0gCvUhzBbR3XtrdDcMraCTIhbbYR/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1GGTORG47QVIOJHWxex6RNMRdTsgMUOAS-0",
+        "date": "2026-12-30",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "大立光 (3008.TW)",
+        "ticker": "3008.TW",
+        "summary": "JPM維持大立光[[+增持]]評等，看好其切入CPO光學元件供應鏈，預計2027下半年起貢獻營收，並受惠主鏡頭與潛望鏡持續升級趨勢。",
+        "analysis": "大立光在CPO與高階鏡頭規格升級具備結構性優勢，給予目標價5,000元，反映長期評價重估潛力。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1GGTORG47QVIOJHWxex6RNMRdTsgMUOAS/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1xXgJ7-Tn231EeF0CRSWD3cvruw-YosdO-0",
+        "date": "2026-12-30",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台灣先進封裝設備",
+        "ticker": "6187.TW",
+        "summary": "摩根大通移轉均華、均豪、弘塑等三檔台廠設備股覆蓋，評等維持不變。均華受惠 CoWoS、FOCoS 及 CPO 相關商機，目標價[[+1500元]]。",
+        "analysis": "維持正向看法，先進封裝強勁需求與 CPO 技術發展將持續推升設備廠營運動能。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1xXgJ7-Tn231EeF0CRSWD3cvruw-YosdO/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1PujUpuTUJsqYFmKrztzt-qzAp4aXR7MK-0",
+        "date": "2026-12-30",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 4,
+        "title": "台灣半導體產業覆蓋移轉：環球晶、旺宏、華邦電",
+        "ticker": "6488.TW",
+        "summary": "摩根大通移轉環球晶等三檔台股半導體覆蓋權，環球晶維持[[+中立]]評等，目標價【800元】，預期2027至2028年營運獲利將呈連續性穩健成長。",
+        "analysis": "儘管環球晶未來幾年營運獲利恢復成長，但受限於折舊壓力、成本通膨以及中國同業競爭加劇，毛利率預期將低於歷史水準。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1PujUpuTUJsqYFmKrztzt-qzAp4aXR7MK/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
+        "id": "gd-1tiX66kfzrcy3ahMcfYErApyk-57Fc--9-0",
+        "date": "2026-12-30",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 2,
+        "title": "晶心科與毅嘉終止追蹤報告",
+        "ticker": "6533.TW",
+        "summary": "摩根大通基於研究資源重新配置，[[+正式終止]]晶心科【6533.TW】與毅嘉【5457.TW】之股票追蹤與覆蓋。",
+        "analysis": "券商基於內部資源重新配置而終止評等，原有目標價與評等不再適用，建議投資人尋求其他最新研究資訊。",
+        "links": [
+          {
+            "label": "JPM",
+            "url": "https://drive.google.com/file/d/1tiX66kfzrcy3ahMcfYErApyk-57Fc--9/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1B5BxTcllXvVFsH7llRZScyUeoc8BcIMW-0",
         "date": "2026-12-30",
         "industry": "科技硬體、AI 與衛星",
