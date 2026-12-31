@@ -907,6 +907,24 @@
     "date": "2026-12-31",
     "items": [
       {
+        "id": "gd-1CDQsdQj0WkepJIJ6hk8z5zseHL7eGKFZ-0",
+        "date": "2026-12-31",
+        "industry": "科技硬體、AI 與衛星",
+        "bioType": "",
+        "country": "TW",
+        "importance": 5,
+        "title": "台積電",
+        "ticker": "2330.TW",
+        "summary": "美國通過 [[+出口管制現代化法案]] 擴大對先進AI晶片與封裝設備限制，但主要美系CSP客戶豁免出貨，台積電先進製程與CoWoS龍頭地位具結構性優勢。",
+        "analysis": "法案短期雖對供應鏈出貨時程增添變數，但中長期將進一步鞏固台積電於全球AI半導體生產的領導地位與護城河，目標價【4000元】。",
+        "links": [
+          {
+            "label": "Citi",
+            "url": "https://drive.google.com/file/d/1CDQsdQj0WkepJIJ6hk8z5zseHL7eGKFZ/view?usp=drivesdk"
+          }
+        ]
+      },
+      {
         "id": "gd-1jZrBegSRzy0yYpTHCjBCcuVJlhGuPQj_-3",
         "date": "2026-12-31",
         "industry": "生醫產業",
