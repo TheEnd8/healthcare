@@ -908,6 +908,126 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1673369-0",
+        "date": "2027-01-01",
+        "industry": "生醫產業",
+        "country": "TW",
+        "ticker": "—",
+        "text": "新型血液檢查技術可揪出 [[+75%]] 的阿茲海默症臨床誤判，台灣參與跨國研究推動早期精準診斷。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2027/01/01/a-simple-blood-test-catches-3-out-of-4-alzheimers-diagnostic-errors/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1673129-0",
+        "date": "2027-01-01",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "TSLA",
+        "text": "特斯拉無方向盤 Cybercab 開始少量交車，但面臨限速與禁上高速公路等限制，且 [[-大雨低溫停駛]] 反映全自動駕駛技術仍有適應瓶頸。",
+        "source": "科技新報",
+        "url": "https://ccc.technews.tw/2027/01/01/tesla-cybercab-youtuber-hands-on-test/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1673825-0",
+        "date": "2027-01-01",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 [[+5萬美元]] 帶動市場信心。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/"
+      },
+      {
+        "id": "br-tech_4275-0",
+        "date": "2027-01-01",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "人工智慧新創 Anthropic 坦承處理用戶隱私與防詐機制出現失誤，宣佈將對內部數據蒐集與供應商進行 [[-嚴格稽核]]。",
+        "source": "Startups",
+        "url": "https://t.me/tech/4275"
+      },
+      {
+        "id": "br-venture_6690-0",
+        "date": "2027-01-01",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "STLA",
+        "text": "美國將加拿大汽車關稅調高至 35% 衝擊跨境供應鏈，車廠已因成本壓力暫停部分產線運作，加劇產業 [[-關稅衝擊]]。",
+        "source": "Venture",
+        "url": "https://t.me/venture/6690"
+      },
+      {
+        "id": "br-stockbot_9321-0",
+        "date": "2027-01-01",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "美股封關日全面收跌，市場面臨公債殖利率走高與地緣政治升溫壓力，恐進一步延遲聯準會的 [[-降息步調]]。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9321"
+      },
+      {
+        "id": "br-Science_News_Facts_Updates_daily_57288-0",
+        "date": "2027-01-01",
+        "industry": "生醫產業",
+        "country": "GL",
+        "ticker": "—",
+        "text": "研究指出將每日進食控制在 [[+10小時]] 內有助於減重與降血壓，且溫和控時效果與極端限制相當。",
+        "source": "SciNews",
+        "url": "https://t.me/Science_News_Facts_Updates_daily/57288"
+      },
+      {
+        "id": "br-Technology_News_Updates_56884-0",
+        "date": "2027-01-01",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "AAPL",
+        "text": "Linux 系統現已完整支援大多數 Apple Silicon 設備，涵蓋至最新的 M6 處理器，為開發者帶來[[+正面]]效益。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56884"
+      },
+      {
+        "id": "br-Technology_News_Updates_56881-0",
+        "date": "2027-01-01",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "Anthropic坦承 [[-資料外洩]] 事故，將兩年用戶數據誤傳至外部企業，引發資安疑慮。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56881"
+      },
+      {
+        "id": "br-Technology_News_Updates_56880-0",
+        "date": "2027-01-01",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "Anthropic 坦承不小心將長達 [[-兩年]] 的用戶資料外傳至外部公司，恐加劇市場對 AI 企業資料隱私與資安漏洞的擔憂。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56880"
+      },
+      {
+        "id": "br-worldnews_80123-1",
+        "date": "2027-01-01",
+        "industry": "總體經濟與美台股",
+        "country": "EU",
+        "ticker": "—",
+        "text": "歐盟正式全面禁運俄羅斯液化天然氣，涵蓋所有長期合約，進一步打擊俄國能源 [[-出口收入]]。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/80123"
+      },
+      {
+        "id": "br-worldnews_80123-0",
+        "date": "2027-01-01",
+        "industry": "消費、零售與傳產",
+        "country": "US",
+        "ticker": "—",
+        "text": "美國宣佈將加拿大進口汽車關稅調高至 [[-35%]]，恐推升北美車價並威脅當地汽車產業就業。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/80123"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1673788-0",
         "date": "2027-01-01",
         "industry": "科技硬體、AI 與衛星",
