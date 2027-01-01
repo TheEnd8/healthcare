@@ -378,17 +378,21 @@ async function sendMinimalTelegramCard(opts) {
 
   for (let i = 0; i < chunks.length; i++) {
     const prefix = chunks.length > 1 ? `(${i + 1}/${chunks.length})\n` : '';
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        chat_id: TG_CHAT_ID,
-        text: prefix + chunks[i],
-        parse_mode: 'HTML',
-        disable_web_page_preview: true
-      })
-    });
-    if (!res.ok) console.error(`⚠️ Telegram 推播失敗 (${res.status}): ${await res.text()}`);
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          chat_id: TG_CHAT_ID,
+          text: prefix + chunks[i],
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        })
+      });
+      if (!res.ok) console.error(`⚠️ Telegram 推播失敗 (${res.status}): ${await res.text()}`);
+    } catch (e) {
+      console.error('⚠️ Telegram 推播異常：', e.message);
+    }
     if (chunks.length > 1) await sleep(1000);
   }
 }
@@ -527,4 +531,4 @@ function cleanTgHtml(rawHtml) {
     .trim();
 }
 
-main();
+main().catch(err => { console.error(err); process.exit(1); });
