@@ -908,6 +908,56 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1673870-0",
+        "date": "2027-01-02",
+        "industry": "總體經濟與美台股",
+        "country": "TW",
+        "ticker": "—",
+        "text": "受 AI 浪潮與市場震盪影響，台灣企業發債、聯貸與中小企業放款同步創下 [[+融資需求]] 新高。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2027/01/02/corporations-scrambling-for-cash/"
+      },
+      {
+        "id": "br-stockbot_9324-0",
+        "date": "2027-01-02",
+        "industry": "總體經濟與美台股",
+        "country": "US",
+        "ticker": "—",
+        "text": "聯準會透過 [[+利率政策]] 與前瞻指引工具持續調控美國總體經濟。",
+        "source": "StockBot",
+        "url": "https://t.me/stockbot/9324"
+      },
+      {
+        "id": "br-Technology_News_Updates_56908-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "紐約州預定 1 月 1 日起實施 [[-RAISE Act]] 法案，將對 OpenAI、Google、Meta 等主要 AI 企業展開嚴格監管。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56908"
+      },
+      {
+        "id": "br-Technology_News_Updates_56907-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "GOOGL",
+        "text": "紐約州通過 RAISE 法案將對 OpenAI 與 Google 等巨頭進行監管，恐增添 [[-人工智慧]] 產業發展的不確定性。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56907"
+      },
+      {
+        "id": "br-worldnews_80127-0",
+        "date": "2027-01-02",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "伊朗衝突升溫導致荷姆茲海峽風險大增，推動美國原油週末交易暴漲近 [[-8%]]，恐進一步加劇全球通膨壓力。",
+        "source": "WorldNews",
+        "url": "https://t.me/worldnews/80127"
+      },
+      {
         "id": "br-chnews_tw-https___technews_tw__p_1673865-0",
         "date": "2027-01-02",
         "industry": "總體經濟與美台股",
