@@ -908,6 +908,66 @@
     "items": [],
     "briefs": [
       {
+        "id": "br-chnews_tw-https___technews_tw__p_1673865-0",
+        "date": "2027-01-02",
+        "industry": "總體經濟與美台股",
+        "country": "GL",
+        "ticker": "—",
+        "text": "1950年來最強聖嬰現象預計於2027年發威，恐推升全球[[-糧價]]並衝擊供應鏈。",
+        "source": "科技新報",
+        "url": "https://technews.tw/2027/01/02/wmo/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1673467-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "因應AI代理帶來的資安危機，全球掀起千億美元併購潮，引爆 [[+12兆元]] 的防駭市場商機。",
+        "source": "科技新報",
+        "url": "https://infosecu.technews.tw/2027/01/02/ai-hackers-cybersecurity-ma-boom-taiwan-stocks-rise/"
+      },
+      {
+        "id": "br-chnews_tw-https___technews_tw__p_1673261-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "GL",
+        "ticker": "—",
+        "text": "記憶體晶片價格出現 [[-洪災式上漲]]，為下游科技大廠帶來嚴峻的成本考驗。",
+        "source": "科技新報",
+        "url": "https://finance.technews.tw/2027/01/02/taiwan-memory-chipmakers-face-six-major-challenges/"
+      },
+      {
+        "id": "br-Technology_News_Updates_56900-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "購車族透過 [[+AI技術]] 代理人與車商談判並削減附加銷售，迫使經銷商導入反機器人軟體反擊。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56900"
+      },
+      {
+        "id": "br-Technology_News_Updates_56899-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "購車族透過 [[+AI代理]] 成功在價格談判中佔優勢，車商則開始部署偵測軟體反擊。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56899"
+      },
+      {
+        "id": "br-Technology_News_Updates_56896-0",
+        "date": "2027-01-02",
+        "industry": "科技硬體、AI 與衛星",
+        "country": "US",
+        "ticker": "—",
+        "text": "紐約州正式實施[[+AI安全法]]，要求開發商須在期限內通報重大資安事故，加強技術監管。",
+        "source": "TechNews",
+        "url": "https://t.me/Technology_News_Updates/56896"
+      },
+      {
         "id": "br-Science_News_Facts_Updates_daily_57293-0",
         "date": "2027-01-02",
         "industry": "生醫產業",
